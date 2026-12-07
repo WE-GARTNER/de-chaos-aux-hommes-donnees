@@ -1,0 +1,422 @@
+id,nom,grec,categorie,age,genre,description,url
+chaos,Chaos,Χάος,Primordiaux,Primordiaux,m,"Le vide béant d'où tout procède : le premier à exister, selon Hésiode.",https://dechaosauxhommes.com/figures/chaos/
+gaia,Gaïa,Γαῖα,Primordiaux,Primordiaux,f,"La Terre, siège inébranlable de tous les êtres, mère des Titans et des monstres.",https://dechaosauxhommes.com/figures/gaia/
+tartare,Tartare,Τάρταρος,Primordiaux,Primordiaux,m,"L'abîme ténébreux sous la Terre, où Zeus enferme les Titans vaincus.",https://dechaosauxhommes.com/figures/tartare/
+eros,Éros primordial,Ἔρως,Primordiaux,Primordiaux,m,"Le désir originel, force qui pousse les êtres à s'unir et à engendrer.",https://dechaosauxhommes.com/figures/eros/
+erebe,Érèbe,Ἔρεβος,Primordiaux,Primordiaux,m,"Les ténèbres des profondeurs, né de Chaos.",https://dechaosauxhommes.com/figures/erebe/
+nyx,Nyx,Νύξ,Primordiaux,Primordiaux,f,"La Nuit, mère d'une foule de puissances sombres. Zeus lui-même la redoute.",https://dechaosauxhommes.com/figures/nyx/
+ether,Éther,Αἰθήρ,Primordiaux,Primordiaux,m,"La lumière pure des hauteurs, l'air que respirent les dieux.",https://dechaosauxhommes.com/figures/ether/
+hemera,Héméra,Ἡμέρα,Primordiaux,Primordiaux,f,"Le Jour, qui croise sa mère la Nuit au seuil du Tartare.",https://dechaosauxhommes.com/figures/hemera/
+ouranos,Ouranos,Οὐρανός,Primordiaux,Primordiaux,m,"Le Ciel étoilé, enfanté par Gaïa pour la couvrir. Il enferme ses enfants dans le sein de la Terre et finit mutilé par Cronos.",https://dechaosauxhommes.com/figures/ouranos/
+ourea,Ouréa,Οὔρεα,Primordiaux,Primordiaux,xp,"Les grandes montagnes, filles de Gaïa.",https://dechaosauxhommes.com/figures/ourea/
+pontos,Pontos,Πόντος,Primordiaux,Primordiaux,m,"Le Flot, la mer stérile, que Gaïa enfanta seule.",https://dechaosauxhommes.com/figures/pontos/
+moros,Moros,Μόρος,Dieux et personnifications,Olympiens,m,"Le Destin funeste, la part de malheur qui attend chacun.",https://dechaosauxhommes.com/figures/moros/
+keres,Kères,Κῆρες,Dieux et personnifications,Olympiens,fp,Esprits de la mort brutale qui rôdent sur les champs de bataille.,https://dechaosauxhommes.com/figures/keres/
+thanatos,Thanatos,Θάνατος,Dieux et personnifications,Olympiens,m,"La Mort au cœur de fer, frère jumeau du Sommeil. Sisyphe parvient un temps à l'enchaîner.",https://dechaosauxhommes.com/figures/thanatos/
+hypnos,Hypnos,Ὕπνος,Dieux et personnifications,Olympiens,m,"Le Sommeil, doux pour les hommes ; il endort Zeus lui-même à la demande d'Héra.",https://dechaosauxhommes.com/figures/hypnos/
+oneiroi,Oneiroi,Ὄνειροι,Dieux et personnifications,Olympiens,mp,"La tribu des Rêves, qui sortent par la porte de corne (les vrais) ou d'ivoire (les trompeurs).",https://dechaosauxhommes.com/figures/oneiroi/
+momos,Momos,Μῶμος,Dieux et personnifications,Olympiens,m,"Le Sarcasme, la critique moqueuse ; chassé de l'Olympe pour ses railleries.",https://dechaosauxhommes.com/figures/momos/
+oizys,Oïzys,Ὀϊζύς,Dieux et personnifications,Olympiens,f,"La Misère, la détresse douloureuse.",https://dechaosauxhommes.com/figures/oizys/
+hesperides,Hespérides,Ἑσπερίδες,"Nymphes, mer et fleuves",Hors âge,fp,"Nymphes du couchant, gardiennes des pommes d'or au-delà de l'Océan. Ailleurs dites filles d'Atlas.",https://dechaosauxhommes.com/figures/hesperides/
+moires,Moires,Μοῖραι,Dieux et personnifications,Olympiens,fp,"Les Fileuses du destin : l'une file, l'autre mesure, la dernière coupe. Ailleurs filles de Zeus et de Thémis.",https://dechaosauxhommes.com/figures/moires/
+nemesis,Némésis,Νέμεσις,Dieux et personnifications,Olympiens,f,"La juste colère des dieux, qui frappe la démesure (hybris).",https://dechaosauxhommes.com/figures/nemesis/
+apate,Apaté,Ἀπάτη,Dieux et personnifications,Olympiens,f,La Tromperie.,https://dechaosauxhommes.com/figures/apate/
+philotes,Philotès,Φιλότης,Dieux et personnifications,Olympiens,f,"La Tendresse, l'union amoureuse.",https://dechaosauxhommes.com/figures/philotes/
+geras,Géras,Γῆρας,Dieux et personnifications,Olympiens,m,La Vieillesse funeste.,https://dechaosauxhommes.com/figures/geras/
+eris,Éris,Ἔρις,Dieux et personnifications,Olympiens,f,La Discorde. Sa pomme d'or « à la plus belle » déclenche la guerre de Troie.,https://dechaosauxhommes.com/figures/eris/
+ponos,Ponos,Πόνος,Dieux et personnifications,Olympiens,m,"La Peine, le labeur pénible.",https://dechaosauxhommes.com/figures/ponos/
+lethe,Léthé,Λήθη,Dieux et personnifications,Olympiens,f,"L'Oubli. Aux Enfers, le fleuve dont l'eau efface la mémoire des morts.",https://dechaosauxhommes.com/figures/lethe/
+limos,Limos,Λιμός,Dieux et personnifications,Olympiens,m,La Famine.,https://dechaosauxhommes.com/figures/limos/
+algea,Algea,Ἄλγεα,Dieux et personnifications,Olympiens,xp,Les Douleurs qui font pleurer.,https://dechaosauxhommes.com/figures/algea/
+fleaux,Fléaux de la guerre,,Dieux et personnifications,Olympiens,xp,"Hysminai, Makhai, Phonoi et Androktasiai, enfants de la Discorde.",https://dechaosauxhommes.com/figures/fleaux/
+neikea,Querelles et mensonges,,Dieux et personnifications,Olympiens,xp,"Disputes, mensonges, discours trompeurs et contestations.",https://dechaosauxhommes.com/figures/neikea/
+dysnomia,Dysnomie,Δυσνομία,Dieux et personnifications,Olympiens,f,"L'Anarchie, le mépris des lois.",https://dechaosauxhommes.com/figures/dysnomia/
+ate,Atè,Ἄτη,Dieux et personnifications,Olympiens,f,"L'Égarement, l'aveuglement fatal qui pousse à la faute. Zeus la jette hors de l'Olympe.",https://dechaosauxhommes.com/figures/ate/
+horkos,Horkos,Ὅρκος,Dieux et personnifications,Olympiens,m,"Le Serment, qui châtie les parjures.",https://dechaosauxhommes.com/figures/horkos/
+ocean,Océan,Ὠκεανός,Titans,Titans,m,Le fleuve immense qui encercle le monde ; père de tous les fleuves et des Océanides.,https://dechaosauxhommes.com/figures/ocean/
+coeos,Céos,Κοῖος,Titans,Titans,m,Titan de l'intelligence et de l'axe céleste.,https://dechaosauxhommes.com/figures/coeos/
+crios,Crios,Κρεῖος,Titans,Titans,m,Titan des constellations.,https://dechaosauxhommes.com/figures/crios/
+hyperion,Hypérion,Ὑπερίων,Titans,Titans,m,"Titan de la lumière, « celui qui va au-dessus ».",https://dechaosauxhommes.com/figures/hyperion/
+japet,Japet,Ἰαπετός,Titans,Titans,m,"Titan, père d'Atlas et de Prométhée, et par eux ancêtre des hommes.",https://dechaosauxhommes.com/figures/japet/
+theia,Théia,Θεία,Titans,Titans,f,"Titanide de l'éclat, mère du Soleil, de la Lune et de l'Aurore.",https://dechaosauxhommes.com/figures/theia/
+rhea,Rhéa,Ῥέα,Titans,Titans,f,"Titanide, mère des Olympiens. Elle sauve Zeus en donnant à Cronos une pierre emmaillotée.",https://dechaosauxhommes.com/figures/rhea/
+themis,Thémis,Θέμις,Titans,Titans,f,"Titanide de la loi divine et de l'ordre juste, conseillère de Zeus.",https://dechaosauxhommes.com/figures/themis/
+mnemosyne,Mnémosyne,Μνημοσύνη,Titans,Titans,f,La Mémoire. Neuf nuits avec Zeus lui donnent les neuf Muses.,https://dechaosauxhommes.com/figures/mnemosyne/
+phebe,Phébé,Φοίβη,Titans,Titans,f,"Titanide « la brillante », grand-mère d'Apollon et d'Artémis.",https://dechaosauxhommes.com/figures/phebe/
+tethys,Téthys,Τηθύς,Titans,Titans,f,"Titanide des eaux douces, épouse d'Océan, mère de trois mille fleuves et de trois mille nymphes.",https://dechaosauxhommes.com/figures/tethys/
+cronos,Cronos,Κρόνος,Titans,Titans,m,"Le plus jeune des Titans. Il mutile Ouranos, dévore ses enfants, puis est détrôné par Zeus.",https://dechaosauxhommes.com/figures/cronos/
+cyclopes,Cyclopes,Κύκλωπες,Monstres et créatures,Hors âge,mp,"Géants à l'œil unique, forgerons de la foudre de Zeus.",https://dechaosauxhommes.com/figures/cyclopes/
+hecatonchires,Hécatonchires,Ἑκατόγχειρες,Monstres et créatures,Hors âge,mp,"Géants aux cent bras et cinquante têtes, vainqueurs des Titans puis leurs geôliers au Tartare.",https://dechaosauxhommes.com/figures/hecatonchires/
+erinyes,Érinyes,Ἐρινύες,Dieux et personnifications,Olympiens,fp,"Les Furies, vengeresses des crimes de sang, surtout contre les parents.",https://dechaosauxhommes.com/figures/erinyes/
+geants,Géants,Γίγαντες,Monstres et créatures,Hors âge,mp,"Guerriers immenses nés du sang d'Ouranos, vaincus par les dieux et Héraclès lors de la Gigantomachie.",https://dechaosauxhommes.com/figures/geants/
+meliades,Méliades,Μελίαι,"Nymphes, mer et fleuves",Hors âge,fp,"Nymphes des frênes ; des frênes naît, dit Hésiode, la race de bronze.",https://dechaosauxhommes.com/figures/meliades/
+aphrodite,Aphrodite,Ἀφροδίτη,Olympiens,Olympiens,f,"Déesse de l'amour et de la beauté, née de l'écume autour du sexe tranché d'Ouranos. Chez Homère, fille de Zeus et de Dioné. Épouse d'Héphaïstos, amante d'Arès.",https://dechaosauxhommes.com/figures/aphrodite/
+neree,Nérée,Νηρεύς,"Nymphes, mer et fleuves",Hors âge,m,"Le Vieillard de la mer, véridique et doux, père des cinquante Néréides.",https://dechaosauxhommes.com/figures/neree/
+thaumas,Thaumas,Θαύμας,"Nymphes, mer et fleuves",Hors âge,m,Dieu des prodiges de la mer.,https://dechaosauxhommes.com/figures/thaumas/
+phorcys,Phorcys,Φόρκυς,"Nymphes, mer et fleuves",Hors âge,m,"Vieux dieu des abîmes marins, père de monstres.",https://dechaosauxhommes.com/figures/phorcys/
+ceto,Céto,Κητώ,"Nymphes, mer et fleuves",Hors âge,f,Déesse des monstres marins.,https://dechaosauxhommes.com/figures/ceto/
+eurybie,Eurybie,Εὐρυβία,"Nymphes, mer et fleuves",Hors âge,f,"Déesse de la maîtrise des mers, « au cœur d'acier ».",https://dechaosauxhommes.com/figures/eurybie/
+typhon,Typhon,Τυφῶν,Monstres et créatures,Hors âge,m,"Monstre aux cent têtes de serpent, dernier défi lancé à Zeus ; enfoui sous l'Etna.",https://dechaosauxhommes.com/figures/typhon/
+doris,Doris,Δωρίς,"Nymphes, mer et fleuves",Hors âge,f,"Océanide, épouse de Nérée, mère des Néréides.",https://dechaosauxhommes.com/figures/doris/
+electre_oc,Électre (Océanide),Ἠλέκτρα,"Nymphes, mer et fleuves",Hors âge,f,"Océanide « l'ambrée », mère d'Iris et des Harpies.",https://dechaosauxhommes.com/figures/electre-oc/
+clymene,Clymène,Κλυμένη,"Nymphes, mer et fleuves",Hors âge,f,"Océanide, épouse de Japet ; mère de Phaéton par Hélios.",https://dechaosauxhommes.com/figures/clymene/
+styx,Styx,Στύξ,"Nymphes, mer et fleuves",Hors âge,f,"Océanide et fleuve des Enfers. Première alliée de Zeus, elle reçoit l'honneur du serment des dieux.",https://dechaosauxhommes.com/figures/styx/
+metis,Métis,Μῆτις,"Nymphes, mer et fleuves",Hors âge,f,"Océanide de la ruse et de la prudence. Avalée enceinte par Zeus, elle lui donne Athéna.",https://dechaosauxhommes.com/figures/metis/
+eurynome,Eurynomé,Εὐρυνόμη,"Nymphes, mer et fleuves",Hors âge,f,"Océanide, mère des Charites.",https://dechaosauxhommes.com/figures/eurynome/
+perseis,Perséis,Περσηΐς,"Nymphes, mer et fleuves",Hors âge,f,"Océanide, épouse d'Hélios, mère de Circé.",https://dechaosauxhommes.com/figures/perseis/
+idyia,Idyia,Ἰδυῖα,"Nymphes, mer et fleuves",Hors âge,f,"Océanide « qui sait », épouse d'Aiétès, mère de Médée.",https://dechaosauxhommes.com/figures/idyia/
+callirrhoe,Callirrhoé,Καλλιρρόη,"Nymphes, mer et fleuves",Hors âge,f,"Océanide « au beau courant », mère du géant Géryon.",https://dechaosauxhommes.com/figures/callirrhoe/
+pleione,Pléioné,Πληϊόνη,"Nymphes, mer et fleuves",Hors âge,f,"Océanide, épouse d'Atlas, mère des Pléiades.",https://dechaosauxhommes.com/figures/pleione/
+dione,Dioné,Διώνη,"Nymphes, mer et fleuves",Hors âge,f,"Océanide (ou Titanide). Chez Homère, mère d'Aphrodite par Zeus.",https://dechaosauxhommes.com/figures/dione/
+philyra,Philyra,Φιλύρα,"Nymphes, mer et fleuves",Hors âge,f,Océanide surprise par Cronos changé en cheval ; mère du centaure Chiron.,https://dechaosauxhommes.com/figures/philyra/
+plouto,Plouto,Πλουτώ,"Nymphes, mer et fleuves",Hors âge,f,"Océanide, mère de Tantale par Zeus.",https://dechaosauxhommes.com/figures/plouto/
+melia,Mélia,Μελία,"Nymphes, mer et fleuves",Hors âge,f,"Océanide, épouse du fleuve Inachos, mère d'Io.",https://dechaosauxhommes.com/figures/melia/
+oceanides,Autres Océanides,Ὠκεανίδες,"Nymphes, mer et fleuves",Hors âge,fp,"Nymphes des sources, des mers et des nuées.",https://dechaosauxhommes.com/figures/oceanides/
+acheloos,Achéloos,Ἀχελῷος,"Nymphes, mer et fleuves",Hors âge,m,Le plus grand des fleuves grecs ; il perd une corne en luttant contre Héraclès pour Déjanire.,https://dechaosauxhommes.com/figures/acheloos/
+inachos,Inachos,Ἴναχος,"Nymphes, mer et fleuves",Hors âge,m,Fleuve et premier roi d'Argos.,https://dechaosauxhommes.com/figures/inachos/
+asopos,Asopos,Ἀσωπός,"Nymphes, mer et fleuves",Hors âge,m,"Fleuve de Béotie, père de nombreuses nymphes, dont Égine.",https://dechaosauxhommes.com/figures/asopos/
+scamandre,Scamandre,Σκάμανδρος,"Nymphes, mer et fleuves",Hors âge,m,Fleuve de Troade qui affronte Achille ; ancêtre des rois de Troie.,https://dechaosauxhommes.com/figures/scamandre/
+nil,Nil,Νεῖλος,"Nymphes, mer et fleuves",Hors âge,m,"Le fleuve d'Égypte, grand-père de Danaos et d'Égyptos.",https://dechaosauxhommes.com/figures/nil/
+penee,Pénée,Πηνειός,"Nymphes, mer et fleuves",Hors âge,m,"Fleuve de Thessalie, père de Daphné.",https://dechaosauxhommes.com/figures/penee/
+fleuves,Autres fleuves,Ποταμοί,"Nymphes, mer et fleuves",Hors âge,mp,"Les trois mille Potamoi, dieux-fleuves fils d'Océan.",https://dechaosauxhommes.com/figures/fleuves/
+helios,Hélios,Ἥλιος,Titans,Titans,m,"Le Soleil, qui voit tout depuis son char de feu.",https://dechaosauxhommes.com/figures/helios/
+selene,Séléné,Σελήνη,Titans,Titans,f,"La Lune, éprise du berger Endymion endormi pour toujours.",https://dechaosauxhommes.com/figures/selene/
+eos,Éos,Ἠώς,Titans,Titans,f,"L'Aurore aux doigts de rose, qui ouvre chaque matin les portes du ciel.",https://dechaosauxhommes.com/figures/eos/
+leto,Léto,Λητώ,Titans,Titans,f,"Titanide, mère d'Apollon et d'Artémis, persécutée par Héra jusqu'à Délos.",https://dechaosauxhommes.com/figures/leto/
+asteria,Astéria,Ἀστερία,Titans,Titans,f,"Titanide des étoiles filantes. Fuyant Zeus, elle devient l'île de Délos.",https://dechaosauxhommes.com/figures/asteria/
+astreos,Astréos,Ἀστραῖος,Titans,Titans,m,"Titan du crépuscule et des astres, père des Vents.",https://dechaosauxhommes.com/figures/astreos/
+pallas,Pallas,Πάλλας,Titans,Titans,m,"Titan de la guerre, époux de Styx.",https://dechaosauxhommes.com/figures/pallas/
+perses,Persès,Πέρσης,Titans,Titans,m,"Titan de la destruction, père d'Hécate.",https://dechaosauxhommes.com/figures/perses/
+atlas,Atlas,Ἄτλας,Titans,Titans,m,Condamné par Zeus à porter la voûte du ciel aux confins du monde.,https://dechaosauxhommes.com/figures/atlas/
+menoetios,Ménœtios,Μενοίτιος,Titans,Titans,m,"Titan de l'orgueil violent, foudroyé par Zeus.",https://dechaosauxhommes.com/figures/menoetios/
+promethee,Prométhée,Προμηθεύς,Titans,Titans,m,Le Prévoyant. Il dérobe le feu pour les hommes et finit enchaîné au Caucase.,https://dechaosauxhommes.com/figures/promethee/
+epimethee,Épiméthée,Ἐπιμηθεύς,Titans,Titans,m,"L'Imprévoyant, qui accepte Pandore malgré l'avertissement de son frère.",https://dechaosauxhommes.com/figures/epimethee/
+hestia,Hestia,Ἑστία,Olympiens,Olympiens,f,Déesse vierge du foyer. Elle cède sa place sur l'Olympe à Dionysos.,https://dechaosauxhommes.com/figures/hestia/
+demeter,Déméter,Δημήτηρ,Olympiens,Olympiens,f,"Déesse du blé et des moissons, mère de Perséphone.",https://dechaosauxhommes.com/figures/demeter/
+hera,Héra,Ἥρα,Olympiens,Olympiens,f,"Reine des dieux, déesse du mariage, épouse jalouse de Zeus.",https://dechaosauxhommes.com/figures/hera/
+hades,Hadès,Ἅιδης,Olympiens,Olympiens,m,"Roi des Enfers et des morts. Frère de Zeus, il ne siège pas sur l'Olympe.",https://dechaosauxhommes.com/figures/hades/
+poseidon,Poséidon,Ποσειδῶν,Olympiens,Olympiens,m,"Dieu de la mer, des séismes et des chevaux.",https://dechaosauxhommes.com/figures/poseidon/
+zeus,Zeus,Ζεύς,Olympiens,Olympiens,m,"Roi des dieux et des hommes, maître du ciel et de la foudre. Il détrône Cronos et partage le monde avec ses frères.",https://dechaosauxhommes.com/figures/zeus/
+chiron,Chiron,Χείρων,Monstres et créatures,Hors âge,m,"Le plus sage des centaures, précepteur d'Achille, de Jason et d'Asclépios.",https://dechaosauxhommes.com/figures/chiron/
+athena,Athéna,Ἀθηνᾶ,Olympiens,Olympiens,f,"Déesse de la sagesse, des arts et de la guerre réfléchie, sortie tout armée de la tête de Zeus. Protectrice d'Athènes.",https://dechaosauxhommes.com/figures/athena/
+horai,Heures,Ὧραι,Dieux et personnifications,Olympiens,fp,"Les Horai, déesses de l'ordre, de la justice et de la paix, gardiennes des saisons.",https://dechaosauxhommes.com/figures/horai/
+charites,Charites,Χάριτες,Dieux et personnifications,Olympiens,fp,"Les trois Grâces, déesses de la beauté et de la joie.",https://dechaosauxhommes.com/figures/charites/
+persephone,Perséphone,Περσεφόνη,Dieux et personnifications,Olympiens,f,"Enlevée par Hadès, reine des Enfers une partie de l'année ; son retour fait le printemps.",https://dechaosauxhommes.com/figures/persephone/
+calliope,Calliope,Καλλιόπη,Dieux et personnifications,Olympiens,f,"Muse de la poésie épique, la première des neuf. Mère d'Orphée.",https://dechaosauxhommes.com/figures/calliope/
+clio,Clio,Κλειώ,Dieux et personnifications,Olympiens,f,Muse de l'histoire.,https://dechaosauxhommes.com/figures/clio/
+erato,Érato,Ἐρατώ,Dieux et personnifications,Olympiens,f,Muse de la poésie amoureuse.,https://dechaosauxhommes.com/figures/erato/
+euterpe,Euterpe,Εὐτέρπη,Dieux et personnifications,Olympiens,f,Muse de la musique et de la flûte.,https://dechaosauxhommes.com/figures/euterpe/
+melpomene,Melpomène,Μελπομένη,Dieux et personnifications,Olympiens,f,"Muse de la tragédie, mère des Sirènes.",https://dechaosauxhommes.com/figures/melpomene/
+polymnie,Polymnie,Πολυμνία,Dieux et personnifications,Olympiens,f,Muse des hymnes sacrés.,https://dechaosauxhommes.com/figures/polymnie/
+terpsichore,Terpsichore,Τερψιχόρη,Dieux et personnifications,Olympiens,f,Muse de la danse.,https://dechaosauxhommes.com/figures/terpsichore/
+thalie,Thalie,Θάλεια,Dieux et personnifications,Olympiens,f,Muse de la comédie.,https://dechaosauxhommes.com/figures/thalie/
+uranie,Uranie,Οὐρανία,Dieux et personnifications,Olympiens,f,Muse de l'astronomie.,https://dechaosauxhommes.com/figures/uranie/
+apollon,Apollon,Ἀπόλλων,Olympiens,Olympiens,m,"Dieu de la lumière, des arts, de la médecine et des oracles (Delphes).",https://dechaosauxhommes.com/figures/apollon/
+artemis,Artémis,Ἄρτεμις,Olympiens,Olympiens,f,"Déesse vierge de la chasse et des bêtes sauvages, protectrice des accouchements.",https://dechaosauxhommes.com/figures/artemis/
+ares,Arès,Ἄρης,Olympiens,Olympiens,m,"Dieu de la guerre brutale, amant d'Aphrodite.",https://dechaosauxhommes.com/figures/ares/
+hebe,Hébé,Ἥβη,Dieux et personnifications,Olympiens,f,"Déesse de la jeunesse, échanson des dieux, épouse d'Héraclès divinisé.",https://dechaosauxhommes.com/figures/hebe/
+ilithyie,Ilithyie,Εἰλείθυια,Dieux et personnifications,Olympiens,f,Déesse des accouchements.,https://dechaosauxhommes.com/figures/ilithyie/
+hephaistos,Héphaïstos,Ἥφαιστος,Olympiens,Olympiens,m,"Dieu forgeron, boiteux, époux d'Aphrodite. Hésiode le dit né d'Héra seule.",https://dechaosauxhommes.com/figures/hephaistos/
+hermes,Hermès,Ἑρμῆς,Olympiens,Olympiens,m,"Messager des dieux, protecteur des voyageurs, des marchands et des voleurs, guide des âmes vers les Enfers.",https://dechaosauxhommes.com/figures/hermes/
+dionysos,Dionysos,Διόνυσος,Olympiens,Olympiens,m,"Dieu de la vigne, du vin, de l'ivresse et du théâtre ; né de la cuisse de Zeus.",https://dechaosauxhommes.com/figures/dionysos/
+maia,Maïa,Μαῖα,"Nymphes, mer et fleuves",Hors âge,f,"L'aînée des Pléiades, mère d'Hermès.",https://dechaosauxhommes.com/figures/maia/
+semele,Sémélé,Σεμέλη,Mortels,Hommes,f,"Princesse de Thèbes, foudroyée en voyant Zeus dans sa gloire. Mère de Dionysos, qui la ramène des Enfers.",https://dechaosauxhommes.com/figures/semele/
+alcmene,Alcmène,Ἀλκμήνη,Mortels,Hommes,f,Petite-fille de Persée ; Zeus prend l'apparence de son époux pour la séduire.,https://dechaosauxhommes.com/figures/alcmene/
+danae,Danaé,Δανάη,Mortels,Hommes,f,Princesse d'Argos enfermée par son père ; Zeus la rejoint en pluie d'or.,https://dechaosauxhommes.com/figures/danae/
+leda,Léda,Λήδα,Mortels,Hommes,f,Reine de Sparte ; Zeus la séduit sous la forme d'un cygne.,https://dechaosauxhommes.com/figures/leda/
+europe,Europe,Εὐρώπη,Mortels,Hommes,f,Princesse phénicienne enlevée par Zeus changé en taureau blanc. Elle donne son nom au continent.,https://dechaosauxhommes.com/figures/europe/
+io,Io,Ἰώ,Mortels,Hommes,f,"Prêtresse d'Héra changée en génisse, errante jusqu'en Égypte. Elle donne son nom à la mer Ionienne.",https://dechaosauxhommes.com/figures/io/
+electre_pl,Électre (Pléiade),Ἠλέκτρα,"Nymphes, mer et fleuves",Hors âge,f,"Pléiade, mère de Dardanos, ancêtre des Troyens.",https://dechaosauxhommes.com/figures/electre-pl/
+taygete,Taygète,Ταϋγέτη,"Nymphes, mer et fleuves",Hors âge,f,"Pléiade, mère de Lacédémon ; elle donne son nom au mont Taygète.",https://dechaosauxhommes.com/figures/taygete/
+merope,Mérope,Μερόπη,"Nymphes, mer et fleuves",Hors âge,f,"Pléiade épouse du mortel Sisyphe : l'étoile la plus pâle, par honte.",https://dechaosauxhommes.com/figures/merope/
+pleiades,Autres Pléiades,Πλειάδες,"Nymphes, mer et fleuves",Hors âge,fp,"Les sept filles d'Atlas, changées en amas d'étoiles.",https://dechaosauxhommes.com/figures/pleiades/
+hyades,Hyades,Ὑάδες,"Nymphes, mer et fleuves",Hors âge,fp,"Sœurs des Pléiades, nourrices de Dionysos, devenues étoiles.",https://dechaosauxhommes.com/figures/hyades/
+calypso,Calypso,Καλυψώ,"Nymphes, mer et fleuves",Hors âge,f,Nymphe de l'île d'Ogygie qui retient Ulysse sept ans.,https://dechaosauxhommes.com/figures/calypso/
+egine,Égine,Αἴγινα,"Nymphes, mer et fleuves",Hors âge,f,"Nymphe fille d'Asopos ; enlevée par Zeus, elle donne son nom à l'île d'Égine.",https://dechaosauxhommes.com/figures/egine/
+antiope,Antiope,Ἀντιόπη,Mortels,Hommes,f,"Princesse thébaine, mère des jumeaux bâtisseurs de Thèbes.",https://dechaosauxhommes.com/figures/antiope/
+callisto,Callisto,Καλλιστώ,Mortels,Hommes,f,"Compagne d'Artémis changée en ourse, puis en constellation (la Grande Ourse).",https://dechaosauxhommes.com/figures/callisto/
+heracles,Héraclès,Ἡρακλῆς,Héros et demi-dieux,Héros,m,"Le plus grand des héros : douze travaux, puis l'immortalité sur l'Olympe. Hercule pour les Romains.",https://dechaosauxhommes.com/figures/heracles/
+persee,Persée,Περσεύς,Héros et demi-dieux,Héros,m,"Tueur de Méduse, sauveur d'Andromède, fondateur de Mycènes.",https://dechaosauxhommes.com/figures/persee/
+helene,Hélène,Ἑλένη,Héros et demi-dieux,Héros,f,La plus belle des femmes ; son départ avec Pâris déclenche la guerre de Troie.,https://dechaosauxhommes.com/figures/helene/
+pollux,Pollux,Πολυδεύκης,Héros et demi-dieux,Héros,m,"Pugiliste immortel. Il partage son immortalité avec son frère Castor : les Dioscures, devenus les Gémeaux.",https://dechaosauxhommes.com/figures/pollux/
+minos,Minos,Μίνως,Héros et demi-dieux,Héros,m,"Roi de Crète, maître du Labyrinthe, puis juge des morts aux Enfers.",https://dechaosauxhommes.com/figures/minos/
+rhadamanthe,Rhadamanthe,Ῥαδάμανθυς,Héros et demi-dieux,Héros,m,"Législateur crétois, juge des morts.",https://dechaosauxhommes.com/figures/rhadamanthe/
+sarpedon,Sarpédon,Σαρπηδών,Héros et demi-dieux,Héros,m,"Frère de Minos, roi de Lycie.",https://dechaosauxhommes.com/figures/sarpedon/
+epaphos,Épaphos,Ἔπαφος,Héros et demi-dieux,Héros,m,"Roi d'Égypte, fondateur de Memphis.",https://dechaosauxhommes.com/figures/epaphos/
+dardanos,Dardanos,Δάρδανος,Héros et demi-dieux,Héros,m,"Fondateur de la Dardanie, ancêtre de Priam et d'Énée.",https://dechaosauxhommes.com/figures/dardanos/
+iasion,Iasion,Ἰασίων,Héros et demi-dieux,Héros,m,Aimé de Déméter dans un champ trois fois labouré ; foudroyé par Zeus.,https://dechaosauxhommes.com/figures/iasion/
+lacedemon,Lacédémon,Λακεδαίμων,Héros et demi-dieux,Héros,m,"Roi éponyme de Lacédémone, c'est-à-dire Sparte.",https://dechaosauxhommes.com/figures/lacedemon/
+eaque,Éaque,Αἰακός,Héros et demi-dieux,Héros,m,"Roi d'Égine, le plus pieux des hommes, puis juge des morts.",https://dechaosauxhommes.com/figures/eaque/
+amphion,Amphion,Ἀμφίων,Héros et demi-dieux,Héros,m,Musicien : les pierres des remparts de Thèbes se posent d'elles-mêmes au son de sa lyre.,https://dechaosauxhommes.com/figures/amphion/
+zethos,Zéthos,Ζῆθος,Héros et demi-dieux,Héros,m,"Jumeau d'Amphion, bâtisseur et berger.",https://dechaosauxhommes.com/figures/zethos/
+arcas,Arcas,Ἀρκάς,Héros et demi-dieux,Héros,m,"Roi éponyme de l'Arcadie, placé dans le ciel près de sa mère (le Bouvier ou la Petite Ourse).",https://dechaosauxhommes.com/figures/arcas/
+tantale,Tantale,Τάνταλος,Héros et demi-dieux,Héros,m,"Roi de Lydie qui sert son fils aux dieux. Aux Enfers, l'eau et les fruits se dérobent à lui pour toujours.",https://dechaosauxhommes.com/figures/tantale/
+triton,Triton,Τρίτων,"Nymphes, mer et fleuves",Hors âge,m,"Dieu marin à queue de poisson, qui apaise les flots en soufflant dans sa conque.",https://dechaosauxhommes.com/figures/triton/
+amphitrite,Amphitrite,Ἀμφιτρίτη,"Nymphes, mer et fleuves",Hors âge,f,"Néréide, reine de la mer, épouse de Poséidon.",https://dechaosauxhommes.com/figures/amphitrite/
+thetis,Thétis,Θέτις,"Nymphes, mer et fleuves",Hors âge,f,"Néréide, mère d'Achille, qu'elle plonge dans le Styx en le tenant par le talon.",https://dechaosauxhommes.com/figures/thetis/
+galatee,Galatée,Γαλάτεια,"Nymphes, mer et fleuves",Hors âge,f,"Néréide aimée du Cyclope Polyphème, éprise du berger Acis.",https://dechaosauxhommes.com/figures/galatee/
+psamathe,Psamathé,Ψαμάθη,"Nymphes, mer et fleuves",Hors âge,f,"Néréide des sables, mère de Phocos.",https://dechaosauxhommes.com/figures/psamathe/
+nereides,Autres Néréides,Νηρηΐδες,"Nymphes, mer et fleuves",Hors âge,fp,"Nymphes de la mer, filles de Nérée.",https://dechaosauxhommes.com/figures/nereides/
+iris,Iris,Ἶρις,Dieux et personnifications,Olympiens,f,"L'arc-en-ciel, messagère d'Héra et des dieux.",https://dechaosauxhommes.com/figures/iris/
+harpies,Harpies,Ἅρπυιαι,Monstres et créatures,Hors âge,fp,"Femmes-oiseaux, « ravisseuses », qui tourmentent le roi Phinée.",https://dechaosauxhommes.com/figures/harpies/
+podarge,Podarge,Ποδάργη,Monstres et créatures,Hors âge,f,"Harpie « aux pieds rapides », mère des chevaux d'Achille.",https://dechaosauxhommes.com/figures/podarge/
+grees,Grées,Γραῖαι,Monstres et créatures,Hors âge,fp,"Vieilles dès la naissance, elles se partagent un seul œil et une seule dent.",https://dechaosauxhommes.com/figures/grees/
+gorgones,Sthéno et Euryale,Γοργόνες,Monstres et créatures,Hors âge,fp,Les deux sœurs immortelles de Méduse.,https://dechaosauxhommes.com/figures/gorgones/
+meduse,Méduse,Μέδουσα,Monstres et créatures,Hors âge,f,Seule Gorgone mortelle ; son regard change en pierre. Décapitée par Persée.,https://dechaosauxhommes.com/figures/meduse/
+echidna,Échidna,Ἔχιδνα,Monstres et créatures,Hors âge,f,"Mi-femme mi-serpent, « mère de tous les monstres ».",https://dechaosauxhommes.com/figures/echidna/
+ladon,Ladon,Λάδων,Monstres et créatures,Hors âge,m,Dragon aux cent têtes qui garde les pommes d'or des Hespérides.,https://dechaosauxhommes.com/figures/ladon/
+thoosa,Thoosa,Θόωσα,"Nymphes, mer et fleuves",Hors âge,f,"Nymphe marine, mère du Cyclope Polyphème.",https://dechaosauxhommes.com/figures/thoosa/
+scylla,Scylla,Σκύλλα,Monstres et créatures,Hors âge,f,"Monstre à six têtes du détroit de Messine, face à Charybde. Filiation variable selon les auteurs.",https://dechaosauxhommes.com/figures/scylla/
+pegase,Pégase,Πήγασος,Monstres et créatures,Hors âge,m,"Cheval ailé jailli du cou de Méduse, dompté par Bellérophon.",https://dechaosauxhommes.com/figures/pegase/
+chrysaor,Chrysaor,Χρυσάωρ,Monstres et créatures,Hors âge,m,"« À l'épée d'or », né avec Pégase du cou de Méduse.",https://dechaosauxhommes.com/figures/chrysaor/
+geryon,Géryon,Γηρυών,Monstres et créatures,Hors âge,m,Géant à trois corps dont Héraclès vole les bœufs rouges (10e travail).,https://dechaosauxhommes.com/figures/geryon/
+orthos,Orthos,Ὄρθρος,Monstres et créatures,Hors âge,m,"Chien à deux têtes, gardien des bœufs de Géryon.",https://dechaosauxhommes.com/figures/orthos/
+cerbere,Cerbère,Κέρβερος,Monstres et créatures,Hors âge,m,"Chien à trois têtes gardien des Enfers, ramené au jour par Héraclès (12e travail).",https://dechaosauxhommes.com/figures/cerbere/
+hydre,Hydre de Lerne,Λερναία Ὕδρα,Monstres et créatures,Hors âge,f,"Serpent aux têtes qui repoussent, tué par Héraclès (2e travail).",https://dechaosauxhommes.com/figures/hydre/
+chimere,Chimère,Χίμαιρα,Monstres et créatures,Hors âge,f,"Lion, chèvre et serpent crachant le feu ; tuée par Bellérophon.",https://dechaosauxhommes.com/figures/chimere/
+aigle,Aigle du Caucase,,Monstres et créatures,Hors âge,m,"Il dévore chaque jour le foie de Prométhée, jusqu'à la flèche d'Héraclès.",https://dechaosauxhommes.com/figures/aigle/
+sphinx,Sphinx,Σφίγξ,Monstres et créatures,Hors âge,f,Lionne ailée à tête de femme ; elle se jette dans le vide quand Œdipe résout son énigme.,https://dechaosauxhommes.com/figures/sphinx/
+lion,Lion de Némée,,Monstres et créatures,Hors âge,m,"Fauve à la peau invulnérable, étouffé par Héraclès (1er travail).",https://dechaosauxhommes.com/figures/lion/
+circe,Circé,Κίρκη,Dieux et personnifications,Olympiens,f,"Magicienne de l'île d'Aiaié, qui change les compagnons d'Ulysse en porcs.",https://dechaosauxhommes.com/figures/circe/
+aietes,Aiétès,Αἰήτης,Mortels,Hommes,m,"Roi de Colchide, gardien de la Toison d'or.",https://dechaosauxhommes.com/figures/aietes/
+pasiphae,Pasiphaé,Πασιφάη,Mortels,Hommes,f,"Reine de Crète, épouse de Minos, mère du Minotaure.",https://dechaosauxhommes.com/figures/pasiphae/
+phaeton,Phaéton,Φαέθων,Héros et demi-dieux,Héros,m,Fils du Soleil qui perd le contrôle du char solaire ; foudroyé par Zeus.,https://dechaosauxhommes.com/figures/phaeton/
+heliades,Héliades,Ἡλιάδες,"Nymphes, mer et fleuves",Hors âge,fp,Changées en peupliers ; leurs larmes deviennent l'ambre.,https://dechaosauxhommes.com/figures/heliades/
+medee,Médée,Μήδεια,Mortels,Hommes,f,"Magicienne de Colchide qui aide Jason à prendre la Toison d'or, puis tue leurs enfants.",https://dechaosauxhommes.com/figures/medee/
+absyrtos,Absyrtos,Ἄψυρτος,Mortels,Hommes,m,"Frère de Médée, tué pendant la fuite des Argonautes.",https://dechaosauxhommes.com/figures/absyrtos/
+boree,Borée,Βορέας,Dieux et personnifications,Olympiens,m,"Vent du nord, ravisseur de la princesse athénienne Orithye.",https://dechaosauxhommes.com/figures/boree/
+zephyr,Zéphyr,Ζέφυρος,Dieux et personnifications,Olympiens,m,"Vent d'ouest, doux messager du printemps.",https://dechaosauxhommes.com/figures/zephyr/
+notos,Notos et Euros,,Dieux et personnifications,Olympiens,mp,Les deux autres vents principaux.,https://dechaosauxhommes.com/figures/notos/
+eosphoros,Éosphoros,Ἑωσφόρος,Dieux et personnifications,Olympiens,m,"L'étoile du matin, « porteur d'aurore ».",https://dechaosauxhommes.com/figures/eosphoros/
+astres,Astres,Ἄστρα,Dieux et personnifications,Olympiens,mp,"Les étoiles, enfants de l'Aurore.",https://dechaosauxhommes.com/figures/astres/
+memnon,Memnon,Μέμνων,Héros et demi-dieux,Héros,m,"Roi d'Éthiopie, allié de Troie, tué par Achille ; Zeus lui accorde l'immortalité.",https://dechaosauxhommes.com/figures/memnon/
+emathion,Émathion,Ἠμαθίων,Héros et demi-dieux,Héros,m,"Roi d'Arabie, tué par Héraclès.",https://dechaosauxhommes.com/figures/emathion/
+hecate,Hécate,Ἑκάτη,Dieux et personnifications,Olympiens,f,"Déesse des carrefours, de la magie et des nuits sans lune ; Zeus l'honore plus que toute autre.",https://dechaosauxhommes.com/figures/hecate/
+nike,Nikè,Νίκη,Dieux et personnifications,Olympiens,f,"La Victoire ailée, compagne de Zeus et d'Athéna.",https://dechaosauxhommes.com/figures/nike/
+kratos,Kratos,Κράτος,Dieux et personnifications,Olympiens,m,"La Puissance, qui enchaîne Prométhée au rocher.",https://dechaosauxhommes.com/figures/kratos/
+bia,Bia,Βία,Dieux et personnifications,Olympiens,f,La Force violente.,https://dechaosauxhommes.com/figures/bia/
+zelos,Zélos,Ζῆλος,Dieux et personnifications,Olympiens,m,"L'Ardeur, l'émulation.",https://dechaosauxhommes.com/figures/zelos/
+deucalion,Deucalion,Δευκαλίων,Héros et demi-dieux,Héros,m,Fils de Prométhée. Il survit au Déluge dans un coffre avec Pyrrha et devient le père de la nouvelle humanité.,https://dechaosauxhommes.com/figures/deucalion/
+pandore,Pandore,Πανδώρα,Mortels,Hommes,f,"La première femme, façonnée par Héphaïstos et parée par les dieux. Elle ouvre la jarre d'où s'échappent les maux ; seule l'Espérance reste au fond.",https://dechaosauxhommes.com/figures/pandore/
+pyrrha,Pyrrha,Πύρρα,Mortels,Hommes,f,"Fille d'Épiméthée et de Pandore, épouse de Deucalion.",https://dechaosauxhommes.com/figures/pyrrha/
+premiers,Les premiers hommes,,Humanité,Hommes,mp,"Selon Apollodore, Prométhée façonne les hommes avec de l'eau et de la terre. Hésiode raconte cinq races successives : or, argent, bronze, héros, fer.",https://dechaosauxhommes.com/figures/premiers/
+humanite,La nouvelle humanité,,Humanité,Hommes,f,"Les pierres jetées par Deucalion deviennent des hommes, celles de Pyrrha des femmes.",https://dechaosauxhommes.com/figures/humanite/
+hellen,Hellen,Ἕλλην,Héros et demi-dieux,Héros,m,"Roi de Phthie, ancêtre éponyme de tous les Grecs.",https://dechaosauxhommes.com/figures/hellen/
+amphictyon,Amphictyon,Ἀμφικτύων,Héros et demi-dieux,Héros,m,"Roi d'Athènes, fondateur légendaire de l'Amphictyonie de Delphes.",https://dechaosauxhommes.com/figures/amphictyon/
+doros,Doros,Δῶρος,Héros et demi-dieux,Héros,m,"Fils d'Hellen, éponyme des Doriens.",https://dechaosauxhommes.com/figures/doros/
+xouthos,Xouthos,Ξοῦθος,Héros et demi-dieux,Héros,m,"Fils d'Hellen, époux de la princesse athénienne Créuse.",https://dechaosauxhommes.com/figures/xouthos/
+eole,Éole,Αἴολος,Héros et demi-dieux,Héros,m,"Roi de Thessalie, éponyme des Éoliens (à ne pas confondre avec le maître des vents).",https://dechaosauxhommes.com/figures/eole/
+ion,Ion,Ἴων,Héros et demi-dieux,Héros,m,"Éponyme des Ioniens. Selon Euripide, véritable fils d'Apollon.",https://dechaosauxhommes.com/figures/ion/
+achaios,Achaïos,Ἀχαιός,Héros et demi-dieux,Héros,m,Éponyme des Achéens.,https://dechaosauxhommes.com/figures/achaios/
+sisyphe,Sisyphe,Σίσυφος,Mortels,Hommes,m,"Roi de Corinthe, le plus rusé des mortels, condamné à rouler éternellement un rocher.",https://dechaosauxhommes.com/figures/sisyphe/
+athamas,Athamas,Ἀθάμας,Mortels,Hommes,m,"Roi de Béotie, rendu fou par Héra.",https://dechaosauxhommes.com/figures/athamas/
+crethee,Créthée,Κρηθεύς,Mortels,Hommes,m,Fondateur d'Iolcos.,https://dechaosauxhommes.com/figures/crethee/
+salmonee,Salmonée,Σαλμωνεύς,Mortels,Hommes,m,Roi qui imite le tonnerre de Zeus avec un char de bronze ; foudroyé.,https://dechaosauxhommes.com/figures/salmonee/
+eolides,Autres enfants d'Éole,,Mortels,Hommes,xp,Les nombreux fils et filles d'Éole et d'Énarété.,https://dechaosauxhommes.com/figures/eolides/
+glaucos,Glaucos (de Corinthe),Γλαῦκος,Mortels,Hommes,m,"Roi de Corinthe, dévoré par ses propres juments.",https://dechaosauxhommes.com/figures/glaucos/
+bellerophon,Bellérophon,Βελλεροφῶν,Héros et demi-dieux,Héros,m,"Dompteur de Pégase, vainqueur de la Chimère et des Amazones.",https://dechaosauxhommes.com/figures/bellerophon/
+hippolochos,Hippolochos,Ἱππόλοχος,Mortels,Hommes,m,Roi de Lycie.,https://dechaosauxhommes.com/figures/hippolochos/
+glaucos2,Glaucos (de Lycie),Γλαῦκος,Héros et demi-dieux,Héros,m,Allié de Troie ; il échange avec Diomède ses armes d'or contre des armes de bronze.,https://dechaosauxhommes.com/figures/glaucos2/
+phrixos,Phrixos,Φρίξος,Héros et demi-dieux,Héros,m,"Sauvé du sacrifice par le bélier à la Toison d'or, qu'il emmène en Colchide.",https://dechaosauxhommes.com/figures/phrixos/
+helle,Hellé,Ἕλλη,Mortels,Hommes,f,Tombée du bélier volant dans le détroit qui portera son nom : l'Hellespont.,https://dechaosauxhommes.com/figures/helle/
+nephele,Néphélé,Νεφέλη,Dieux et personnifications,Olympiens,f,"La Nuée, première épouse d'Athamas.",https://dechaosauxhommes.com/figures/nephele/
+ino,Ino,Ἰνώ,Mortels,Hommes,f,"Fille de Cadmos, nourrice de Dionysos ; devenue la déesse marine Leucothée.",https://dechaosauxhommes.com/figures/ino/
+melicerte,Mélicerte,Μελικέρτης,Dieux et personnifications,Olympiens,m,Il se jette à la mer avec sa mère et devient le dieu marin Palémon.,https://dechaosauxhommes.com/figures/melicerte/
+tyro,Tyro,Τυρώ,Mortels,Hommes,f,"Princesse aimée de Poséidon, qui prend l'apparence du fleuve Énipée.",https://dechaosauxhommes.com/figures/tyro/
+eson,Éson,Αἴσων,Mortels,Hommes,m,"Roi d'Iolcos dépossédé par son demi-frère Pélias, rajeuni par Médée.",https://dechaosauxhommes.com/figures/eson/
+pheres,Phérès,Φέρης,Mortels,Hommes,m,Fondateur de la cité de Phères.,https://dechaosauxhommes.com/figures/pheres/
+admete,Admète,Ἄδμητος,Héros et demi-dieux,Héros,m,"Roi de Phères, servi un an par Apollon ; son épouse accepte de mourir à sa place.",https://dechaosauxhommes.com/figures/admete/
+alceste,Alceste,Ἄλκηστις,Héros et demi-dieux,Héros,f,Épouse qui donne sa vie pour Admète ; Héraclès l'arrache à la Mort.,https://dechaosauxhommes.com/figures/alceste/
+pelias,Pélias,Πελίας,Mortels,Hommes,m,Usurpateur d'Iolcos qui envoie Jason chercher la Toison d'or.,https://dechaosauxhommes.com/figures/pelias/
+nelee,Nélée,Νηλεύς,Mortels,Hommes,m,Roi de Pylos ; Héraclès tue onze de ses douze fils.,https://dechaosauxhommes.com/figures/nelee/
+jason,Jason,Ἰάσων,Héros et demi-dieux,Héros,m,"Chef des Argonautes, conquérant de la Toison d'or avec l'aide de Médée.",https://dechaosauxhommes.com/figures/jason/
+nestor,Nestor,Νέστωρ,Héros et demi-dieux,Héros,m,"Roi de Pylos, le plus âgé et le plus sage des Grecs devant Troie.",https://dechaosauxhommes.com/figures/nestor/
+antiloque,Antiloque,Ἀντίλοχος,Héros et demi-dieux,Héros,m,"Fils de Nestor, tué par Memnon devant Troie.",https://dechaosauxhommes.com/figures/antiloque/
+chloris,Chloris,Χλῶρις,Mortels,Hommes,f,"Seule survivante des Niobides, épouse de Nélée.",https://dechaosauxhommes.com/figures/chloris/
+libye,Libye,Λιβύη,Mortels,Hommes,f,Princesse éponyme de la Libye.,https://dechaosauxhommes.com/figures/libye/
+memphis,Memphis,Μέμφις,"Nymphes, mer et fleuves",Hors âge,f,"Fille du Nil, épouse d'Épaphos.",https://dechaosauxhommes.com/figures/memphis/
+anchinoe,Anchinoé,Ἀγχινόη,"Nymphes, mer et fleuves",Hors âge,f,"Fille du Nil, épouse de Bélos.",https://dechaosauxhommes.com/figures/anchinoe/
+agenor,Agénor,Ἀγήνωρ,Mortels,Hommes,m,Roi de Tyr en Phénicie.,https://dechaosauxhommes.com/figures/agenor/
+belos,Bélos,Βῆλος,Mortels,Hommes,m,Roi d'Égypte.,https://dechaosauxhommes.com/figures/belos/
+cadmos,Cadmos,Κάδμος,Héros et demi-dieux,Héros,m,Fondateur de Thèbes et tueur du dragon d'Arès ; il apporte l'alphabet aux Grecs.,https://dechaosauxhommes.com/figures/cadmos/
+phenix,Phénix et Cilix,,Mortels,Hommes,mp,"Frères de Cadmos et d'Europe, partis à la recherche de leur sœur.",https://dechaosauxhommes.com/figures/phenix/
+harmonie,Harmonie,Ἁρμονία,Dieux et personnifications,Olympiens,f,"Fille d'Arès et d'Aphrodite. Son collier, cadeau de noces, porte malheur à ses descendants.",https://dechaosauxhommes.com/figures/harmonie/
+agave,Agavé,Ἀγαυή,Mortels,Hommes,f,"Prise de délire bachique, elle met en pièces son propre fils Penthée.",https://dechaosauxhommes.com/figures/agave/
+autonoe,Autonoé,Αὐτονόη,Mortels,Hommes,f,"Fille de Cadmos, mère d'Actéon.",https://dechaosauxhommes.com/figures/autonoe/
+polydoros,Polydoros,Πολύδωρος,Mortels,Hommes,m,Roi de Thèbes.,https://dechaosauxhommes.com/figures/polydoros/
+echion,Échion,Ἐχίων,Mortels,Hommes,m,"L'un des Spartes, guerriers nés des dents du dragon semées par Cadmos.",https://dechaosauxhommes.com/figures/echion/
+penthee,Penthée,Πενθεύς,Mortels,Hommes,m,Roi de Thèbes qui refuse le culte de Dionysos ; déchiré par les Bacchantes.,https://dechaosauxhommes.com/figures/penthee/
+acteon,Actéon,Ἀκταίων,Héros et demi-dieux,Héros,m,"Chasseur qui surprend Artémis au bain ; changé en cerf, il est dévoré par ses chiens.",https://dechaosauxhommes.com/figures/acteon/
+labdacos,Labdacos,Λάβδακος,Mortels,Hommes,m,"Roi de Thèbes, ancêtre de la lignée maudite des Labdacides.",https://dechaosauxhommes.com/figures/labdacos/
+laios,Laïos,Λάϊος,Mortels,Hommes,m,"Roi de Thèbes, tué sans le savoir par son fils Œdipe.",https://dechaosauxhommes.com/figures/laios/
+menecee,Ménécée,Μενοικεύς,Mortels,Hommes,m,"Descendant des Spartes, père de Jocaste et de Créon.",https://dechaosauxhommes.com/figures/menecee/
+jocaste,Jocaste,Ἰοκάστη,Mortels,Hommes,f,"Reine de Thèbes, épouse de Laïos puis, sans le savoir, de son fils Œdipe.",https://dechaosauxhommes.com/figures/jocaste/
+creon,Créon,Κρέων,Mortels,Hommes,m,Roi de Thèbes qui condamne Antigone.,https://dechaosauxhommes.com/figures/creon/
+oedipe,Œdipe,Οἰδίπους,Héros et demi-dieux,Héros,m,"Il résout l'énigme du Sphinx, tue son père et épouse sa mère sans le savoir.",https://dechaosauxhommes.com/figures/oedipe/
+eteocle,Étéocle,Ἐτεοκλῆς,Mortels,Hommes,m,Roi de Thèbes ; il s'entretue avec son frère Polynice.,https://dechaosauxhommes.com/figures/eteocle/
+polynice,Polynice,Πολυνείκης,Mortels,Hommes,m,Il mène les Sept contre Thèbes.,https://dechaosauxhommes.com/figures/polynice/
+antigone,Antigone,Ἀντιγόνη,Héros et demi-dieux,Héros,f,Elle ensevelit son frère Polynice malgré l'interdit de Créon.,https://dechaosauxhommes.com/figures/antigone/
+ismene,Ismène,Ἰσμήνη,Mortels,Hommes,f,"Sœur d'Antigone, qui n'ose pas la suivre.",https://dechaosauxhommes.com/figures/ismene/
+thersandre,Thersandre,Θέρσανδρος,Mortels,Hommes,m,L'un des Épigones qui prennent Thèbes.,https://dechaosauxhommes.com/figures/thersandre/
+niobe,Niobé,Νιόβη,Mortels,Hommes,f,Reine de Thèbes qui se vante d'avoir plus d'enfants que Léto ; changée en rocher qui pleure.,https://dechaosauxhommes.com/figures/niobe/
+niobides,Niobides,Νιοβίδαι,Mortels,Hommes,xp,"Les enfants de Niobé, tués par les flèches des jumeaux divins.",https://dechaosauxhommes.com/figures/niobides/
+pelops,Pélops,Πέλοψ,Héros et demi-dieux,Héros,m,"Servi aux dieux par son père, ressuscité. Il gagne Hippodamie à la course de chars et donne son nom au Péloponnèse.",https://dechaosauxhommes.com/figures/pelops/
+oenomaos,Œnomaos,Οἰνόμαος,Mortels,Hommes,m,Roi de Pise qui défie à la course les prétendants de sa fille.,https://dechaosauxhommes.com/figures/oenomaos/
+hippodamie,Hippodamie,Ἱπποδάμεια,Mortels,Hommes,f,"Épouse de Pélops, mère des Pélopides.",https://dechaosauxhommes.com/figures/hippodamie/
+atree,Atrée,Ἀτρεύς,Mortels,Hommes,m,Roi de Mycènes qui sert à son frère Thyeste la chair de ses propres enfants.,https://dechaosauxhommes.com/figures/atree/
+thyeste,Thyeste,Θυέστης,Mortels,Hommes,m,Frère et rival d'Atrée.,https://dechaosauxhommes.com/figures/thyeste/
+pitthee,Pitthée,Πιτθεύς,Mortels,Hommes,m,"Roi de Trézène, grand-père de Thésée.",https://dechaosauxhommes.com/figures/pitthee/
+nicippe,Nicippé,Νικίππη,Mortels,Hommes,f,"Fille de Pélops, mère d'Eurysthée.",https://dechaosauxhommes.com/figures/nicippe/
+aerope,Aéropé,Ἀερόπη,Mortels,Hommes,f,"Petite-fille de Minos, épouse d'Atrée et amante de Thyeste.",https://dechaosauxhommes.com/figures/aerope/
+catree,Catrée,Κατρεύς,Mortels,Hommes,m,"Roi de Crète, tué par son fils qui ne l'a pas reconnu.",https://dechaosauxhommes.com/figures/catree/
+pelopia,Pélopia,Πελόπεια,Mortels,Hommes,f,"Fille de Thyeste, mère d'Égisthe par son propre père.",https://dechaosauxhommes.com/figures/pelopia/
+agamemnon,Agamemnon,Ἀγαμέμνων,Héros et demi-dieux,Héros,m,"Roi de Mycènes, chef des Grecs devant Troie, assassiné à son retour.",https://dechaosauxhommes.com/figures/agamemnon/
+menelas,Ménélas,Μενέλαος,Héros et demi-dieux,Héros,m,"Roi de Sparte, époux d'Hélène.",https://dechaosauxhommes.com/figures/menelas/
+egisthe,Égisthe,Αἴγισθος,Mortels,Hommes,m,Amant de Clytemnestre et meurtrier d'Agamemnon.,https://dechaosauxhommes.com/figures/egisthe/
+iphigenie,Iphigénie,Ἰφιγένεια,Héros et demi-dieux,Héros,f,Sacrifiée à Aulis pour obtenir les vents ; sauvée par Artémis selon d'autres versions.,https://dechaosauxhommes.com/figures/iphigenie/
+electre_a,Électre,Ἠλέκτρα,Héros et demi-dieux,Héros,f,Fille d'Agamemnon ; elle pousse son frère Oreste à venger leur père.,https://dechaosauxhommes.com/figures/electre-a/
+oreste,Oreste,Ὀρέστης,Héros et demi-dieux,Héros,m,"Il venge son père en tuant sa mère ; poursuivi par les Érinyes, acquitté par l'Aréopage.",https://dechaosauxhommes.com/figures/oreste/
+chrysothemis,Chrysothémis,Χρυσόθεμις,Mortels,Hommes,f,Sœur d'Électre et d'Oreste.,https://dechaosauxhommes.com/figures/chrysothemis/
+hermione,Hermione,Ἑρμιόνη,Mortels,Hommes,f,"Fille d'Hélène, épouse de Néoptolème puis d'Oreste.",https://dechaosauxhommes.com/figures/hermione/
+tisamene,Tisamène,Τισαμενός,Mortels,Hommes,m,"Dernier roi achéen de Mycènes, chassé par les Héraclides selon Pausanias, tué en les combattant selon Apollodore.",https://dechaosauxhommes.com/figures/tisamene/
+clytemnestre,Clytemnestre,Κλυταιμνήστρα,Mortels,Hommes,f,Reine de Mycènes qui tue Agamemnon pour venger Iphigénie.,https://dechaosauxhommes.com/figures/clytemnestre/
+castor,Castor,Κάστωρ,Héros et demi-dieux,Héros,m,"Dompteur de chevaux, le Dioscure mortel, jumeau de Pollux.",https://dechaosauxhommes.com/figures/castor/
+tyndare,Tyndare,Τυνδάρεως,Mortels,Hommes,m,Roi de Sparte ; il fait jurer aux prétendants d'Hélène de défendre son futur mari.,https://dechaosauxhommes.com/figures/tyndare/
+icarios,Icarios,Ἰκάριος,Mortels,Hommes,m,"Frère de Tyndare, père de Pénélope.",https://dechaosauxhommes.com/figures/icarios/
+penelope,Pénélope,Πηνελόπη,Héros et demi-dieux,Héros,f,"Épouse fidèle d'Ulysse, qui défait chaque nuit la toile tissée le jour.",https://dechaosauxhommes.com/figures/penelope/
+thestios,Thestios,Θέστιος,Mortels,Hommes,m,Roi de Pleuron en Étolie.,https://dechaosauxhommes.com/figures/thestios/
+althee,Althée,Ἀλθαία,Mortels,Hommes,f,Elle jette au feu le tison auquel est liée la vie de son fils Méléagre.,https://dechaosauxhommes.com/figures/althee/
+oenee,Œnée,Οἰνεύς,Mortels,Hommes,m,Roi de Calydon qui oublie Artémis dans ses sacrifices ; la déesse envoie le sanglier.,https://dechaosauxhommes.com/figures/oenee/
+meleagre,Méléagre,Μελέαγρος,Héros et demi-dieux,Héros,m,"Héros de la chasse au sanglier de Calydon, Argonaute.",https://dechaosauxhommes.com/figures/meleagre/
+dejanire,Déjanire,Δηιάνειρα,Mortels,Hommes,f,"Épouse d'Héraclès, qu'elle tue sans le vouloir avec la tunique empoisonnée de Nessos.",https://dechaosauxhommes.com/figures/dejanire/
+tydee,Tydée,Τυδεύς,Héros et demi-dieux,Héros,m,L'un des Sept contre Thèbes.,https://dechaosauxhommes.com/figures/tydee/
+diomede,Diomède,Διομήδης,Héros et demi-dieux,Héros,m,"Roi d'Argos ; devant Troie, il blesse Aphrodite et Arès.",https://dechaosauxhommes.com/figures/diomede/
+gorgophone,Gorgophoné,Γοργοφόνη,Mortels,Hommes,f,"Fille de Persée, mère de Tyndare et d'Icarios.",https://dechaosauxhommes.com/figures/gorgophone/
+oebalos,Œbalos,Οἴβαλος,Mortels,Hommes,m,Roi de Sparte.,https://dechaosauxhommes.com/figures/oebalos/
+sparta,Sparta,Σπάρτη,Mortels,Hommes,f,"Fille du roi Eurotas, éponyme de Sparte.",https://dechaosauxhommes.com/figures/sparta/
+eurydice_a,Eurydice (d'Argos),Εὐρυδίκη,Mortels,Hommes,f,"Épouse d'Acrisios, mère de Danaé.",https://dechaosauxhommes.com/figures/eurydice-a/
+acrisios,Acrisios,Ἀκρίσιος,Mortels,Hommes,m,"Roi d'Argos, tué par le disque de son petit-fils Persée, comme l'oracle l'avait annoncé.",https://dechaosauxhommes.com/figures/acrisios/
+proetos,Prœtos,Προῖτος,Mortels,Hommes,m,"Roi de Tirynthe, jumeau rival d'Acrisios ; il envoie Bellérophon à la mort en Lycie.",https://dechaosauxhommes.com/figures/proetos/
+abas,Abas,Ἄβας,Mortels,Hommes,m,Roi d'Argos.,https://dechaosauxhommes.com/figures/abas/
+lyncee,Lyncée,Λυγκεύς,Mortels,Hommes,m,Seul fils d'Égyptos épargné par son épouse la nuit des noces.,https://dechaosauxhommes.com/figures/lyncee/
+hypermnestre,Hypermnestre,Ὑπερμνήστρα,Mortels,Hommes,f,La seule Danaïde qui épargne son époux.,https://dechaosauxhommes.com/figures/hypermnestre/
+amymone,Amymone,Ἀμυμώνη,Mortels,Hommes,f,"Danaïde aimée de Poséidon, qui fait jaillir pour elle une source.",https://dechaosauxhommes.com/figures/amymone/
+danaides,Autres Danaïdes,Δαναΐδες,Mortels,Hommes,fp,"Quarante-neuf sœurs qui tuent leurs maris ; aux Enfers, elles remplissent un tonneau sans fond.",https://dechaosauxhommes.com/figures/danaides/
+fils_egyptos,Fils d'Égyptos,,Mortels,Hommes,mp,"Les cinquante fils d'Égyptos, époux forcés des Danaïdes.",https://dechaosauxhommes.com/figures/fils-egyptos/
+danaos,Danaos,Δαναός,Mortels,Hommes,m,Roi d'Argos ; Homère appelle les Grecs « Danaens » d'après lui.,https://dechaosauxhommes.com/figures/danaos/
+egyptos,Égyptos,Αἴγυπτος,Mortels,Hommes,m,Roi éponyme de l'Égypte.,https://dechaosauxhommes.com/figures/egyptos/
+cephee,Céphée,Κηφεύς,Mortels,Hommes,m,Roi d'Éthiopie.,https://dechaosauxhommes.com/figures/cephee/
+cassiopee,Cassiopée,Κασσιόπεια,Mortels,Hommes,f,Reine d'Éthiopie dont l'orgueil offense les Néréides.,https://dechaosauxhommes.com/figures/cassiopee/
+andromede,Andromède,Ἀνδρομέδα,Héros et demi-dieux,Héros,f,"Offerte au monstre marin, délivrée par Persée qui l'épouse.",https://dechaosauxhommes.com/figures/andromede/
+nauplios,Nauplios,Ναύπλιος,Héros et demi-dieux,Héros,m,"Navigateur, fondateur de Nauplie ; il venge son fils en égarant la flotte grecque.",https://dechaosauxhommes.com/figures/nauplios/
+palamede,Palamède,Παλαμήδης,Héros et demi-dieux,Héros,m,Inventeur rusé qui démasque la folie feinte d'Ulysse ; lapidé sur une fausse accusation.,https://dechaosauxhommes.com/figures/palamede/
+alcee,Alcée,Ἀλκαῖος,Mortels,Hommes,m,"Roi de Tirynthe, père d'Amphitryon. Héraclès, élevé comme son petit-fils, en tire le surnom d'Alcide.",https://dechaosauxhommes.com/figures/alcee/
+electryon,Électryon,Ἠλεκτρύων,Mortels,Hommes,m,"Roi de Mycènes, père d'Alcmène.",https://dechaosauxhommes.com/figures/electryon/
+sthenelos,Sthénélos,Σθένελος,Mortels,Hommes,m,Roi de Mycènes.,https://dechaosauxhommes.com/figures/sthenelos/
+anaxo,Anaxo,Ἀναξώ,Mortels,Hommes,f,"Fille d'Alcée, épouse de son oncle Électryon.",https://dechaosauxhommes.com/figures/anaxo/
+perses_p,Persès (fils de Persée),Πέρσης,Mortels,Hommes,m,"Laissé en Éthiopie, il serait l'ancêtre des rois de Perse.",https://dechaosauxhommes.com/figures/perses-p/
+amphitryon,Amphitryon,Ἀμφιτρύων,Héros et demi-dieux,Héros,m,Époux d'Alcmène ; Zeus prend son apparence pour la séduire.,https://dechaosauxhommes.com/figures/amphitryon/
+eurysthee,Eurysthée,Εὐρυσθεύς,Mortels,Hommes,m,Roi de Mycènes qui impose à Héraclès les douze travaux.,https://dechaosauxhommes.com/figures/eurysthee/
+iphicles,Iphiclès,Ἰφικλῆς,Héros et demi-dieux,Héros,m,"Demi-frère jumeau d'Héraclès, né la même nuit.",https://dechaosauxhommes.com/figures/iphicles/
+iolaos,Iolaos,Ἰόλαος,Héros et demi-dieux,Héros,m,Neveu et compagnon d'Héraclès ; il brûle les cous de l'Hydre.,https://dechaosauxhommes.com/figures/iolaos/
+hyllos,Hyllos,Ὕλλος,Héros et demi-dieux,Héros,m,"Fils d'Héraclès, chef des Héraclides.",https://dechaosauxhommes.com/figures/hyllos/
+alexiares,Alexiarès et Anicétos,,Dieux et personnifications,Olympiens,mp,Fils d'Héraclès divinisé et d'Hébé.,https://dechaosauxhommes.com/figures/alexiares/
+heraclides,Retour des Héraclides,Ἡρακλεῖδαι,Héros et demi-dieux,Héros,mp,"Les descendants d'Héraclès conquièrent le Péloponnèse : rois doriens d'Argos, de Messénie et de Sparte.",https://dechaosauxhommes.com/figures/heraclides/
+erichthonios,Érichthonios (d'Athènes),Ἐριχθόνιος,Héros et demi-dieux,Héros,m,"Né de la Terre, élevé par Athéna ; roi d'Athènes, inventeur du char à quatre chevaux.",https://dechaosauxhommes.com/figures/erichthonios/
+pandion,Pandion Ier,Πανδίων,Mortels,Hommes,m,Roi d'Athènes.,https://dechaosauxhommes.com/figures/pandion/
+erechthee,Érechthée,Ἐρεχθεύς,Mortels,Hommes,m,Roi d'Athènes qui sacrifie sa fille pour sauver la cité.,https://dechaosauxhommes.com/figures/erechthee/
+procne,Procné et Philomèle,,Mortels,Hommes,fp,"Sœurs athéniennes au destin tragique, métamorphosées en oiseaux.",https://dechaosauxhommes.com/figures/procne/
+creuse_a,Créuse (d'Athènes),Κρέουσα,Mortels,Hommes,f,"Princesse athénienne, mère d'Ion.",https://dechaosauxhommes.com/figures/creuse-a/
+orithye,Orithye,Ὠρείθυια,Mortels,Hommes,f,Princesse enlevée par Borée sur les bords de l'Ilissos.,https://dechaosauxhommes.com/figures/orithye/
+cecrops2,Cécrops II,Κέκροψ,Mortels,Hommes,m,Roi d'Athènes.,https://dechaosauxhommes.com/figures/cecrops2/
+pandion2,Pandion II,Πανδίων,Mortels,Hommes,m,"Roi d'Athènes chassé par ses cousins, père d'Égée.",https://dechaosauxhommes.com/figures/pandion2/
+egee,Égée,Αἰγεύς,Mortels,Hommes,m,"Roi d'Athènes. Croyant son fils mort à la vue de la voile noire, il se précipite du haut de l'Acropole selon Apollodore, dans la mer qui porte son nom selon d'autres.",https://dechaosauxhommes.com/figures/egee/
+aethra,Æthra,Αἴθρα,Mortels,Hommes,f,"Princesse de Trézène, mère de Thésée.",https://dechaosauxhommes.com/figures/aethra/
+thesee,Thésée,Θησεύς,Héros et demi-dieux,Héros,m,"Vainqueur du Minotaure, roi d'Athènes qui unifie l'Attique.",https://dechaosauxhommes.com/figures/thesee/
+medos,Médos,Μῆδος,Mortels,Hommes,m,"Fils d'Égée et de Médée, éponyme des Mèdes.",https://dechaosauxhommes.com/figures/medos/
+calais,Calaïs et Zétès,Βορεάδαι,Héros et demi-dieux,Héros,mp,Argonautes qui chassent les Harpies.,https://dechaosauxhommes.com/figures/calais/
+ariane,Ariane,Ἀριάδνη,Héros et demi-dieux,Héros,f,"Elle donne à Thésée le fil du Labyrinthe ; abandonnée à Naxos, épousée par Dionysos.",https://dechaosauxhommes.com/figures/ariane/
+phedre,Phèdre,Φαίδρα,Mortels,Hommes,f,"Épouse de Thésée, éprise de son beau-fils Hippolyte.",https://dechaosauxhommes.com/figures/phedre/
+androgee,Androgée,Ἀνδρόγεως,Mortels,Hommes,m,Fils de Minos tué en Attique ; Athènes paie sa mort du tribut au Minotaure.,https://dechaosauxhommes.com/figures/androgee/
+deucalion_c,Deucalion (de Crète),Δευκαλίων,Mortels,Hommes,m,"Fils de Minos, roi de Crète.",https://dechaosauxhommes.com/figures/deucalion-c/
+idomenee,Idoménée,Ἰδομενεύς,Héros et demi-dieux,Héros,m,"Roi de Crète, l'un des chefs grecs devant Troie.",https://dechaosauxhommes.com/figures/idomenee/
+minotaure,Minotaure,Μινώταυρος,Monstres et créatures,Hors âge,m,"Homme à tête de taureau enfermé dans le Labyrinthe de Dédale, tué par Thésée.",https://dechaosauxhommes.com/figures/minotaure/
+taureau,Taureau de Crète,,Monstres et créatures,Hors âge,m,Envoyé par Poséidon à Minos ; capturé par Héraclès (7e travail).,https://dechaosauxhommes.com/figures/taureau/
+euryale_m,Euryalé (fille de Minos),Εὐρυάλη,Mortels,Hommes,f,Mère du chasseur Orion.,https://dechaosauxhommes.com/figures/euryale-m/
+orion,Orion,Ὠρίων,Héros et demi-dieux,Héros,m,Chasseur géant qui marche sur la mer ; devenu constellation.,https://dechaosauxhommes.com/figures/orion/
+fils_ariane,Fils d'Ariane,,Mortels,Hommes,mp,"Vignerons et rois des îles, fils de Dionysos.",https://dechaosauxhommes.com/figures/fils-ariane/
+acamas,Acamas et Démophon,,Héros et demi-dieux,Héros,mp,Ils sont dans le cheval de Troie et délivrent leur grand-mère Æthra.,https://dechaosauxhommes.com/figures/acamas/
+hippolyte,Hippolyte,Ἱππόλυτος,Héros et demi-dieux,Héros,m,"Fils chaste de Thésée, victime de la calomnie de Phèdre.",https://dechaosauxhommes.com/figures/hippolyte/
+hippolyta,Hippolyté (Amazone),Ἱππολύτη,Héros et demi-dieux,Héros,f,Reine des Amazones dont Héraclès prend la ceinture (9e travail).,https://dechaosauxhommes.com/figures/hippolyta/
+penthesilee,Penthésilée,Πενθεσίλεια,Héros et demi-dieux,Héros,f,"Reine des Amazones, tuée par Achille devant Troie.",https://dechaosauxhommes.com/figures/penthesilee/
+otrera,Otréra,Ὀτρηρή,Héros et demi-dieux,Héros,f,"Reine des Amazones, fondatrice du temple d'Artémis à Éphèse.",https://dechaosauxhommes.com/figures/otrera/
+endeis,Endéis,Ἐνδηΐς,Mortels,Hommes,f,Mère de Pélée et de Télamon.,https://dechaosauxhommes.com/figures/endeis/
+pelee,Pélée,Πηλεύς,Héros et demi-dieux,Héros,m,"Argonaute, époux de la Néréide Thétis ; à leurs noces, Éris lance la pomme de discorde.",https://dechaosauxhommes.com/figures/pelee/
+telamon,Télamon,Τελαμών,Héros et demi-dieux,Héros,m,"Argonaute, compagnon d'Héraclès contre Troie.",https://dechaosauxhommes.com/figures/telamon/
+phocos,Phocos,Φῶκος,Mortels,Hommes,m,Tué par ses demi-frères Pélée et Télamon.,https://dechaosauxhommes.com/figures/phocos/
+achille,Achille,Ἀχιλλεύς,Héros et demi-dieux,Héros,m,"Le meilleur des Grecs devant Troie, invulnérable sauf au talon ; il tue Hector.",https://dechaosauxhommes.com/figures/achille/
+deidamie,Déidamie,Δηιδάμεια,Mortels,Hommes,f,"Princesse de Skyros, où Achille se cache déguisé en fille.",https://dechaosauxhommes.com/figures/deidamie/
+neoptoleme,Néoptolème,Νεοπτόλεμος,Héros et demi-dieux,Héros,m,Aussi nommé Pyrrhus ; il tue Priam lors du sac de Troie.,https://dechaosauxhommes.com/figures/neoptoleme/
+molossos,Molossos,Μολοσσός,Mortels,Hommes,m,"Ancêtre d'Olympias, la mère d'Alexandre le Grand.",https://dechaosauxhommes.com/figures/molossos/
+ajax,Ajax (le Grand),Αἴας,Héros et demi-dieux,Héros,m,Rempart des Grecs devant Troie ; il se tue après avoir perdu les armes d'Achille.,https://dechaosauxhommes.com/figures/ajax/
+teucros_a,Teucros (l'archer),Τεῦκρος,Héros et demi-dieux,Héros,m,"Meilleur archer des Grecs, demi-frère d'Ajax.",https://dechaosauxhommes.com/figures/teucros-a/
+hesione,Hésione,Ἡσιόνη,Mortels,Hommes,f,Princesse troyenne délivrée d'un monstre marin par Héraclès.,https://dechaosauxhommes.com/figures/hesione/
+actor,Actor,Ἄκτωρ,Mortels,Hommes,m,"Roi d'Oponte, second époux d'Égine.",https://dechaosauxhommes.com/figures/actor/
+menoetios_o,Ménœtios (d'Oponte),Μενοίτιος,Mortels,Hommes,m,"Argonaute, père de Patrocle.",https://dechaosauxhommes.com/figures/menoetios-o/
+patrocle,Patrocle,Πάτροκλος,Héros et demi-dieux,Héros,m,"Compagnon d'Achille, tué par Hector sous les armes de son ami.",https://dechaosauxhommes.com/figures/patrocle/
+xanthos,Xanthos et Balios,,Monstres et créatures,Hors âge,mp,Xanthos annonce à Achille sa mort prochaine.,https://dechaosauxhommes.com/figures/xanthos/
+teucros_r,Teucros (roi de Troade),Τεῦκρος,Héros et demi-dieux,Héros,m,Premier roi de Troade ; les Troyens sont parfois appelés Teucriens.,https://dechaosauxhommes.com/figures/teucros-r/
+batia,Batia,Βάτεια,Mortels,Hommes,f,"Fille de Teucros, épouse de Dardanos.",https://dechaosauxhommes.com/figures/batia/
+erichthonios_t,Érichthonios (de Dardanie),Ἐριχθόνιος,Mortels,Hommes,m,"Le plus riche des hommes, maître de trois mille juments.",https://dechaosauxhommes.com/figures/erichthonios-t/
+tros,Trôs,Τρώς,Mortels,Hommes,m,Roi éponyme de Troie et des Troyens.,https://dechaosauxhommes.com/figures/tros/
+ilos,Ilos,Ἶλος,Mortels,Hommes,m,"Fondateur d'Ilion, la cité de Troie.",https://dechaosauxhommes.com/figures/ilos/
+assaracos,Assaracos,Ἀσσάρακος,Mortels,Hommes,m,Roi de Dardanie.,https://dechaosauxhommes.com/figures/assaracos/
+ganymede,Ganymède,Γανυμήδης,Héros et demi-dieux,Héros,m,"Le plus beau des mortels, enlevé par l'aigle de Zeus pour servir d'échanson aux dieux.",https://dechaosauxhommes.com/figures/ganymede/
+laomedon,Laomédon,Λαομέδων,Mortels,Hommes,m,Roi de Troie qui refuse de payer Apollon et Poséidon pour ses remparts.,https://dechaosauxhommes.com/figures/laomedon/
+priam,Priam,Πρίαμος,Mortels,Hommes,m,"Dernier roi de Troie, père de cinquante fils.",https://dechaosauxhommes.com/figures/priam/
+hecube,Hécube,Ἑκάβη,Mortels,Hommes,f,Reine de Troie.,https://dechaosauxhommes.com/figures/hecube/
+tithon,Tithon,Τιθωνός,Mortels,Hommes,m,"Prince troyen à qui Éos obtient l'immortalité, mais pas la jeunesse ; il devient cigale.",https://dechaosauxhommes.com/figures/tithon/
+hector,Hector,Ἕκτωρ,Héros et demi-dieux,Héros,m,"Le plus vaillant des Troyens, tué par Achille.",https://dechaosauxhommes.com/figures/hector/
+paris,Pâris,Πάρις,Héros et demi-dieux,Héros,m,Juge du concours de beauté des déesses ; il enlève Hélène et tue Achille d'une flèche.,https://dechaosauxhommes.com/figures/paris/
+cassandre,Cassandre,Κασσάνδρα,Héros et demi-dieux,Héros,f,"Prophétesse que personne ne croit, par la malédiction d'Apollon.",https://dechaosauxhommes.com/figures/cassandre/
+priamides,Autres enfants de Priam,,Mortels,Hommes,xp,Une part de la cinquantaine de fils et des filles de Priam.,https://dechaosauxhommes.com/figures/priamides/
+creuse_t,Créuse (de Troie),Κρέουσα,Mortels,Hommes,f,"Épouse d'Énée, perdue dans l'incendie de Troie.",https://dechaosauxhommes.com/figures/creuse-t/
+andromaque,Andromaque,Ἀνδρομάχη,Héros et demi-dieux,Héros,f,"Épouse d'Hector, captive de Néoptolème après la chute de Troie.",https://dechaosauxhommes.com/figures/andromaque/
+astyanax,Astyanax,Ἀστυάναξ,Mortels,Hommes,m,"Fils d'Hector, précipité des remparts de Troie.",https://dechaosauxhommes.com/figures/astyanax/
+capys,Capys,Κάπυς,Mortels,Hommes,m,Roi de Dardanie.,https://dechaosauxhommes.com/figures/capys/
+anchise,Anchise,Ἀγχίσης,Héros et demi-dieux,Héros,m,Berger troyen aimé d'Aphrodite ; Énée le porte sur ses épaules hors de Troie en flammes.,https://dechaosauxhommes.com/figures/anchise/
+enee,Énée,Αἰνείας,Héros et demi-dieux,Héros,m,Héros troyen qui fuit Troie et fonde en Italie la lignée de Rome (l'Énéide).,https://dechaosauxhommes.com/figures/enee/
+ascagne,Ascagne,,Héros et demi-dieux,Héros,m,Fondateur d'Albe-la-Longue ; la famille de César prétend descendre de lui.,https://dechaosauxhommes.com/figures/ascagne/
+romulus,Romulus et Rémus,,Humanité,Hommes,mp,"Après la dynastie des rois d'Albe, les jumeaux fils de Mars fondent Rome (753 av. J.-C. selon la tradition).",https://dechaosauxhommes.com/figures/romulus/
+arcesios,Arcésios,Ἀρκείσιος,Mortels,Hommes,m,"Roi de Céphallénie, grand-père d'Ulysse ; fils de Zeus selon Ovide.",https://dechaosauxhommes.com/figures/arcesios/
+laerte,Laërte,Λαέρτης,Héros et demi-dieux,Héros,m,"Argonaute, père d'Ulysse.",https://dechaosauxhommes.com/figures/laerte/
+chione,Chioné,Χιόνη,Mortels,Hommes,f,"Fille de Dédalion, aimée le même jour par Hermès et Apollon.",https://dechaosauxhommes.com/figures/chione/
+autolycos,Autolycos,Αὐτόλυκος,Héros et demi-dieux,Héros,m,"Prince des voleurs, grand-père maternel d'Ulysse.",https://dechaosauxhommes.com/figures/autolycos/
+anticlee,Anticlée,Ἀντίκλεια,Mortels,Hommes,f,"Mère d'Ulysse, morte de chagrin en l'attendant.",https://dechaosauxhommes.com/figures/anticlee/
+ulysse,Ulysse,Ὀδυσσεύς,Héros et demi-dieux,Héros,m,"Roi d'Ithaque, le héros aux mille ruses : inventeur du cheval de Troie, dix ans d'errance avant le retour.",https://dechaosauxhommes.com/figures/ulysse/
+telemaque,Télémaque,Τηλέμαχος,Héros et demi-dieux,Héros,m,"Fils d'Ulysse, parti à la recherche de son père.",https://dechaosauxhommes.com/figures/telemaque/
+telegonos,Télégonos,Τηλέγονος,Héros et demi-dieux,Héros,m,"Fils d'Ulysse et de Circé, qui tue son père sans le reconnaître.",https://dechaosauxhommes.com/figures/telegonos/
+asclepios,Asclépios,Ἀσκληπιός,Héros et demi-dieux,Héros,m,"Dieu de la médecine, élève de Chiron ; foudroyé pour avoir ressuscité les morts.",https://dechaosauxhommes.com/figures/asclepios/
+coronis,Coronis,Κορωνίς,Mortels,Hommes,f,Princesse thessalienne infidèle à Apollon.,https://dechaosauxhommes.com/figures/coronis/
+machaon,Machaon et Podalire,,Héros et demi-dieux,Héros,mp,"Fils d'Asclépios, chirurgien et médecin de l'armée achéenne.",https://dechaosauxhommes.com/figures/machaon/
+hygie,Hygie et Panacée,Ὑγίεια,Dieux et personnifications,Olympiens,fp,Filles d'Asclépios ; Hygie a donné son nom à l'hygiène.,https://dechaosauxhommes.com/figures/hygie/
+orphee,Orphée,Ὀρφεύς,Héros et demi-dieux,Héros,m,Chantre dont la lyre charme les bêtes et les pierres ; il descend aux Enfers chercher Eurydice.,https://dechaosauxhommes.com/figures/orphee/
+cyrene,Cyrène,Κυρήνη,"Nymphes, mer et fleuves",Hors âge,f,Nymphe chasseresse qui lutte à mains nues contre un lion ; aimée d'Apollon.,https://dechaosauxhommes.com/figures/cyrene/
+aristee,Aristée,Ἀρισταῖος,Dieux et personnifications,Olympiens,m,"Dieu des abeilles, du miel et de l'olivier.",https://dechaosauxhommes.com/figures/aristee/
+sirenes,Sirènes,Σειρῆνες,Monstres et créatures,Hors âge,fp,Femmes-oiseaux dont le chant attire les marins vers les écueils.,https://dechaosauxhommes.com/figures/sirenes/
+daphne,Daphné,Δάφνη,"Nymphes, mer et fleuves",Hors âge,f,"Nymphe poursuivie par Apollon, changée en laurier.",https://dechaosauxhommes.com/figures/daphne/
+pan,Pan,Πάν,Dieux et personnifications,Olympiens,m,"Dieu des bergers et des troupeaux, mi-homme mi-bouc ; son cri sème la « panique ».",https://dechaosauxhommes.com/figures/pan/
+dryope,Dryope,Δρυόπη,"Nymphes, mer et fleuves",Hors âge,f,"Nymphe d'Arcadie, mère de Pan selon l'Hymne homérique.",https://dechaosauxhommes.com/figures/dryope/
+hermaphrodite,Hermaphrodite,Ἑρμαφρόδιτος,Dieux et personnifications,Olympiens,m,Fondu avec la nymphe Salmacis en un seul corps.,https://dechaosauxhommes.com/figures/hermaphrodite/
+phobos,Phobos et Déimos,,Dieux et personnifications,Olympiens,mp,Compagnons d'Arès sur le champ de bataille.,https://dechaosauxhommes.com/figures/phobos/
+eros2,Éros (Cupidon),Ἔρως,Dieux et personnifications,Olympiens,m,"Le dieu ailé aux flèches d'amour, fils d'Aphrodite dans la tradition tardive.",https://dechaosauxhommes.com/figures/eros2/
+anteros,Antéros,Ἀντέρως,Dieux et personnifications,Olympiens,m,"L'amour partagé, vengeur de l'amour dédaigné.",https://dechaosauxhommes.com/figures/anteros/
+psyche,Psyché,Ψυχή,Mortels,Hommes,f,"Princesse mortelle aimée d'Éros, divinisée après ses épreuves.",https://dechaosauxhommes.com/figures/psyche/
+hedone,Hédoné,Ἡδονή,Dieux et personnifications,Olympiens,f,La Volupté.,https://dechaosauxhommes.com/figures/hedone/
+morphee,Morphée,Μορφεύς,Dieux et personnifications,Olympiens,m,"Dieu des rêves, qui prend forme humaine dans les songes.",https://dechaosauxhommes.com/figures/morphee/
+macaria,Macaria,Μακαρία,Dieux et personnifications,Olympiens,f,"La « Bienheureuse », la mort douce.",https://dechaosauxhommes.com/figures/macaria/
+ploutos,Ploutos,Πλοῦτος,Dieux et personnifications,Olympiens,m,"Dieu de la richesse, aveuglé par Zeus pour qu'il distribue ses dons au hasard.",https://dechaosauxhommes.com/figures/ploutos/
+arion,Arion,Ἀρείων,Monstres et créatures,Hors âge,m,"Cheval immortel doué de parole, monture d'Adraste.",https://dechaosauxhommes.com/figures/arion/
+antee,Antée,Ἀνταῖος,Monstres et créatures,Hors âge,m,Géant invincible tant qu'il touche sa mère la Terre ; Héraclès l'étouffe en le soulevant.,https://dechaosauxhommes.com/figures/antee/
+charybde,Charybde,Χάρυβδις,Monstres et créatures,Hors âge,f,Tourbillon qui engloutit la mer trois fois par jour.,https://dechaosauxhommes.com/figures/charybde/
+polypheme,Polyphème,Πολύφημος,Monstres et créatures,Hors âge,m,Cyclope berger aveuglé par Ulysse.,https://dechaosauxhommes.com/figures/polypheme/

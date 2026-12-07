@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Pour citer ce jeu de données, utilisez la référence ci-dessous."
+type: dataset
+title: "De Chaos aux hommes : la généalogie de la mythologie grecque"
+abstract: "Généalogie de la mythologie grecque, de Chaos aux fondateurs de Rome : 421 figures et 216 unions (parents, enfants, variantes), 1187 passages d'auteurs antiques cités par figure (Hésiode, Homère, Apollodore, Pausanias, Ovide, Hygin), 33 lieux et 42 étapes géographiques pour six grandes lignées."
+authors:
+  - family-names: Baumgartner
+    given-names: Ludovic
+    affiliation: WE GARTNER
+version: 1.0.0
+date-released: 2026-12-07
+url: "https://dechaosauxhommes.com/donnees/"
+license: CC-BY-4.0
+keywords:
+  - mythologie grecque
+  - généalogie
+  - Hésiode
+  - Apollodore
+  - Théogonie

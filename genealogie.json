@@ -1,0 +1,6721 @@
+{
+ "titre": "De Chaos aux hommes : la généalogie de la mythologie grecque",
+ "source": "https://dechaosauxhommes.com/",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/deed.fr",
+ "mise_a_jour": "2026-12-07",
+ "citation": "« Jeu de données », De Chaos aux hommes, https://dechaosauxhommes.com/donnees/, mis à jour le 7 décembre 2026.",
+ "figures": [
+  {
+   "id": "chaos",
+   "nom": "Chaos",
+   "grec": "Χάος",
+   "categorie": "Primordiaux",
+   "age": "Primordiaux",
+   "genre": "m",
+   "description": "Le vide béant d'où tout procède : le premier à exister, selon Hésiode.",
+   "url": "https://dechaosauxhommes.com/figures/chaos/"
+  },
+  {
+   "id": "gaia",
+   "nom": "Gaïa",
+   "grec": "Γαῖα",
+   "categorie": "Primordiaux",
+   "age": "Primordiaux",
+   "genre": "f",
+   "description": "La Terre, siège inébranlable de tous les êtres, mère des Titans et des monstres.",
+   "url": "https://dechaosauxhommes.com/figures/gaia/"
+  },
+  {
+   "id": "tartare",
+   "nom": "Tartare",
+   "grec": "Τάρταρος",
+   "categorie": "Primordiaux",
+   "age": "Primordiaux",
+   "genre": "m",
+   "description": "L'abîme ténébreux sous la Terre, où Zeus enferme les Titans vaincus.",
+   "url": "https://dechaosauxhommes.com/figures/tartare/"
+  },
+  {
+   "id": "eros",
+   "nom": "Éros primordial",
+   "grec": "Ἔρως",
+   "categorie": "Primordiaux",
+   "age": "Primordiaux",
+   "genre": "m",
+   "description": "Le désir originel, force qui pousse les êtres à s'unir et à engendrer.",
+   "url": "https://dechaosauxhommes.com/figures/eros/"
+  },
+  {
+   "id": "erebe",
+   "nom": "Érèbe",
+   "grec": "Ἔρεβος",
+   "categorie": "Primordiaux",
+   "age": "Primordiaux",
+   "genre": "m",
+   "description": "Les ténèbres des profondeurs, né de Chaos.",
+   "url": "https://dechaosauxhommes.com/figures/erebe/"
+  },
+  {
+   "id": "nyx",
+   "nom": "Nyx",
+   "grec": "Νύξ",
+   "categorie": "Primordiaux",
+   "age": "Primordiaux",
+   "genre": "f",
+   "description": "La Nuit, mère d'une foule de puissances sombres. Zeus lui-même la redoute.",
+   "url": "https://dechaosauxhommes.com/figures/nyx/"
+  },
+  {
+   "id": "ether",
+   "nom": "Éther",
+   "grec": "Αἰθήρ",
+   "categorie": "Primordiaux",
+   "age": "Primordiaux",
+   "genre": "m",
+   "description": "La lumière pure des hauteurs, l'air que respirent les dieux.",
+   "url": "https://dechaosauxhommes.com/figures/ether/"
+  },
+  {
+   "id": "hemera",
+   "nom": "Héméra",
+   "grec": "Ἡμέρα",
+   "categorie": "Primordiaux",
+   "age": "Primordiaux",
+   "genre": "f",
+   "description": "Le Jour, qui croise sa mère la Nuit au seuil du Tartare.",
+   "url": "https://dechaosauxhommes.com/figures/hemera/"
+  },
+  {
+   "id": "ouranos",
+   "nom": "Ouranos",
+   "grec": "Οὐρανός",
+   "categorie": "Primordiaux",
+   "age": "Primordiaux",
+   "genre": "m",
+   "description": "Le Ciel étoilé, enfanté par Gaïa pour la couvrir. Il enferme ses enfants dans le sein de la Terre et finit mutilé par Cronos.",
+   "url": "https://dechaosauxhommes.com/figures/ouranos/"
+  },
+  {
+   "id": "ourea",
+   "nom": "Ouréa",
+   "grec": "Οὔρεα",
+   "categorie": "Primordiaux",
+   "age": "Primordiaux",
+   "genre": "xp",
+   "description": "Les grandes montagnes, filles de Gaïa.",
+   "url": "https://dechaosauxhommes.com/figures/ourea/"
+  },
+  {
+   "id": "pontos",
+   "nom": "Pontos",
+   "grec": "Πόντος",
+   "categorie": "Primordiaux",
+   "age": "Primordiaux",
+   "genre": "m",
+   "description": "Le Flot, la mer stérile, que Gaïa enfanta seule.",
+   "url": "https://dechaosauxhommes.com/figures/pontos/"
+  },
+  {
+   "id": "moros",
+   "nom": "Moros",
+   "grec": "Μόρος",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "m",
+   "description": "Le Destin funeste, la part de malheur qui attend chacun.",
+   "url": "https://dechaosauxhommes.com/figures/moros/"
+  },
+  {
+   "id": "keres",
+   "nom": "Kères",
+   "grec": "Κῆρες",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "fp",
+   "description": "Esprits de la mort brutale qui rôdent sur les champs de bataille.",
+   "url": "https://dechaosauxhommes.com/figures/keres/"
+  },
+  {
+   "id": "thanatos",
+   "nom": "Thanatos",
+   "grec": "Θάνατος",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "m",
+   "description": "La Mort au cœur de fer, frère jumeau du Sommeil. Sisyphe parvient un temps à l'enchaîner.",
+   "url": "https://dechaosauxhommes.com/figures/thanatos/"
+  },
+  {
+   "id": "hypnos",
+   "nom": "Hypnos",
+   "grec": "Ὕπνος",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "m",
+   "description": "Le Sommeil, doux pour les hommes ; il endort Zeus lui-même à la demande d'Héra.",
+   "url": "https://dechaosauxhommes.com/figures/hypnos/"
+  },
+  {
+   "id": "oneiroi",
+   "nom": "Oneiroi",
+   "grec": "Ὄνειροι",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "mp",
+   "description": "La tribu des Rêves, qui sortent par la porte de corne (les vrais) ou d'ivoire (les trompeurs).",
+   "url": "https://dechaosauxhommes.com/figures/oneiroi/"
+  },
+  {
+   "id": "momos",
+   "nom": "Momos",
+   "grec": "Μῶμος",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "m",
+   "description": "Le Sarcasme, la critique moqueuse ; chassé de l'Olympe pour ses railleries.",
+   "url": "https://dechaosauxhommes.com/figures/momos/"
+  },
+  {
+   "id": "oizys",
+   "nom": "Oïzys",
+   "grec": "Ὀϊζύς",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "f",
+   "description": "La Misère, la détresse douloureuse.",
+   "url": "https://dechaosauxhommes.com/figures/oizys/"
+  },
+  {
+   "id": "hesperides",
+   "nom": "Hespérides",
+   "grec": "Ἑσπερίδες",
+   "categorie": "Nymphes, mer et fleuves",
+   "age": "Hors âge",
+   "genre": "fp",
+   "description": "Nymphes du couchant, gardiennes des pommes d'or au-delà de l'Océan. Ailleurs dites filles d'Atlas.",
+   "url": "https://dechaosauxhommes.com/figures/hesperides/"
+  },
+  {
+   "id": "moires",
+   "nom": "Moires",
+   "grec": "Μοῖραι",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "fp",
+   "description": "Les Fileuses du destin : l'une file, l'autre mesure, la dernière coupe. Ailleurs filles de Zeus et de Thémis.",
+   "url": "https://dechaosauxhommes.com/figures/moires/"
+  },
+  {
+   "id": "nemesis",
+   "nom": "Némésis",
+   "grec": "Νέμεσις",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "f",
+   "description": "La juste colère des dieux, qui frappe la démesure (hybris).",
+   "url": "https://dechaosauxhommes.com/figures/nemesis/"
+  },
+  {
+   "id": "apate",
+   "nom": "Apaté",
+   "grec": "Ἀπάτη",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "f",
+   "description": "La Tromperie.",
+   "url": "https://dechaosauxhommes.com/figures/apate/"
+  },
+  {
+   "id": "philotes",
+   "nom": "Philotès",
+   "grec": "Φιλότης",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "f",
+   "description": "La Tendresse, l'union amoureuse.",
+   "url": "https://dechaosauxhommes.com/figures/philotes/"
+  },
+  {
+   "id": "geras",
+   "nom": "Géras",
+   "grec": "Γῆρας",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "m",
+   "description": "La Vieillesse funeste.",
+   "url": "https://dechaosauxhommes.com/figures/geras/"
+  },
+  {
+   "id": "eris",
+   "nom": "Éris",
+   "grec": "Ἔρις",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "f",
+   "description": "La Discorde. Sa pomme d'or « à la plus belle » déclenche la guerre de Troie.",
+   "url": "https://dechaosauxhommes.com/figures/eris/"
+  },
+  {
+   "id": "ponos",
+   "nom": "Ponos",
+   "grec": "Πόνος",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "m",
+   "description": "La Peine, le labeur pénible.",
+   "url": "https://dechaosauxhommes.com/figures/ponos/"
+  },
+  {
+   "id": "lethe",
+   "nom": "Léthé",
+   "grec": "Λήθη",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "f",
+   "description": "L'Oubli. Aux Enfers, le fleuve dont l'eau efface la mémoire des morts.",
+   "url": "https://dechaosauxhommes.com/figures/lethe/"
+  },
+  {
+   "id": "limos",
+   "nom": "Limos",
+   "grec": "Λιμός",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "m",
+   "description": "La Famine.",
+   "url": "https://dechaosauxhommes.com/figures/limos/"
+  },
+  {
+   "id": "algea",
+   "nom": "Algea",
+   "grec": "Ἄλγεα",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "xp",
+   "description": "Les Douleurs qui font pleurer.",
+   "url": "https://dechaosauxhommes.com/figures/algea/"
+  },
+  {
+   "id": "fleaux",
+   "nom": "Fléaux de la guerre",
+   "grec": "",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "xp",
+   "description": "Hysminai, Makhai, Phonoi et Androktasiai, enfants de la Discorde.",
+   "url": "https://dechaosauxhommes.com/figures/fleaux/"
+  },
+  {
+   "id": "neikea",
+   "nom": "Querelles et mensonges",
+   "grec": "",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "xp",
+   "description": "Disputes, mensonges, discours trompeurs et contestations.",
+   "url": "https://dechaosauxhommes.com/figures/neikea/"
+  },
+  {
+   "id": "dysnomia",
+   "nom": "Dysnomie",
+   "grec": "Δυσνομία",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "f",
+   "description": "L'Anarchie, le mépris des lois.",
+   "url": "https://dechaosauxhommes.com/figures/dysnomia/"
+  },
+  {
+   "id": "ate",
+   "nom": "Atè",
+   "grec": "Ἄτη",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "f",
+   "description": "L'Égarement, l'aveuglement fatal qui pousse à la faute. Zeus la jette hors de l'Olympe.",
+   "url": "https://dechaosauxhommes.com/figures/ate/"
+  },
+  {
+   "id": "horkos",
+   "nom": "Horkos",
+   "grec": "Ὅρκος",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "m",
+   "description": "Le Serment, qui châtie les parjures.",
+   "url": "https://dechaosauxhommes.com/figures/horkos/"
+  },
+  {
+   "id": "ocean",
+   "nom": "Océan",
+   "grec": "Ὠκεανός",
+   "categorie": "Titans",
+   "age": "Titans",
+   "genre": "m",
+   "description": "Le fleuve immense qui encercle le monde ; père de tous les fleuves et des Océanides.",
+   "url": "https://dechaosauxhommes.com/figures/ocean/"
+  },
+  {
+   "id": "coeos",
+   "nom": "Céos",
+   "grec": "Κοῖος",
+   "categorie": "Titans",
+   "age": "Titans",
+   "genre": "m",
+   "description": "Titan de l'intelligence et de l'axe céleste.",
+   "url": "https://dechaosauxhommes.com/figures/coeos/"
+  },
+  {
+   "id": "crios",
+   "nom": "Crios",
+   "grec": "Κρεῖος",
+   "categorie": "Titans",
+   "age": "Titans",
+   "genre": "m",
+   "description": "Titan des constellations.",
+   "url": "https://dechaosauxhommes.com/figures/crios/"
+  },
+  {
+   "id": "hyperion",
+   "nom": "Hypérion",
+   "grec": "Ὑπερίων",
+   "categorie": "Titans",
+   "age": "Titans",
+   "genre": "m",
+   "description": "Titan de la lumière, « celui qui va au-dessus ».",
+   "url": "https://dechaosauxhommes.com/figures/hyperion/"
+  },
+  {
+   "id": "japet",
+   "nom": "Japet",
+   "grec": "Ἰαπετός",
+   "categorie": "Titans",
+   "age": "Titans",
+   "genre": "m",
+   "description": "Titan, père d'Atlas et de Prométhée, et par eux ancêtre des hommes.",
+   "url": "https://dechaosauxhommes.com/figures/japet/"
+  },
+  {
+   "id": "theia",
+   "nom": "Théia",
+   "grec": "Θεία",
+   "categorie": "Titans",
+   "age": "Titans",
+   "genre": "f",
+   "description": "Titanide de l'éclat, mère du Soleil, de la Lune et de l'Aurore.",
+   "url": "https://dechaosauxhommes.com/figures/theia/"
+  },
+  {
+   "id": "rhea",
+   "nom": "Rhéa",
+   "grec": "Ῥέα",
+   "categorie": "Titans",
+   "age": "Titans",
+   "genre": "f",
+   "description": "Titanide, mère des Olympiens. Elle sauve Zeus en donnant à Cronos une pierre emmaillotée.",
+   "url": "https://dechaosauxhommes.com/figures/rhea/"
+  },
+  {
+   "id": "themis",
+   "nom": "Thémis",
+   "grec": "Θέμις",
+   "categorie": "Titans",
+   "age": "Titans",
+   "genre": "f",
+   "description": "Titanide de la loi divine et de l'ordre juste, conseillère de Zeus.",
+   "url": "https://dechaosauxhommes.com/figures/themis/"
+  },
+  {
+   "id": "mnemosyne",
+   "nom": "Mnémosyne",
+   "grec": "Μνημοσύνη",
+   "categorie": "Titans",
+   "age": "Titans",
+   "genre": "f",
+   "description": "La Mémoire. Neuf nuits avec Zeus lui donnent les neuf Muses.",
+   "url": "https://dechaosauxhommes.com/figures/mnemosyne/"
+  },
+  {
+   "id": "phebe",
+   "nom": "Phébé",
+   "grec": "Φοίβη",
+   "categorie": "Titans",
+   "age": "Titans",
+   "genre": "f",
+   "description": "Titanide « la brillante », grand-mère d'Apollon et d'Artémis.",
+   "url": "https://dechaosauxhommes.com/figures/phebe/"
+  },
+  {
+   "id": "tethys",
+   "nom": "Téthys",
+   "grec": "Τηθύς",
+   "categorie": "Titans",
+   "age": "Titans",
+   "genre": "f",
+   "description": "Titanide des eaux douces, épouse d'Océan, mère de trois mille fleuves et de trois mille nymphes.",
+   "url": "https://dechaosauxhommes.com/figures/tethys/"
+  },
+  {
+   "id": "cronos",
+   "nom": "Cronos",
+   "grec": "Κρόνος",
+   "categorie": "Titans",
+   "age": "Titans",
+   "genre": "m",
+   "description": "Le plus jeune des Titans. Il mutile Ouranos, dévore ses enfants, puis est détrôné par Zeus.",
+   "url": "https://dechaosauxhommes.com/figures/cronos/"
+  },
+  {
+   "id": "cyclopes",
+   "nom": "Cyclopes",
+   "grec": "Κύκλωπες",
+   "categorie": "Monstres et créatures",
+   "age": "Hors âge",
+   "genre": "mp",
+   "description": "Géants à l'œil unique, forgerons de la foudre de Zeus.",
+   "url": "https://dechaosauxhommes.com/figures/cyclopes/"
+  },
+  {
+   "id": "hecatonchires",
+   "nom": "Hécatonchires",
+   "grec": "Ἑκατόγχειρες",
+   "categorie": "Monstres et créatures",
+   "age": "Hors âge",
+   "genre": "mp",
+   "description": "Géants aux cent bras et cinquante têtes, vainqueurs des Titans puis leurs geôliers au Tartare.",
+   "url": "https://dechaosauxhommes.com/figures/hecatonchires/"
+  },
+  {
+   "id": "erinyes",
+   "nom": "Érinyes",
+   "grec": "Ἐρινύες",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "fp",
+   "description": "Les Furies, vengeresses des crimes de sang, surtout contre les parents.",
+   "url": "https://dechaosauxhommes.com/figures/erinyes/"
+  },
+  {
+   "id": "geants",
+   "nom": "Géants",
+   "grec": "Γίγαντες",
+   "categorie": "Monstres et créatures",
+   "age": "Hors âge",
+   "genre": "mp",
+   "description": "Guerriers immenses nés du sang d'Ouranos, vaincus par les dieux et Héraclès lors de la Gigantomachie.",
+   "url": "https://dechaosauxhommes.com/figures/geants/"
+  },
+  {
+   "id": "meliades",
+   "nom": "Méliades",
+   "grec": "Μελίαι",
+   "categorie": "Nymphes, mer et fleuves",
+   "age": "Hors âge",
+   "genre": "fp",
+   "description": "Nymphes des frênes ; des frênes naît, dit Hésiode, la race de bronze.",
+   "url": "https://dechaosauxhommes.com/figures/meliades/"
+  },
+  {
+   "id": "aphrodite",
+   "nom": "Aphrodite",
+   "grec": "Ἀφροδίτη",
+   "categorie": "Olympiens",
+   "age": "Olympiens",
+   "genre": "f",
+   "description": "Déesse de l'amour et de la beauté, née de l'écume autour du sexe tranché d'Ouranos. Chez Homère, fille de Zeus et de Dioné. Épouse d'Héphaïstos, amante d'Arès.",
+   "url": "https://dechaosauxhommes.com/figures/aphrodite/"
+  },
+  {
+   "id": "neree",
+   "nom": "Nérée",
+   "grec": "Νηρεύς",
+   "categorie": "Nymphes, mer et fleuves",
+   "age": "Hors âge",
+   "genre": "m",
+   "description": "Le Vieillard de la mer, véridique et doux, père des cinquante Néréides.",
+   "url": "https://dechaosauxhommes.com/figures/neree/"
+  },
+  {
+   "id": "thaumas",
+   "nom": "Thaumas",
+   "grec": "Θαύμας",
+   "categorie": "Nymphes, mer et fleuves",
+   "age": "Hors âge",
+   "genre": "m",
+   "description": "Dieu des prodiges de la mer.",
+   "url": "https://dechaosauxhommes.com/figures/thaumas/"
+  },
+  {
+   "id": "phorcys",
+   "nom": "Phorcys",
+   "grec": "Φόρκυς",
+   "categorie": "Nymphes, mer et fleuves",
+   "age": "Hors âge",
+   "genre": "m",
+   "description": "Vieux dieu des abîmes marins, père de monstres.",
+   "url": "https://dechaosauxhommes.com/figures/phorcys/"
+  },
+  {
+   "id": "ceto",
+   "nom": "Céto",
+   "grec": "Κητώ",
+   "categorie": "Nymphes, mer et fleuves",
+   "age": "Hors âge",
+   "genre": "f",
+   "description": "Déesse des monstres marins.",
+   "url": "https://dechaosauxhommes.com/figures/ceto/"
+  },
+  {
+   "id": "eurybie",
+   "nom": "Eurybie",
+   "grec": "Εὐρυβία",
+   "categorie": "Nymphes, mer et fleuves",
+   "age": "Hors âge",
+   "genre": "f",
+   "description": "Déesse de la maîtrise des mers, « au cœur d'acier ».",
+   "url": "https://dechaosauxhommes.com/figures/eurybie/"
+  },
+  {
+   "id": "typhon",
+   "nom": "Typhon",
+   "grec": "Τυφῶν",
+   "categorie": "Monstres et créatures",
+   "age": "Hors âge",
+   "genre": "m",
+   "description": "Monstre aux cent têtes de serpent, dernier défi lancé à Zeus ; enfoui sous l'Etna.",
+   "url": "https://dechaosauxhommes.com/figures/typhon/"
+  },
+  {
+   "id": "doris",
+   "nom": "Doris",
+   "grec": "Δωρίς",
+   "categorie": "Nymphes, mer et fleuves",
+   "age": "Hors âge",
+   "genre": "f",
+   "description": "Océanide, épouse de Nérée, mère des Néréides.",
+   "url": "https://dechaosauxhommes.com/figures/doris/"
+  },
+  {
+   "id": "electre_oc",
+   "nom": "Électre (Océanide)",
+   "grec": "Ἠλέκτρα",
+   "categorie": "Nymphes, mer et fleuves",
+   "age": "Hors âge",
+   "genre": "f",
+   "description": "Océanide « l'ambrée », mère d'Iris et des Harpies.",
+   "url": "https://dechaosauxhommes.com/figures/electre-oc/"
+  },
+  {
+   "id": "clymene",
+   "nom": "Clymène",
+   "grec": "Κλυμένη",
+   "categorie": "Nymphes, mer et fleuves",
+   "age": "Hors âge",
+   "genre": "f",
+   "description": "Océanide, épouse de Japet ; mère de Phaéton par Hélios.",
+   "url": "https://dechaosauxhommes.com/figures/clymene/"
+  },
+  {
+   "id": "styx",
+   "nom": "Styx",
+   "grec": "Στύξ",
+   "categorie": "Nymphes, mer et fleuves",
+   "age": "Hors âge",
+   "genre": "f",
+   "description": "Océanide et fleuve des Enfers. Première alliée de Zeus, elle reçoit l'honneur du serment des dieux.",
+   "url": "https://dechaosauxhommes.com/figures/styx/"
+  },
+  {
+   "id": "metis",
+   "nom": "Métis",
+   "grec": "Μῆτις",
+   "categorie": "Nymphes, mer et fleuves",
+   "age": "Hors âge",
+   "genre": "f",
+   "description": "Océanide de la ruse et de la prudence. Avalée enceinte par Zeus, elle lui donne Athéna.",
+   "url": "https://dechaosauxhommes.com/figures/metis/"
+  },
+  {
+   "id": "eurynome",
+   "nom": "Eurynomé",
+   "grec": "Εὐρυνόμη",
+   "categorie": "Nymphes, mer et fleuves",
+   "age": "Hors âge",
+   "genre": "f",
+   "description": "Océanide, mère des Charites.",
+   "url": "https://dechaosauxhommes.com/figures/eurynome/"
+  },
+  {
+   "id": "perseis",
+   "nom": "Perséis",
+   "grec": "Περσηΐς",
+   "categorie": "Nymphes, mer et fleuves",
+   "age": "Hors âge",
+   "genre": "f",
+   "description": "Océanide, épouse d'Hélios, mère de Circé.",
+   "url": "https://dechaosauxhommes.com/figures/perseis/"
+  },
+  {
+   "id": "idyia",
+   "nom": "Idyia",
+   "grec": "Ἰδυῖα",
+   "categorie": "Nymphes, mer et fleuves",
+   "age": "Hors âge",
+   "genre": "f",
+   "description": "Océanide « qui sait », épouse d'Aiétès, mère de Médée.",
+   "url": "https://dechaosauxhommes.com/figures/idyia/"
+  },
+  {
+   "id": "callirrhoe",
+   "nom": "Callirrhoé",
+   "grec": "Καλλιρρόη",
+   "categorie": "Nymphes, mer et fleuves",
+   "age": "Hors âge",
+   "genre": "f",
+   "description": "Océanide « au beau courant », mère du géant Géryon.",
+   "url": "https://dechaosauxhommes.com/figures/callirrhoe/"
+  },
+  {
+   "id": "pleione",
+   "nom": "Pléioné",
+   "grec": "Πληϊόνη",
+   "categorie": "Nymphes, mer et fleuves",
+   "age": "Hors âge",
+   "genre": "f",
+   "description": "Océanide, épouse d'Atlas, mère des Pléiades.",
+   "url": "https://dechaosauxhommes.com/figures/pleione/"
+  },
+  {
+   "id": "dione",
+   "nom": "Dioné",
+   "grec": "Διώνη",
+   "categorie": "Nymphes, mer et fleuves",
+   "age": "Hors âge",
+   "genre": "f",
+   "description": "Océanide (ou Titanide). Chez Homère, mère d'Aphrodite par Zeus.",
+   "url": "https://dechaosauxhommes.com/figures/dione/"
+  },
+  {
+   "id": "philyra",
+   "nom": "Philyra",
+   "grec": "Φιλύρα",
+   "categorie": "Nymphes, mer et fleuves",
+   "age": "Hors âge",
+   "genre": "f",
+   "description": "Océanide surprise par Cronos changé en cheval ; mère du centaure Chiron.",
+   "url": "https://dechaosauxhommes.com/figures/philyra/"
+  },
+  {
+   "id": "plouto",
+   "nom": "Plouto",
+   "grec": "Πλουτώ",
+   "categorie": "Nymphes, mer et fleuves",
+   "age": "Hors âge",
+   "genre": "f",
+   "description": "Océanide, mère de Tantale par Zeus.",
+   "url": "https://dechaosauxhommes.com/figures/plouto/"
+  },
+  {
+   "id": "melia",
+   "nom": "Mélia",
+   "grec": "Μελία",
+   "categorie": "Nymphes, mer et fleuves",
+   "age": "Hors âge",
+   "genre": "f",
+   "description": "Océanide, épouse du fleuve Inachos, mère d'Io.",
+   "url": "https://dechaosauxhommes.com/figures/melia/"
+  },
+  {
+   "id": "oceanides",
+   "nom": "Autres Océanides",
+   "grec": "Ὠκεανίδες",
+   "categorie": "Nymphes, mer et fleuves",
+   "age": "Hors âge",
+   "genre": "fp",
+   "description": "Nymphes des sources, des mers et des nuées.",
+   "url": "https://dechaosauxhommes.com/figures/oceanides/"
+  },
+  {
+   "id": "acheloos",
+   "nom": "Achéloos",
+   "grec": "Ἀχελῷος",
+   "categorie": "Nymphes, mer et fleuves",
+   "age": "Hors âge",
+   "genre": "m",
+   "description": "Le plus grand des fleuves grecs ; il perd une corne en luttant contre Héraclès pour Déjanire.",
+   "url": "https://dechaosauxhommes.com/figures/acheloos/"
+  },
+  {
+   "id": "inachos",
+   "nom": "Inachos",
+   "grec": "Ἴναχος",
+   "categorie": "Nymphes, mer et fleuves",
+   "age": "Hors âge",
+   "genre": "m",
+   "description": "Fleuve et premier roi d'Argos.",
+   "url": "https://dechaosauxhommes.com/figures/inachos/"
+  },
+  {
+   "id": "asopos",
+   "nom": "Asopos",
+   "grec": "Ἀσωπός",
+   "categorie": "Nymphes, mer et fleuves",
+   "age": "Hors âge",
+   "genre": "m",
+   "description": "Fleuve de Béotie, père de nombreuses nymphes, dont Égine.",
+   "url": "https://dechaosauxhommes.com/figures/asopos/"
+  },
+  {
+   "id": "scamandre",
+   "nom": "Scamandre",
+   "grec": "Σκάμανδρος",
+   "categorie": "Nymphes, mer et fleuves",
+   "age": "Hors âge",
+   "genre": "m",
+   "description": "Fleuve de Troade qui affronte Achille ; ancêtre des rois de Troie.",
+   "url": "https://dechaosauxhommes.com/figures/scamandre/"
+  },
+  {
+   "id": "nil",
+   "nom": "Nil",
+   "grec": "Νεῖλος",
+   "categorie": "Nymphes, mer et fleuves",
+   "age": "Hors âge",
+   "genre": "m",
+   "description": "Le fleuve d'Égypte, grand-père de Danaos et d'Égyptos.",
+   "url": "https://dechaosauxhommes.com/figures/nil/"
+  },
+  {
+   "id": "penee",
+   "nom": "Pénée",
+   "grec": "Πηνειός",
+   "categorie": "Nymphes, mer et fleuves",
+   "age": "Hors âge",
+   "genre": "m",
+   "description": "Fleuve de Thessalie, père de Daphné.",
+   "url": "https://dechaosauxhommes.com/figures/penee/"
+  },
+  {
+   "id": "fleuves",
+   "nom": "Autres fleuves",
+   "grec": "Ποταμοί",
+   "categorie": "Nymphes, mer et fleuves",
+   "age": "Hors âge",
+   "genre": "mp",
+   "description": "Les trois mille Potamoi, dieux-fleuves fils d'Océan.",
+   "url": "https://dechaosauxhommes.com/figures/fleuves/"
+  },
+  {
+   "id": "helios",
+   "nom": "Hélios",
+   "grec": "Ἥλιος",
+   "categorie": "Titans",
+   "age": "Titans",
+   "genre": "m",
+   "description": "Le Soleil, qui voit tout depuis son char de feu.",
+   "url": "https://dechaosauxhommes.com/figures/helios/"
+  },
+  {
+   "id": "selene",
+   "nom": "Séléné",
+   "grec": "Σελήνη",
+   "categorie": "Titans",
+   "age": "Titans",
+   "genre": "f",
+   "description": "La Lune, éprise du berger Endymion endormi pour toujours.",
+   "url": "https://dechaosauxhommes.com/figures/selene/"
+  },
+  {
+   "id": "eos",
+   "nom": "Éos",
+   "grec": "Ἠώς",
+   "categorie": "Titans",
+   "age": "Titans",
+   "genre": "f",
+   "description": "L'Aurore aux doigts de rose, qui ouvre chaque matin les portes du ciel.",
+   "url": "https://dechaosauxhommes.com/figures/eos/"
+  },
+  {
+   "id": "leto",
+   "nom": "Léto",
+   "grec": "Λητώ",
+   "categorie": "Titans",
+   "age": "Titans",
+   "genre": "f",
+   "description": "Titanide, mère d'Apollon et d'Artémis, persécutée par Héra jusqu'à Délos.",
+   "url": "https://dechaosauxhommes.com/figures/leto/"
+  },
+  {
+   "id": "asteria",
+   "nom": "Astéria",
+   "grec": "Ἀστερία",
+   "categorie": "Titans",
+   "age": "Titans",
+   "genre": "f",
+   "description": "Titanide des étoiles filantes. Fuyant Zeus, elle devient l'île de Délos.",
+   "url": "https://dechaosauxhommes.com/figures/asteria/"
+  },
+  {
+   "id": "astreos",
+   "nom": "Astréos",
+   "grec": "Ἀστραῖος",
+   "categorie": "Titans",
+   "age": "Titans",
+   "genre": "m",
+   "description": "Titan du crépuscule et des astres, père des Vents.",
+   "url": "https://dechaosauxhommes.com/figures/astreos/"
+  },
+  {
+   "id": "pallas",
+   "nom": "Pallas",
+   "grec": "Πάλλας",
+   "categorie": "Titans",
+   "age": "Titans",
+   "genre": "m",
+   "description": "Titan de la guerre, époux de Styx.",
+   "url": "https://dechaosauxhommes.com/figures/pallas/"
+  },
+  {
+   "id": "perses",
+   "nom": "Persès",
+   "grec": "Πέρσης",
+   "categorie": "Titans",
+   "age": "Titans",
+   "genre": "m",
+   "description": "Titan de la destruction, père d'Hécate.",
+   "url": "https://dechaosauxhommes.com/figures/perses/"
+  },
+  {
+   "id": "atlas",
+   "nom": "Atlas",
+   "grec": "Ἄτλας",
+   "categorie": "Titans",
+   "age": "Titans",
+   "genre": "m",
+   "description": "Condamné par Zeus à porter la voûte du ciel aux confins du monde.",
+   "url": "https://dechaosauxhommes.com/figures/atlas/"
+  },
+  {
+   "id": "menoetios",
+   "nom": "Ménœtios",
+   "grec": "Μενοίτιος",
+   "categorie": "Titans",
+   "age": "Titans",
+   "genre": "m",
+   "description": "Titan de l'orgueil violent, foudroyé par Zeus.",
+   "url": "https://dechaosauxhommes.com/figures/menoetios/"
+  },
+  {
+   "id": "promethee",
+   "nom": "Prométhée",
+   "grec": "Προμηθεύς",
+   "categorie": "Titans",
+   "age": "Titans",
+   "genre": "m",
+   "description": "Le Prévoyant. Il dérobe le feu pour les hommes et finit enchaîné au Caucase.",
+   "url": "https://dechaosauxhommes.com/figures/promethee/"
+  },
+  {
+   "id": "epimethee",
+   "nom": "Épiméthée",
+   "grec": "Ἐπιμηθεύς",
+   "categorie": "Titans",
+   "age": "Titans",
+   "genre": "m",
+   "description": "L'Imprévoyant, qui accepte Pandore malgré l'avertissement de son frère.",
+   "url": "https://dechaosauxhommes.com/figures/epimethee/"
+  },
+  {
+   "id": "hestia",
+   "nom": "Hestia",
+   "grec": "Ἑστία",
+   "categorie": "Olympiens",
+   "age": "Olympiens",
+   "genre": "f",
+   "description": "Déesse vierge du foyer. Elle cède sa place sur l'Olympe à Dionysos.",
+   "url": "https://dechaosauxhommes.com/figures/hestia/"
+  },
+  {
+   "id": "demeter",
+   "nom": "Déméter",
+   "grec": "Δημήτηρ",
+   "categorie": "Olympiens",
+   "age": "Olympiens",
+   "genre": "f",
+   "description": "Déesse du blé et des moissons, mère de Perséphone.",
+   "url": "https://dechaosauxhommes.com/figures/demeter/"
+  },
+  {
+   "id": "hera",
+   "nom": "Héra",
+   "grec": "Ἥρα",
+   "categorie": "Olympiens",
+   "age": "Olympiens",
+   "genre": "f",
+   "description": "Reine des dieux, déesse du mariage, épouse jalouse de Zeus.",
+   "url": "https://dechaosauxhommes.com/figures/hera/"
+  },
+  {
+   "id": "hades",
+   "nom": "Hadès",
+   "grec": "Ἅιδης",
+   "categorie": "Olympiens",
+   "age": "Olympiens",
+   "genre": "m",
+   "description": "Roi des Enfers et des morts. Frère de Zeus, il ne siège pas sur l'Olympe.",
+   "url": "https://dechaosauxhommes.com/figures/hades/"
+  },
+  {
+   "id": "poseidon",
+   "nom": "Poséidon",
+   "grec": "Ποσειδῶν",
+   "categorie": "Olympiens",
+   "age": "Olympiens",
+   "genre": "m",
+   "description": "Dieu de la mer, des séismes et des chevaux.",
+   "url": "https://dechaosauxhommes.com/figures/poseidon/"
+  },
+  {
+   "id": "zeus",
+   "nom": "Zeus",
+   "grec": "Ζεύς",
+   "categorie": "Olympiens",
+   "age": "Olympiens",
+   "genre": "m",
+   "description": "Roi des dieux et des hommes, maître du ciel et de la foudre. Il détrône Cronos et partage le monde avec ses frères.",
+   "url": "https://dechaosauxhommes.com/figures/zeus/"
+  },
+  {
+   "id": "chiron",
+   "nom": "Chiron",
+   "grec": "Χείρων",
+   "categorie": "Monstres et créatures",
+   "age": "Hors âge",
+   "genre": "m",
+   "description": "Le plus sage des centaures, précepteur d'Achille, de Jason et d'Asclépios.",
+   "url": "https://dechaosauxhommes.com/figures/chiron/"
+  },
+  {
+   "id": "athena",
+   "nom": "Athéna",
+   "grec": "Ἀθηνᾶ",
+   "categorie": "Olympiens",
+   "age": "Olympiens",
+   "genre": "f",
+   "description": "Déesse de la sagesse, des arts et de la guerre réfléchie, sortie tout armée de la tête de Zeus. Protectrice d'Athènes.",
+   "url": "https://dechaosauxhommes.com/figures/athena/"
+  },
+  {
+   "id": "horai",
+   "nom": "Heures",
+   "grec": "Ὧραι",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "fp",
+   "description": "Les Horai, déesses de l'ordre, de la justice et de la paix, gardiennes des saisons.",
+   "url": "https://dechaosauxhommes.com/figures/horai/"
+  },
+  {
+   "id": "charites",
+   "nom": "Charites",
+   "grec": "Χάριτες",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "fp",
+   "description": "Les trois Grâces, déesses de la beauté et de la joie.",
+   "url": "https://dechaosauxhommes.com/figures/charites/"
+  },
+  {
+   "id": "persephone",
+   "nom": "Perséphone",
+   "grec": "Περσεφόνη",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "f",
+   "description": "Enlevée par Hadès, reine des Enfers une partie de l'année ; son retour fait le printemps.",
+   "url": "https://dechaosauxhommes.com/figures/persephone/"
+  },
+  {
+   "id": "calliope",
+   "nom": "Calliope",
+   "grec": "Καλλιόπη",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "f",
+   "description": "Muse de la poésie épique, la première des neuf. Mère d'Orphée.",
+   "url": "https://dechaosauxhommes.com/figures/calliope/"
+  },
+  {
+   "id": "clio",
+   "nom": "Clio",
+   "grec": "Κλειώ",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "f",
+   "description": "Muse de l'histoire.",
+   "url": "https://dechaosauxhommes.com/figures/clio/"
+  },
+  {
+   "id": "erato",
+   "nom": "Érato",
+   "grec": "Ἐρατώ",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "f",
+   "description": "Muse de la poésie amoureuse.",
+   "url": "https://dechaosauxhommes.com/figures/erato/"
+  },
+  {
+   "id": "euterpe",
+   "nom": "Euterpe",
+   "grec": "Εὐτέρπη",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "f",
+   "description": "Muse de la musique et de la flûte.",
+   "url": "https://dechaosauxhommes.com/figures/euterpe/"
+  },
+  {
+   "id": "melpomene",
+   "nom": "Melpomène",
+   "grec": "Μελπομένη",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "f",
+   "description": "Muse de la tragédie, mère des Sirènes.",
+   "url": "https://dechaosauxhommes.com/figures/melpomene/"
+  },
+  {
+   "id": "polymnie",
+   "nom": "Polymnie",
+   "grec": "Πολυμνία",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "f",
+   "description": "Muse des hymnes sacrés.",
+   "url": "https://dechaosauxhommes.com/figures/polymnie/"
+  },
+  {
+   "id": "terpsichore",
+   "nom": "Terpsichore",
+   "grec": "Τερψιχόρη",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "f",
+   "description": "Muse de la danse.",
+   "url": "https://dechaosauxhommes.com/figures/terpsichore/"
+  },
+  {
+   "id": "thalie",
+   "nom": "Thalie",
+   "grec": "Θάλεια",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "f",
+   "description": "Muse de la comédie.",
+   "url": "https://dechaosauxhommes.com/figures/thalie/"
+  },
+  {
+   "id": "uranie",
+   "nom": "Uranie",
+   "grec": "Οὐρανία",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "f",
+   "description": "Muse de l'astronomie.",
+   "url": "https://dechaosauxhommes.com/figures/uranie/"
+  },
+  {
+   "id": "apollon",
+   "nom": "Apollon",
+   "grec": "Ἀπόλλων",
+   "categorie": "Olympiens",
+   "age": "Olympiens",
+   "genre": "m",
+   "description": "Dieu de la lumière, des arts, de la médecine et des oracles (Delphes).",
+   "url": "https://dechaosauxhommes.com/figures/apollon/"
+  },
+  {
+   "id": "artemis",
+   "nom": "Artémis",
+   "grec": "Ἄρτεμις",
+   "categorie": "Olympiens",
+   "age": "Olympiens",
+   "genre": "f",
+   "description": "Déesse vierge de la chasse et des bêtes sauvages, protectrice des accouchements.",
+   "url": "https://dechaosauxhommes.com/figures/artemis/"
+  },
+  {
+   "id": "ares",
+   "nom": "Arès",
+   "grec": "Ἄρης",
+   "categorie": "Olympiens",
+   "age": "Olympiens",
+   "genre": "m",
+   "description": "Dieu de la guerre brutale, amant d'Aphrodite.",
+   "url": "https://dechaosauxhommes.com/figures/ares/"
+  },
+  {
+   "id": "hebe",
+   "nom": "Hébé",
+   "grec": "Ἥβη",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "f",
+   "description": "Déesse de la jeunesse, échanson des dieux, épouse d'Héraclès divinisé.",
+   "url": "https://dechaosauxhommes.com/figures/hebe/"
+  },
+  {
+   "id": "ilithyie",
+   "nom": "Ilithyie",
+   "grec": "Εἰλείθυια",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "f",
+   "description": "Déesse des accouchements.",
+   "url": "https://dechaosauxhommes.com/figures/ilithyie/"
+  },
+  {
+   "id": "hephaistos",
+   "nom": "Héphaïstos",
+   "grec": "Ἥφαιστος",
+   "categorie": "Olympiens",
+   "age": "Olympiens",
+   "genre": "m",
+   "description": "Dieu forgeron, boiteux, époux d'Aphrodite. Hésiode le dit né d'Héra seule.",
+   "url": "https://dechaosauxhommes.com/figures/hephaistos/"
+  },
+  {
+   "id": "hermes",
+   "nom": "Hermès",
+   "grec": "Ἑρμῆς",
+   "categorie": "Olympiens",
+   "age": "Olympiens",
+   "genre": "m",
+   "description": "Messager des dieux, protecteur des voyageurs, des marchands et des voleurs, guide des âmes vers les Enfers.",
+   "url": "https://dechaosauxhommes.com/figures/hermes/"
+  },
+  {
+   "id": "dionysos",
+   "nom": "Dionysos",
+   "grec": "Διόνυσος",
+   "categorie": "Olympiens",
+   "age": "Olympiens",
+   "genre": "m",
+   "description": "Dieu de la vigne, du vin, de l'ivresse et du théâtre ; né de la cuisse de Zeus.",
+   "url": "https://dechaosauxhommes.com/figures/dionysos/"
+  },
+  {
+   "id": "maia",
+   "nom": "Maïa",
+   "grec": "Μαῖα",
+   "categorie": "Nymphes, mer et fleuves",
+   "age": "Hors âge",
+   "genre": "f",
+   "description": "L'aînée des Pléiades, mère d'Hermès.",
+   "url": "https://dechaosauxhommes.com/figures/maia/"
+  },
+  {
+   "id": "semele",
+   "nom": "Sémélé",
+   "grec": "Σεμέλη",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "Princesse de Thèbes, foudroyée en voyant Zeus dans sa gloire. Mère de Dionysos, qui la ramène des Enfers.",
+   "url": "https://dechaosauxhommes.com/figures/semele/"
+  },
+  {
+   "id": "alcmene",
+   "nom": "Alcmène",
+   "grec": "Ἀλκμήνη",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "Petite-fille de Persée ; Zeus prend l'apparence de son époux pour la séduire.",
+   "url": "https://dechaosauxhommes.com/figures/alcmene/"
+  },
+  {
+   "id": "danae",
+   "nom": "Danaé",
+   "grec": "Δανάη",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "Princesse d'Argos enfermée par son père ; Zeus la rejoint en pluie d'or.",
+   "url": "https://dechaosauxhommes.com/figures/danae/"
+  },
+  {
+   "id": "leda",
+   "nom": "Léda",
+   "grec": "Λήδα",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "Reine de Sparte ; Zeus la séduit sous la forme d'un cygne.",
+   "url": "https://dechaosauxhommes.com/figures/leda/"
+  },
+  {
+   "id": "europe",
+   "nom": "Europe",
+   "grec": "Εὐρώπη",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "Princesse phénicienne enlevée par Zeus changé en taureau blanc. Elle donne son nom au continent.",
+   "url": "https://dechaosauxhommes.com/figures/europe/"
+  },
+  {
+   "id": "io",
+   "nom": "Io",
+   "grec": "Ἰώ",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "Prêtresse d'Héra changée en génisse, errante jusqu'en Égypte. Elle donne son nom à la mer Ionienne.",
+   "url": "https://dechaosauxhommes.com/figures/io/"
+  },
+  {
+   "id": "electre_pl",
+   "nom": "Électre (Pléiade)",
+   "grec": "Ἠλέκτρα",
+   "categorie": "Nymphes, mer et fleuves",
+   "age": "Hors âge",
+   "genre": "f",
+   "description": "Pléiade, mère de Dardanos, ancêtre des Troyens.",
+   "url": "https://dechaosauxhommes.com/figures/electre-pl/"
+  },
+  {
+   "id": "taygete",
+   "nom": "Taygète",
+   "grec": "Ταϋγέτη",
+   "categorie": "Nymphes, mer et fleuves",
+   "age": "Hors âge",
+   "genre": "f",
+   "description": "Pléiade, mère de Lacédémon ; elle donne son nom au mont Taygète.",
+   "url": "https://dechaosauxhommes.com/figures/taygete/"
+  },
+  {
+   "id": "merope",
+   "nom": "Mérope",
+   "grec": "Μερόπη",
+   "categorie": "Nymphes, mer et fleuves",
+   "age": "Hors âge",
+   "genre": "f",
+   "description": "Pléiade épouse du mortel Sisyphe : l'étoile la plus pâle, par honte.",
+   "url": "https://dechaosauxhommes.com/figures/merope/"
+  },
+  {
+   "id": "pleiades",
+   "nom": "Autres Pléiades",
+   "grec": "Πλειάδες",
+   "categorie": "Nymphes, mer et fleuves",
+   "age": "Hors âge",
+   "genre": "fp",
+   "description": "Les sept filles d'Atlas, changées en amas d'étoiles.",
+   "url": "https://dechaosauxhommes.com/figures/pleiades/"
+  },
+  {
+   "id": "hyades",
+   "nom": "Hyades",
+   "grec": "Ὑάδες",
+   "categorie": "Nymphes, mer et fleuves",
+   "age": "Hors âge",
+   "genre": "fp",
+   "description": "Sœurs des Pléiades, nourrices de Dionysos, devenues étoiles.",
+   "url": "https://dechaosauxhommes.com/figures/hyades/"
+  },
+  {
+   "id": "calypso",
+   "nom": "Calypso",
+   "grec": "Καλυψώ",
+   "categorie": "Nymphes, mer et fleuves",
+   "age": "Hors âge",
+   "genre": "f",
+   "description": "Nymphe de l'île d'Ogygie qui retient Ulysse sept ans.",
+   "url": "https://dechaosauxhommes.com/figures/calypso/"
+  },
+  {
+   "id": "egine",
+   "nom": "Égine",
+   "grec": "Αἴγινα",
+   "categorie": "Nymphes, mer et fleuves",
+   "age": "Hors âge",
+   "genre": "f",
+   "description": "Nymphe fille d'Asopos ; enlevée par Zeus, elle donne son nom à l'île d'Égine.",
+   "url": "https://dechaosauxhommes.com/figures/egine/"
+  },
+  {
+   "id": "antiope",
+   "nom": "Antiope",
+   "grec": "Ἀντιόπη",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "Princesse thébaine, mère des jumeaux bâtisseurs de Thèbes.",
+   "url": "https://dechaosauxhommes.com/figures/antiope/"
+  },
+  {
+   "id": "callisto",
+   "nom": "Callisto",
+   "grec": "Καλλιστώ",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "Compagne d'Artémis changée en ourse, puis en constellation (la Grande Ourse).",
+   "url": "https://dechaosauxhommes.com/figures/callisto/"
+  },
+  {
+   "id": "heracles",
+   "nom": "Héraclès",
+   "grec": "Ἡρακλῆς",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Le plus grand des héros : douze travaux, puis l'immortalité sur l'Olympe. Hercule pour les Romains.",
+   "url": "https://dechaosauxhommes.com/figures/heracles/"
+  },
+  {
+   "id": "persee",
+   "nom": "Persée",
+   "grec": "Περσεύς",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Tueur de Méduse, sauveur d'Andromède, fondateur de Mycènes.",
+   "url": "https://dechaosauxhommes.com/figures/persee/"
+  },
+  {
+   "id": "helene",
+   "nom": "Hélène",
+   "grec": "Ἑλένη",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "f",
+   "description": "La plus belle des femmes ; son départ avec Pâris déclenche la guerre de Troie.",
+   "url": "https://dechaosauxhommes.com/figures/helene/"
+  },
+  {
+   "id": "pollux",
+   "nom": "Pollux",
+   "grec": "Πολυδεύκης",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Pugiliste immortel. Il partage son immortalité avec son frère Castor : les Dioscures, devenus les Gémeaux.",
+   "url": "https://dechaosauxhommes.com/figures/pollux/"
+  },
+  {
+   "id": "minos",
+   "nom": "Minos",
+   "grec": "Μίνως",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Roi de Crète, maître du Labyrinthe, puis juge des morts aux Enfers.",
+   "url": "https://dechaosauxhommes.com/figures/minos/"
+  },
+  {
+   "id": "rhadamanthe",
+   "nom": "Rhadamanthe",
+   "grec": "Ῥαδάμανθυς",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Législateur crétois, juge des morts.",
+   "url": "https://dechaosauxhommes.com/figures/rhadamanthe/"
+  },
+  {
+   "id": "sarpedon",
+   "nom": "Sarpédon",
+   "grec": "Σαρπηδών",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Frère de Minos, roi de Lycie.",
+   "url": "https://dechaosauxhommes.com/figures/sarpedon/"
+  },
+  {
+   "id": "epaphos",
+   "nom": "Épaphos",
+   "grec": "Ἔπαφος",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Roi d'Égypte, fondateur de Memphis.",
+   "url": "https://dechaosauxhommes.com/figures/epaphos/"
+  },
+  {
+   "id": "dardanos",
+   "nom": "Dardanos",
+   "grec": "Δάρδανος",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Fondateur de la Dardanie, ancêtre de Priam et d'Énée.",
+   "url": "https://dechaosauxhommes.com/figures/dardanos/"
+  },
+  {
+   "id": "iasion",
+   "nom": "Iasion",
+   "grec": "Ἰασίων",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Aimé de Déméter dans un champ trois fois labouré ; foudroyé par Zeus.",
+   "url": "https://dechaosauxhommes.com/figures/iasion/"
+  },
+  {
+   "id": "lacedemon",
+   "nom": "Lacédémon",
+   "grec": "Λακεδαίμων",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Roi éponyme de Lacédémone, c'est-à-dire Sparte.",
+   "url": "https://dechaosauxhommes.com/figures/lacedemon/"
+  },
+  {
+   "id": "eaque",
+   "nom": "Éaque",
+   "grec": "Αἰακός",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Roi d'Égine, le plus pieux des hommes, puis juge des morts.",
+   "url": "https://dechaosauxhommes.com/figures/eaque/"
+  },
+  {
+   "id": "amphion",
+   "nom": "Amphion",
+   "grec": "Ἀμφίων",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Musicien : les pierres des remparts de Thèbes se posent d'elles-mêmes au son de sa lyre.",
+   "url": "https://dechaosauxhommes.com/figures/amphion/"
+  },
+  {
+   "id": "zethos",
+   "nom": "Zéthos",
+   "grec": "Ζῆθος",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Jumeau d'Amphion, bâtisseur et berger.",
+   "url": "https://dechaosauxhommes.com/figures/zethos/"
+  },
+  {
+   "id": "arcas",
+   "nom": "Arcas",
+   "grec": "Ἀρκάς",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Roi éponyme de l'Arcadie, placé dans le ciel près de sa mère (le Bouvier ou la Petite Ourse).",
+   "url": "https://dechaosauxhommes.com/figures/arcas/"
+  },
+  {
+   "id": "tantale",
+   "nom": "Tantale",
+   "grec": "Τάνταλος",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Roi de Lydie qui sert son fils aux dieux. Aux Enfers, l'eau et les fruits se dérobent à lui pour toujours.",
+   "url": "https://dechaosauxhommes.com/figures/tantale/"
+  },
+  {
+   "id": "triton",
+   "nom": "Triton",
+   "grec": "Τρίτων",
+   "categorie": "Nymphes, mer et fleuves",
+   "age": "Hors âge",
+   "genre": "m",
+   "description": "Dieu marin à queue de poisson, qui apaise les flots en soufflant dans sa conque.",
+   "url": "https://dechaosauxhommes.com/figures/triton/"
+  },
+  {
+   "id": "amphitrite",
+   "nom": "Amphitrite",
+   "grec": "Ἀμφιτρίτη",
+   "categorie": "Nymphes, mer et fleuves",
+   "age": "Hors âge",
+   "genre": "f",
+   "description": "Néréide, reine de la mer, épouse de Poséidon.",
+   "url": "https://dechaosauxhommes.com/figures/amphitrite/"
+  },
+  {
+   "id": "thetis",
+   "nom": "Thétis",
+   "grec": "Θέτις",
+   "categorie": "Nymphes, mer et fleuves",
+   "age": "Hors âge",
+   "genre": "f",
+   "description": "Néréide, mère d'Achille, qu'elle plonge dans le Styx en le tenant par le talon.",
+   "url": "https://dechaosauxhommes.com/figures/thetis/"
+  },
+  {
+   "id": "galatee",
+   "nom": "Galatée",
+   "grec": "Γαλάτεια",
+   "categorie": "Nymphes, mer et fleuves",
+   "age": "Hors âge",
+   "genre": "f",
+   "description": "Néréide aimée du Cyclope Polyphème, éprise du berger Acis.",
+   "url": "https://dechaosauxhommes.com/figures/galatee/"
+  },
+  {
+   "id": "psamathe",
+   "nom": "Psamathé",
+   "grec": "Ψαμάθη",
+   "categorie": "Nymphes, mer et fleuves",
+   "age": "Hors âge",
+   "genre": "f",
+   "description": "Néréide des sables, mère de Phocos.",
+   "url": "https://dechaosauxhommes.com/figures/psamathe/"
+  },
+  {
+   "id": "nereides",
+   "nom": "Autres Néréides",
+   "grec": "Νηρηΐδες",
+   "categorie": "Nymphes, mer et fleuves",
+   "age": "Hors âge",
+   "genre": "fp",
+   "description": "Nymphes de la mer, filles de Nérée.",
+   "url": "https://dechaosauxhommes.com/figures/nereides/"
+  },
+  {
+   "id": "iris",
+   "nom": "Iris",
+   "grec": "Ἶρις",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "f",
+   "description": "L'arc-en-ciel, messagère d'Héra et des dieux.",
+   "url": "https://dechaosauxhommes.com/figures/iris/"
+  },
+  {
+   "id": "harpies",
+   "nom": "Harpies",
+   "grec": "Ἅρπυιαι",
+   "categorie": "Monstres et créatures",
+   "age": "Hors âge",
+   "genre": "fp",
+   "description": "Femmes-oiseaux, « ravisseuses », qui tourmentent le roi Phinée.",
+   "url": "https://dechaosauxhommes.com/figures/harpies/"
+  },
+  {
+   "id": "podarge",
+   "nom": "Podarge",
+   "grec": "Ποδάργη",
+   "categorie": "Monstres et créatures",
+   "age": "Hors âge",
+   "genre": "f",
+   "description": "Harpie « aux pieds rapides », mère des chevaux d'Achille.",
+   "url": "https://dechaosauxhommes.com/figures/podarge/"
+  },
+  {
+   "id": "grees",
+   "nom": "Grées",
+   "grec": "Γραῖαι",
+   "categorie": "Monstres et créatures",
+   "age": "Hors âge",
+   "genre": "fp",
+   "description": "Vieilles dès la naissance, elles se partagent un seul œil et une seule dent.",
+   "url": "https://dechaosauxhommes.com/figures/grees/"
+  },
+  {
+   "id": "gorgones",
+   "nom": "Sthéno et Euryale",
+   "grec": "Γοργόνες",
+   "categorie": "Monstres et créatures",
+   "age": "Hors âge",
+   "genre": "fp",
+   "description": "Les deux sœurs immortelles de Méduse.",
+   "url": "https://dechaosauxhommes.com/figures/gorgones/"
+  },
+  {
+   "id": "meduse",
+   "nom": "Méduse",
+   "grec": "Μέδουσα",
+   "categorie": "Monstres et créatures",
+   "age": "Hors âge",
+   "genre": "f",
+   "description": "Seule Gorgone mortelle ; son regard change en pierre. Décapitée par Persée.",
+   "url": "https://dechaosauxhommes.com/figures/meduse/"
+  },
+  {
+   "id": "echidna",
+   "nom": "Échidna",
+   "grec": "Ἔχιδνα",
+   "categorie": "Monstres et créatures",
+   "age": "Hors âge",
+   "genre": "f",
+   "description": "Mi-femme mi-serpent, « mère de tous les monstres ».",
+   "url": "https://dechaosauxhommes.com/figures/echidna/"
+  },
+  {
+   "id": "ladon",
+   "nom": "Ladon",
+   "grec": "Λάδων",
+   "categorie": "Monstres et créatures",
+   "age": "Hors âge",
+   "genre": "m",
+   "description": "Dragon aux cent têtes qui garde les pommes d'or des Hespérides.",
+   "url": "https://dechaosauxhommes.com/figures/ladon/"
+  },
+  {
+   "id": "thoosa",
+   "nom": "Thoosa",
+   "grec": "Θόωσα",
+   "categorie": "Nymphes, mer et fleuves",
+   "age": "Hors âge",
+   "genre": "f",
+   "description": "Nymphe marine, mère du Cyclope Polyphème.",
+   "url": "https://dechaosauxhommes.com/figures/thoosa/"
+  },
+  {
+   "id": "scylla",
+   "nom": "Scylla",
+   "grec": "Σκύλλα",
+   "categorie": "Monstres et créatures",
+   "age": "Hors âge",
+   "genre": "f",
+   "description": "Monstre à six têtes du détroit de Messine, face à Charybde. Filiation variable selon les auteurs.",
+   "url": "https://dechaosauxhommes.com/figures/scylla/"
+  },
+  {
+   "id": "pegase",
+   "nom": "Pégase",
+   "grec": "Πήγασος",
+   "categorie": "Monstres et créatures",
+   "age": "Hors âge",
+   "genre": "m",
+   "description": "Cheval ailé jailli du cou de Méduse, dompté par Bellérophon.",
+   "url": "https://dechaosauxhommes.com/figures/pegase/"
+  },
+  {
+   "id": "chrysaor",
+   "nom": "Chrysaor",
+   "grec": "Χρυσάωρ",
+   "categorie": "Monstres et créatures",
+   "age": "Hors âge",
+   "genre": "m",
+   "description": "« À l'épée d'or », né avec Pégase du cou de Méduse.",
+   "url": "https://dechaosauxhommes.com/figures/chrysaor/"
+  },
+  {
+   "id": "geryon",
+   "nom": "Géryon",
+   "grec": "Γηρυών",
+   "categorie": "Monstres et créatures",
+   "age": "Hors âge",
+   "genre": "m",
+   "description": "Géant à trois corps dont Héraclès vole les bœufs rouges (10e travail).",
+   "url": "https://dechaosauxhommes.com/figures/geryon/"
+  },
+  {
+   "id": "orthos",
+   "nom": "Orthos",
+   "grec": "Ὄρθρος",
+   "categorie": "Monstres et créatures",
+   "age": "Hors âge",
+   "genre": "m",
+   "description": "Chien à deux têtes, gardien des bœufs de Géryon.",
+   "url": "https://dechaosauxhommes.com/figures/orthos/"
+  },
+  {
+   "id": "cerbere",
+   "nom": "Cerbère",
+   "grec": "Κέρβερος",
+   "categorie": "Monstres et créatures",
+   "age": "Hors âge",
+   "genre": "m",
+   "description": "Chien à trois têtes gardien des Enfers, ramené au jour par Héraclès (12e travail).",
+   "url": "https://dechaosauxhommes.com/figures/cerbere/"
+  },
+  {
+   "id": "hydre",
+   "nom": "Hydre de Lerne",
+   "grec": "Λερναία Ὕδρα",
+   "categorie": "Monstres et créatures",
+   "age": "Hors âge",
+   "genre": "f",
+   "description": "Serpent aux têtes qui repoussent, tué par Héraclès (2e travail).",
+   "url": "https://dechaosauxhommes.com/figures/hydre/"
+  },
+  {
+   "id": "chimere",
+   "nom": "Chimère",
+   "grec": "Χίμαιρα",
+   "categorie": "Monstres et créatures",
+   "age": "Hors âge",
+   "genre": "f",
+   "description": "Lion, chèvre et serpent crachant le feu ; tuée par Bellérophon.",
+   "url": "https://dechaosauxhommes.com/figures/chimere/"
+  },
+  {
+   "id": "aigle",
+   "nom": "Aigle du Caucase",
+   "grec": "",
+   "categorie": "Monstres et créatures",
+   "age": "Hors âge",
+   "genre": "m",
+   "description": "Il dévore chaque jour le foie de Prométhée, jusqu'à la flèche d'Héraclès.",
+   "url": "https://dechaosauxhommes.com/figures/aigle/"
+  },
+  {
+   "id": "sphinx",
+   "nom": "Sphinx",
+   "grec": "Σφίγξ",
+   "categorie": "Monstres et créatures",
+   "age": "Hors âge",
+   "genre": "f",
+   "description": "Lionne ailée à tête de femme ; elle se jette dans le vide quand Œdipe résout son énigme.",
+   "url": "https://dechaosauxhommes.com/figures/sphinx/"
+  },
+  {
+   "id": "lion",
+   "nom": "Lion de Némée",
+   "grec": "",
+   "categorie": "Monstres et créatures",
+   "age": "Hors âge",
+   "genre": "m",
+   "description": "Fauve à la peau invulnérable, étouffé par Héraclès (1er travail).",
+   "url": "https://dechaosauxhommes.com/figures/lion/"
+  },
+  {
+   "id": "circe",
+   "nom": "Circé",
+   "grec": "Κίρκη",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "f",
+   "description": "Magicienne de l'île d'Aiaié, qui change les compagnons d'Ulysse en porcs.",
+   "url": "https://dechaosauxhommes.com/figures/circe/"
+  },
+  {
+   "id": "aietes",
+   "nom": "Aiétès",
+   "grec": "Αἰήτης",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Roi de Colchide, gardien de la Toison d'or.",
+   "url": "https://dechaosauxhommes.com/figures/aietes/"
+  },
+  {
+   "id": "pasiphae",
+   "nom": "Pasiphaé",
+   "grec": "Πασιφάη",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "Reine de Crète, épouse de Minos, mère du Minotaure.",
+   "url": "https://dechaosauxhommes.com/figures/pasiphae/"
+  },
+  {
+   "id": "phaeton",
+   "nom": "Phaéton",
+   "grec": "Φαέθων",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Fils du Soleil qui perd le contrôle du char solaire ; foudroyé par Zeus.",
+   "url": "https://dechaosauxhommes.com/figures/phaeton/"
+  },
+  {
+   "id": "heliades",
+   "nom": "Héliades",
+   "grec": "Ἡλιάδες",
+   "categorie": "Nymphes, mer et fleuves",
+   "age": "Hors âge",
+   "genre": "fp",
+   "description": "Changées en peupliers ; leurs larmes deviennent l'ambre.",
+   "url": "https://dechaosauxhommes.com/figures/heliades/"
+  },
+  {
+   "id": "medee",
+   "nom": "Médée",
+   "grec": "Μήδεια",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "Magicienne de Colchide qui aide Jason à prendre la Toison d'or, puis tue leurs enfants.",
+   "url": "https://dechaosauxhommes.com/figures/medee/"
+  },
+  {
+   "id": "absyrtos",
+   "nom": "Absyrtos",
+   "grec": "Ἄψυρτος",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Frère de Médée, tué pendant la fuite des Argonautes.",
+   "url": "https://dechaosauxhommes.com/figures/absyrtos/"
+  },
+  {
+   "id": "boree",
+   "nom": "Borée",
+   "grec": "Βορέας",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "m",
+   "description": "Vent du nord, ravisseur de la princesse athénienne Orithye.",
+   "url": "https://dechaosauxhommes.com/figures/boree/"
+  },
+  {
+   "id": "zephyr",
+   "nom": "Zéphyr",
+   "grec": "Ζέφυρος",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "m",
+   "description": "Vent d'ouest, doux messager du printemps.",
+   "url": "https://dechaosauxhommes.com/figures/zephyr/"
+  },
+  {
+   "id": "notos",
+   "nom": "Notos et Euros",
+   "grec": "",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "mp",
+   "description": "Les deux autres vents principaux.",
+   "url": "https://dechaosauxhommes.com/figures/notos/"
+  },
+  {
+   "id": "eosphoros",
+   "nom": "Éosphoros",
+   "grec": "Ἑωσφόρος",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "m",
+   "description": "L'étoile du matin, « porteur d'aurore ».",
+   "url": "https://dechaosauxhommes.com/figures/eosphoros/"
+  },
+  {
+   "id": "astres",
+   "nom": "Astres",
+   "grec": "Ἄστρα",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "mp",
+   "description": "Les étoiles, enfants de l'Aurore.",
+   "url": "https://dechaosauxhommes.com/figures/astres/"
+  },
+  {
+   "id": "memnon",
+   "nom": "Memnon",
+   "grec": "Μέμνων",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Roi d'Éthiopie, allié de Troie, tué par Achille ; Zeus lui accorde l'immortalité.",
+   "url": "https://dechaosauxhommes.com/figures/memnon/"
+  },
+  {
+   "id": "emathion",
+   "nom": "Émathion",
+   "grec": "Ἠμαθίων",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Roi d'Arabie, tué par Héraclès.",
+   "url": "https://dechaosauxhommes.com/figures/emathion/"
+  },
+  {
+   "id": "hecate",
+   "nom": "Hécate",
+   "grec": "Ἑκάτη",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "f",
+   "description": "Déesse des carrefours, de la magie et des nuits sans lune ; Zeus l'honore plus que toute autre.",
+   "url": "https://dechaosauxhommes.com/figures/hecate/"
+  },
+  {
+   "id": "nike",
+   "nom": "Nikè",
+   "grec": "Νίκη",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "f",
+   "description": "La Victoire ailée, compagne de Zeus et d'Athéna.",
+   "url": "https://dechaosauxhommes.com/figures/nike/"
+  },
+  {
+   "id": "kratos",
+   "nom": "Kratos",
+   "grec": "Κράτος",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "m",
+   "description": "La Puissance, qui enchaîne Prométhée au rocher.",
+   "url": "https://dechaosauxhommes.com/figures/kratos/"
+  },
+  {
+   "id": "bia",
+   "nom": "Bia",
+   "grec": "Βία",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "f",
+   "description": "La Force violente.",
+   "url": "https://dechaosauxhommes.com/figures/bia/"
+  },
+  {
+   "id": "zelos",
+   "nom": "Zélos",
+   "grec": "Ζῆλος",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "m",
+   "description": "L'Ardeur, l'émulation.",
+   "url": "https://dechaosauxhommes.com/figures/zelos/"
+  },
+  {
+   "id": "deucalion",
+   "nom": "Deucalion",
+   "grec": "Δευκαλίων",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Fils de Prométhée. Il survit au Déluge dans un coffre avec Pyrrha et devient le père de la nouvelle humanité.",
+   "url": "https://dechaosauxhommes.com/figures/deucalion/"
+  },
+  {
+   "id": "pandore",
+   "nom": "Pandore",
+   "grec": "Πανδώρα",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "La première femme, façonnée par Héphaïstos et parée par les dieux. Elle ouvre la jarre d'où s'échappent les maux ; seule l'Espérance reste au fond.",
+   "url": "https://dechaosauxhommes.com/figures/pandore/"
+  },
+  {
+   "id": "pyrrha",
+   "nom": "Pyrrha",
+   "grec": "Πύρρα",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "Fille d'Épiméthée et de Pandore, épouse de Deucalion.",
+   "url": "https://dechaosauxhommes.com/figures/pyrrha/"
+  },
+  {
+   "id": "premiers",
+   "nom": "Les premiers hommes",
+   "grec": "",
+   "categorie": "Humanité",
+   "age": "Hommes",
+   "genre": "mp",
+   "description": "Selon Apollodore, Prométhée façonne les hommes avec de l'eau et de la terre. Hésiode raconte cinq races successives : or, argent, bronze, héros, fer.",
+   "url": "https://dechaosauxhommes.com/figures/premiers/"
+  },
+  {
+   "id": "humanite",
+   "nom": "La nouvelle humanité",
+   "grec": "",
+   "categorie": "Humanité",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "Les pierres jetées par Deucalion deviennent des hommes, celles de Pyrrha des femmes.",
+   "url": "https://dechaosauxhommes.com/figures/humanite/"
+  },
+  {
+   "id": "hellen",
+   "nom": "Hellen",
+   "grec": "Ἕλλην",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Roi de Phthie, ancêtre éponyme de tous les Grecs.",
+   "url": "https://dechaosauxhommes.com/figures/hellen/"
+  },
+  {
+   "id": "amphictyon",
+   "nom": "Amphictyon",
+   "grec": "Ἀμφικτύων",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Roi d'Athènes, fondateur légendaire de l'Amphictyonie de Delphes.",
+   "url": "https://dechaosauxhommes.com/figures/amphictyon/"
+  },
+  {
+   "id": "doros",
+   "nom": "Doros",
+   "grec": "Δῶρος",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Fils d'Hellen, éponyme des Doriens.",
+   "url": "https://dechaosauxhommes.com/figures/doros/"
+  },
+  {
+   "id": "xouthos",
+   "nom": "Xouthos",
+   "grec": "Ξοῦθος",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Fils d'Hellen, époux de la princesse athénienne Créuse.",
+   "url": "https://dechaosauxhommes.com/figures/xouthos/"
+  },
+  {
+   "id": "eole",
+   "nom": "Éole",
+   "grec": "Αἴολος",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Roi de Thessalie, éponyme des Éoliens (à ne pas confondre avec le maître des vents).",
+   "url": "https://dechaosauxhommes.com/figures/eole/"
+  },
+  {
+   "id": "ion",
+   "nom": "Ion",
+   "grec": "Ἴων",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Éponyme des Ioniens. Selon Euripide, véritable fils d'Apollon.",
+   "url": "https://dechaosauxhommes.com/figures/ion/"
+  },
+  {
+   "id": "achaios",
+   "nom": "Achaïos",
+   "grec": "Ἀχαιός",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Éponyme des Achéens.",
+   "url": "https://dechaosauxhommes.com/figures/achaios/"
+  },
+  {
+   "id": "sisyphe",
+   "nom": "Sisyphe",
+   "grec": "Σίσυφος",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Roi de Corinthe, le plus rusé des mortels, condamné à rouler éternellement un rocher.",
+   "url": "https://dechaosauxhommes.com/figures/sisyphe/"
+  },
+  {
+   "id": "athamas",
+   "nom": "Athamas",
+   "grec": "Ἀθάμας",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Roi de Béotie, rendu fou par Héra.",
+   "url": "https://dechaosauxhommes.com/figures/athamas/"
+  },
+  {
+   "id": "crethee",
+   "nom": "Créthée",
+   "grec": "Κρηθεύς",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Fondateur d'Iolcos.",
+   "url": "https://dechaosauxhommes.com/figures/crethee/"
+  },
+  {
+   "id": "salmonee",
+   "nom": "Salmonée",
+   "grec": "Σαλμωνεύς",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Roi qui imite le tonnerre de Zeus avec un char de bronze ; foudroyé.",
+   "url": "https://dechaosauxhommes.com/figures/salmonee/"
+  },
+  {
+   "id": "eolides",
+   "nom": "Autres enfants d'Éole",
+   "grec": "",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "xp",
+   "description": "Les nombreux fils et filles d'Éole et d'Énarété.",
+   "url": "https://dechaosauxhommes.com/figures/eolides/"
+  },
+  {
+   "id": "glaucos",
+   "nom": "Glaucos (de Corinthe)",
+   "grec": "Γλαῦκος",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Roi de Corinthe, dévoré par ses propres juments.",
+   "url": "https://dechaosauxhommes.com/figures/glaucos/"
+  },
+  {
+   "id": "bellerophon",
+   "nom": "Bellérophon",
+   "grec": "Βελλεροφῶν",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Dompteur de Pégase, vainqueur de la Chimère et des Amazones.",
+   "url": "https://dechaosauxhommes.com/figures/bellerophon/"
+  },
+  {
+   "id": "hippolochos",
+   "nom": "Hippolochos",
+   "grec": "Ἱππόλοχος",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Roi de Lycie.",
+   "url": "https://dechaosauxhommes.com/figures/hippolochos/"
+  },
+  {
+   "id": "glaucos2",
+   "nom": "Glaucos (de Lycie)",
+   "grec": "Γλαῦκος",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Allié de Troie ; il échange avec Diomède ses armes d'or contre des armes de bronze.",
+   "url": "https://dechaosauxhommes.com/figures/glaucos2/"
+  },
+  {
+   "id": "phrixos",
+   "nom": "Phrixos",
+   "grec": "Φρίξος",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Sauvé du sacrifice par le bélier à la Toison d'or, qu'il emmène en Colchide.",
+   "url": "https://dechaosauxhommes.com/figures/phrixos/"
+  },
+  {
+   "id": "helle",
+   "nom": "Hellé",
+   "grec": "Ἕλλη",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "Tombée du bélier volant dans le détroit qui portera son nom : l'Hellespont.",
+   "url": "https://dechaosauxhommes.com/figures/helle/"
+  },
+  {
+   "id": "nephele",
+   "nom": "Néphélé",
+   "grec": "Νεφέλη",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "f",
+   "description": "La Nuée, première épouse d'Athamas.",
+   "url": "https://dechaosauxhommes.com/figures/nephele/"
+  },
+  {
+   "id": "ino",
+   "nom": "Ino",
+   "grec": "Ἰνώ",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "Fille de Cadmos, nourrice de Dionysos ; devenue la déesse marine Leucothée.",
+   "url": "https://dechaosauxhommes.com/figures/ino/"
+  },
+  {
+   "id": "melicerte",
+   "nom": "Mélicerte",
+   "grec": "Μελικέρτης",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "m",
+   "description": "Il se jette à la mer avec sa mère et devient le dieu marin Palémon.",
+   "url": "https://dechaosauxhommes.com/figures/melicerte/"
+  },
+  {
+   "id": "tyro",
+   "nom": "Tyro",
+   "grec": "Τυρώ",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "Princesse aimée de Poséidon, qui prend l'apparence du fleuve Énipée.",
+   "url": "https://dechaosauxhommes.com/figures/tyro/"
+  },
+  {
+   "id": "eson",
+   "nom": "Éson",
+   "grec": "Αἴσων",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Roi d'Iolcos dépossédé par son demi-frère Pélias, rajeuni par Médée.",
+   "url": "https://dechaosauxhommes.com/figures/eson/"
+  },
+  {
+   "id": "pheres",
+   "nom": "Phérès",
+   "grec": "Φέρης",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Fondateur de la cité de Phères.",
+   "url": "https://dechaosauxhommes.com/figures/pheres/"
+  },
+  {
+   "id": "admete",
+   "nom": "Admète",
+   "grec": "Ἄδμητος",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Roi de Phères, servi un an par Apollon ; son épouse accepte de mourir à sa place.",
+   "url": "https://dechaosauxhommes.com/figures/admete/"
+  },
+  {
+   "id": "alceste",
+   "nom": "Alceste",
+   "grec": "Ἄλκηστις",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "f",
+   "description": "Épouse qui donne sa vie pour Admète ; Héraclès l'arrache à la Mort.",
+   "url": "https://dechaosauxhommes.com/figures/alceste/"
+  },
+  {
+   "id": "pelias",
+   "nom": "Pélias",
+   "grec": "Πελίας",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Usurpateur d'Iolcos qui envoie Jason chercher la Toison d'or.",
+   "url": "https://dechaosauxhommes.com/figures/pelias/"
+  },
+  {
+   "id": "nelee",
+   "nom": "Nélée",
+   "grec": "Νηλεύς",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Roi de Pylos ; Héraclès tue onze de ses douze fils.",
+   "url": "https://dechaosauxhommes.com/figures/nelee/"
+  },
+  {
+   "id": "jason",
+   "nom": "Jason",
+   "grec": "Ἰάσων",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Chef des Argonautes, conquérant de la Toison d'or avec l'aide de Médée.",
+   "url": "https://dechaosauxhommes.com/figures/jason/"
+  },
+  {
+   "id": "nestor",
+   "nom": "Nestor",
+   "grec": "Νέστωρ",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Roi de Pylos, le plus âgé et le plus sage des Grecs devant Troie.",
+   "url": "https://dechaosauxhommes.com/figures/nestor/"
+  },
+  {
+   "id": "antiloque",
+   "nom": "Antiloque",
+   "grec": "Ἀντίλοχος",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Fils de Nestor, tué par Memnon devant Troie.",
+   "url": "https://dechaosauxhommes.com/figures/antiloque/"
+  },
+  {
+   "id": "chloris",
+   "nom": "Chloris",
+   "grec": "Χλῶρις",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "Seule survivante des Niobides, épouse de Nélée.",
+   "url": "https://dechaosauxhommes.com/figures/chloris/"
+  },
+  {
+   "id": "libye",
+   "nom": "Libye",
+   "grec": "Λιβύη",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "Princesse éponyme de la Libye.",
+   "url": "https://dechaosauxhommes.com/figures/libye/"
+  },
+  {
+   "id": "memphis",
+   "nom": "Memphis",
+   "grec": "Μέμφις",
+   "categorie": "Nymphes, mer et fleuves",
+   "age": "Hors âge",
+   "genre": "f",
+   "description": "Fille du Nil, épouse d'Épaphos.",
+   "url": "https://dechaosauxhommes.com/figures/memphis/"
+  },
+  {
+   "id": "anchinoe",
+   "nom": "Anchinoé",
+   "grec": "Ἀγχινόη",
+   "categorie": "Nymphes, mer et fleuves",
+   "age": "Hors âge",
+   "genre": "f",
+   "description": "Fille du Nil, épouse de Bélos.",
+   "url": "https://dechaosauxhommes.com/figures/anchinoe/"
+  },
+  {
+   "id": "agenor",
+   "nom": "Agénor",
+   "grec": "Ἀγήνωρ",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Roi de Tyr en Phénicie.",
+   "url": "https://dechaosauxhommes.com/figures/agenor/"
+  },
+  {
+   "id": "belos",
+   "nom": "Bélos",
+   "grec": "Βῆλος",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Roi d'Égypte.",
+   "url": "https://dechaosauxhommes.com/figures/belos/"
+  },
+  {
+   "id": "cadmos",
+   "nom": "Cadmos",
+   "grec": "Κάδμος",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Fondateur de Thèbes et tueur du dragon d'Arès ; il apporte l'alphabet aux Grecs.",
+   "url": "https://dechaosauxhommes.com/figures/cadmos/"
+  },
+  {
+   "id": "phenix",
+   "nom": "Phénix et Cilix",
+   "grec": "",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "mp",
+   "description": "Frères de Cadmos et d'Europe, partis à la recherche de leur sœur.",
+   "url": "https://dechaosauxhommes.com/figures/phenix/"
+  },
+  {
+   "id": "harmonie",
+   "nom": "Harmonie",
+   "grec": "Ἁρμονία",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "f",
+   "description": "Fille d'Arès et d'Aphrodite. Son collier, cadeau de noces, porte malheur à ses descendants.",
+   "url": "https://dechaosauxhommes.com/figures/harmonie/"
+  },
+  {
+   "id": "agave",
+   "nom": "Agavé",
+   "grec": "Ἀγαυή",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "Prise de délire bachique, elle met en pièces son propre fils Penthée.",
+   "url": "https://dechaosauxhommes.com/figures/agave/"
+  },
+  {
+   "id": "autonoe",
+   "nom": "Autonoé",
+   "grec": "Αὐτονόη",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "Fille de Cadmos, mère d'Actéon.",
+   "url": "https://dechaosauxhommes.com/figures/autonoe/"
+  },
+  {
+   "id": "polydoros",
+   "nom": "Polydoros",
+   "grec": "Πολύδωρος",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Roi de Thèbes.",
+   "url": "https://dechaosauxhommes.com/figures/polydoros/"
+  },
+  {
+   "id": "echion",
+   "nom": "Échion",
+   "grec": "Ἐχίων",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "L'un des Spartes, guerriers nés des dents du dragon semées par Cadmos.",
+   "url": "https://dechaosauxhommes.com/figures/echion/"
+  },
+  {
+   "id": "penthee",
+   "nom": "Penthée",
+   "grec": "Πενθεύς",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Roi de Thèbes qui refuse le culte de Dionysos ; déchiré par les Bacchantes.",
+   "url": "https://dechaosauxhommes.com/figures/penthee/"
+  },
+  {
+   "id": "acteon",
+   "nom": "Actéon",
+   "grec": "Ἀκταίων",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Chasseur qui surprend Artémis au bain ; changé en cerf, il est dévoré par ses chiens.",
+   "url": "https://dechaosauxhommes.com/figures/acteon/"
+  },
+  {
+   "id": "labdacos",
+   "nom": "Labdacos",
+   "grec": "Λάβδακος",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Roi de Thèbes, ancêtre de la lignée maudite des Labdacides.",
+   "url": "https://dechaosauxhommes.com/figures/labdacos/"
+  },
+  {
+   "id": "laios",
+   "nom": "Laïos",
+   "grec": "Λάϊος",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Roi de Thèbes, tué sans le savoir par son fils Œdipe.",
+   "url": "https://dechaosauxhommes.com/figures/laios/"
+  },
+  {
+   "id": "menecee",
+   "nom": "Ménécée",
+   "grec": "Μενοικεύς",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Descendant des Spartes, père de Jocaste et de Créon.",
+   "url": "https://dechaosauxhommes.com/figures/menecee/"
+  },
+  {
+   "id": "jocaste",
+   "nom": "Jocaste",
+   "grec": "Ἰοκάστη",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "Reine de Thèbes, épouse de Laïos puis, sans le savoir, de son fils Œdipe.",
+   "url": "https://dechaosauxhommes.com/figures/jocaste/"
+  },
+  {
+   "id": "creon",
+   "nom": "Créon",
+   "grec": "Κρέων",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Roi de Thèbes qui condamne Antigone.",
+   "url": "https://dechaosauxhommes.com/figures/creon/"
+  },
+  {
+   "id": "oedipe",
+   "nom": "Œdipe",
+   "grec": "Οἰδίπους",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Il résout l'énigme du Sphinx, tue son père et épouse sa mère sans le savoir.",
+   "url": "https://dechaosauxhommes.com/figures/oedipe/"
+  },
+  {
+   "id": "eteocle",
+   "nom": "Étéocle",
+   "grec": "Ἐτεοκλῆς",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Roi de Thèbes ; il s'entretue avec son frère Polynice.",
+   "url": "https://dechaosauxhommes.com/figures/eteocle/"
+  },
+  {
+   "id": "polynice",
+   "nom": "Polynice",
+   "grec": "Πολυνείκης",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Il mène les Sept contre Thèbes.",
+   "url": "https://dechaosauxhommes.com/figures/polynice/"
+  },
+  {
+   "id": "antigone",
+   "nom": "Antigone",
+   "grec": "Ἀντιγόνη",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "f",
+   "description": "Elle ensevelit son frère Polynice malgré l'interdit de Créon.",
+   "url": "https://dechaosauxhommes.com/figures/antigone/"
+  },
+  {
+   "id": "ismene",
+   "nom": "Ismène",
+   "grec": "Ἰσμήνη",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "Sœur d'Antigone, qui n'ose pas la suivre.",
+   "url": "https://dechaosauxhommes.com/figures/ismene/"
+  },
+  {
+   "id": "thersandre",
+   "nom": "Thersandre",
+   "grec": "Θέρσανδρος",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "L'un des Épigones qui prennent Thèbes.",
+   "url": "https://dechaosauxhommes.com/figures/thersandre/"
+  },
+  {
+   "id": "niobe",
+   "nom": "Niobé",
+   "grec": "Νιόβη",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "Reine de Thèbes qui se vante d'avoir plus d'enfants que Léto ; changée en rocher qui pleure.",
+   "url": "https://dechaosauxhommes.com/figures/niobe/"
+  },
+  {
+   "id": "niobides",
+   "nom": "Niobides",
+   "grec": "Νιοβίδαι",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "xp",
+   "description": "Les enfants de Niobé, tués par les flèches des jumeaux divins.",
+   "url": "https://dechaosauxhommes.com/figures/niobides/"
+  },
+  {
+   "id": "pelops",
+   "nom": "Pélops",
+   "grec": "Πέλοψ",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Servi aux dieux par son père, ressuscité. Il gagne Hippodamie à la course de chars et donne son nom au Péloponnèse.",
+   "url": "https://dechaosauxhommes.com/figures/pelops/"
+  },
+  {
+   "id": "oenomaos",
+   "nom": "Œnomaos",
+   "grec": "Οἰνόμαος",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Roi de Pise qui défie à la course les prétendants de sa fille.",
+   "url": "https://dechaosauxhommes.com/figures/oenomaos/"
+  },
+  {
+   "id": "hippodamie",
+   "nom": "Hippodamie",
+   "grec": "Ἱπποδάμεια",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "Épouse de Pélops, mère des Pélopides.",
+   "url": "https://dechaosauxhommes.com/figures/hippodamie/"
+  },
+  {
+   "id": "atree",
+   "nom": "Atrée",
+   "grec": "Ἀτρεύς",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Roi de Mycènes qui sert à son frère Thyeste la chair de ses propres enfants.",
+   "url": "https://dechaosauxhommes.com/figures/atree/"
+  },
+  {
+   "id": "thyeste",
+   "nom": "Thyeste",
+   "grec": "Θυέστης",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Frère et rival d'Atrée.",
+   "url": "https://dechaosauxhommes.com/figures/thyeste/"
+  },
+  {
+   "id": "pitthee",
+   "nom": "Pitthée",
+   "grec": "Πιτθεύς",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Roi de Trézène, grand-père de Thésée.",
+   "url": "https://dechaosauxhommes.com/figures/pitthee/"
+  },
+  {
+   "id": "nicippe",
+   "nom": "Nicippé",
+   "grec": "Νικίππη",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "Fille de Pélops, mère d'Eurysthée.",
+   "url": "https://dechaosauxhommes.com/figures/nicippe/"
+  },
+  {
+   "id": "aerope",
+   "nom": "Aéropé",
+   "grec": "Ἀερόπη",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "Petite-fille de Minos, épouse d'Atrée et amante de Thyeste.",
+   "url": "https://dechaosauxhommes.com/figures/aerope/"
+  },
+  {
+   "id": "catree",
+   "nom": "Catrée",
+   "grec": "Κατρεύς",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Roi de Crète, tué par son fils qui ne l'a pas reconnu.",
+   "url": "https://dechaosauxhommes.com/figures/catree/"
+  },
+  {
+   "id": "pelopia",
+   "nom": "Pélopia",
+   "grec": "Πελόπεια",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "Fille de Thyeste, mère d'Égisthe par son propre père.",
+   "url": "https://dechaosauxhommes.com/figures/pelopia/"
+  },
+  {
+   "id": "agamemnon",
+   "nom": "Agamemnon",
+   "grec": "Ἀγαμέμνων",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Roi de Mycènes, chef des Grecs devant Troie, assassiné à son retour.",
+   "url": "https://dechaosauxhommes.com/figures/agamemnon/"
+  },
+  {
+   "id": "menelas",
+   "nom": "Ménélas",
+   "grec": "Μενέλαος",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Roi de Sparte, époux d'Hélène.",
+   "url": "https://dechaosauxhommes.com/figures/menelas/"
+  },
+  {
+   "id": "egisthe",
+   "nom": "Égisthe",
+   "grec": "Αἴγισθος",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Amant de Clytemnestre et meurtrier d'Agamemnon.",
+   "url": "https://dechaosauxhommes.com/figures/egisthe/"
+  },
+  {
+   "id": "iphigenie",
+   "nom": "Iphigénie",
+   "grec": "Ἰφιγένεια",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "f",
+   "description": "Sacrifiée à Aulis pour obtenir les vents ; sauvée par Artémis selon d'autres versions.",
+   "url": "https://dechaosauxhommes.com/figures/iphigenie/"
+  },
+  {
+   "id": "electre_a",
+   "nom": "Électre",
+   "grec": "Ἠλέκτρα",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "f",
+   "description": "Fille d'Agamemnon ; elle pousse son frère Oreste à venger leur père.",
+   "url": "https://dechaosauxhommes.com/figures/electre-a/"
+  },
+  {
+   "id": "oreste",
+   "nom": "Oreste",
+   "grec": "Ὀρέστης",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Il venge son père en tuant sa mère ; poursuivi par les Érinyes, acquitté par l'Aréopage.",
+   "url": "https://dechaosauxhommes.com/figures/oreste/"
+  },
+  {
+   "id": "chrysothemis",
+   "nom": "Chrysothémis",
+   "grec": "Χρυσόθεμις",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "Sœur d'Électre et d'Oreste.",
+   "url": "https://dechaosauxhommes.com/figures/chrysothemis/"
+  },
+  {
+   "id": "hermione",
+   "nom": "Hermione",
+   "grec": "Ἑρμιόνη",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "Fille d'Hélène, épouse de Néoptolème puis d'Oreste.",
+   "url": "https://dechaosauxhommes.com/figures/hermione/"
+  },
+  {
+   "id": "tisamene",
+   "nom": "Tisamène",
+   "grec": "Τισαμενός",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Dernier roi achéen de Mycènes, chassé par les Héraclides selon Pausanias, tué en les combattant selon Apollodore.",
+   "url": "https://dechaosauxhommes.com/figures/tisamene/"
+  },
+  {
+   "id": "clytemnestre",
+   "nom": "Clytemnestre",
+   "grec": "Κλυταιμνήστρα",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "Reine de Mycènes qui tue Agamemnon pour venger Iphigénie.",
+   "url": "https://dechaosauxhommes.com/figures/clytemnestre/"
+  },
+  {
+   "id": "castor",
+   "nom": "Castor",
+   "grec": "Κάστωρ",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Dompteur de chevaux, le Dioscure mortel, jumeau de Pollux.",
+   "url": "https://dechaosauxhommes.com/figures/castor/"
+  },
+  {
+   "id": "tyndare",
+   "nom": "Tyndare",
+   "grec": "Τυνδάρεως",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Roi de Sparte ; il fait jurer aux prétendants d'Hélène de défendre son futur mari.",
+   "url": "https://dechaosauxhommes.com/figures/tyndare/"
+  },
+  {
+   "id": "icarios",
+   "nom": "Icarios",
+   "grec": "Ἰκάριος",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Frère de Tyndare, père de Pénélope.",
+   "url": "https://dechaosauxhommes.com/figures/icarios/"
+  },
+  {
+   "id": "penelope",
+   "nom": "Pénélope",
+   "grec": "Πηνελόπη",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "f",
+   "description": "Épouse fidèle d'Ulysse, qui défait chaque nuit la toile tissée le jour.",
+   "url": "https://dechaosauxhommes.com/figures/penelope/"
+  },
+  {
+   "id": "thestios",
+   "nom": "Thestios",
+   "grec": "Θέστιος",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Roi de Pleuron en Étolie.",
+   "url": "https://dechaosauxhommes.com/figures/thestios/"
+  },
+  {
+   "id": "althee",
+   "nom": "Althée",
+   "grec": "Ἀλθαία",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "Elle jette au feu le tison auquel est liée la vie de son fils Méléagre.",
+   "url": "https://dechaosauxhommes.com/figures/althee/"
+  },
+  {
+   "id": "oenee",
+   "nom": "Œnée",
+   "grec": "Οἰνεύς",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Roi de Calydon qui oublie Artémis dans ses sacrifices ; la déesse envoie le sanglier.",
+   "url": "https://dechaosauxhommes.com/figures/oenee/"
+  },
+  {
+   "id": "meleagre",
+   "nom": "Méléagre",
+   "grec": "Μελέαγρος",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Héros de la chasse au sanglier de Calydon, Argonaute.",
+   "url": "https://dechaosauxhommes.com/figures/meleagre/"
+  },
+  {
+   "id": "dejanire",
+   "nom": "Déjanire",
+   "grec": "Δηιάνειρα",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "Épouse d'Héraclès, qu'elle tue sans le vouloir avec la tunique empoisonnée de Nessos.",
+   "url": "https://dechaosauxhommes.com/figures/dejanire/"
+  },
+  {
+   "id": "tydee",
+   "nom": "Tydée",
+   "grec": "Τυδεύς",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "L'un des Sept contre Thèbes.",
+   "url": "https://dechaosauxhommes.com/figures/tydee/"
+  },
+  {
+   "id": "diomede",
+   "nom": "Diomède",
+   "grec": "Διομήδης",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Roi d'Argos ; devant Troie, il blesse Aphrodite et Arès.",
+   "url": "https://dechaosauxhommes.com/figures/diomede/"
+  },
+  {
+   "id": "gorgophone",
+   "nom": "Gorgophoné",
+   "grec": "Γοργοφόνη",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "Fille de Persée, mère de Tyndare et d'Icarios.",
+   "url": "https://dechaosauxhommes.com/figures/gorgophone/"
+  },
+  {
+   "id": "oebalos",
+   "nom": "Œbalos",
+   "grec": "Οἴβαλος",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Roi de Sparte.",
+   "url": "https://dechaosauxhommes.com/figures/oebalos/"
+  },
+  {
+   "id": "sparta",
+   "nom": "Sparta",
+   "grec": "Σπάρτη",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "Fille du roi Eurotas, éponyme de Sparte.",
+   "url": "https://dechaosauxhommes.com/figures/sparta/"
+  },
+  {
+   "id": "eurydice_a",
+   "nom": "Eurydice (d'Argos)",
+   "grec": "Εὐρυδίκη",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "Épouse d'Acrisios, mère de Danaé.",
+   "url": "https://dechaosauxhommes.com/figures/eurydice-a/"
+  },
+  {
+   "id": "acrisios",
+   "nom": "Acrisios",
+   "grec": "Ἀκρίσιος",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Roi d'Argos, tué par le disque de son petit-fils Persée, comme l'oracle l'avait annoncé.",
+   "url": "https://dechaosauxhommes.com/figures/acrisios/"
+  },
+  {
+   "id": "proetos",
+   "nom": "Prœtos",
+   "grec": "Προῖτος",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Roi de Tirynthe, jumeau rival d'Acrisios ; il envoie Bellérophon à la mort en Lycie.",
+   "url": "https://dechaosauxhommes.com/figures/proetos/"
+  },
+  {
+   "id": "abas",
+   "nom": "Abas",
+   "grec": "Ἄβας",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Roi d'Argos.",
+   "url": "https://dechaosauxhommes.com/figures/abas/"
+  },
+  {
+   "id": "lyncee",
+   "nom": "Lyncée",
+   "grec": "Λυγκεύς",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Seul fils d'Égyptos épargné par son épouse la nuit des noces.",
+   "url": "https://dechaosauxhommes.com/figures/lyncee/"
+  },
+  {
+   "id": "hypermnestre",
+   "nom": "Hypermnestre",
+   "grec": "Ὑπερμνήστρα",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "La seule Danaïde qui épargne son époux.",
+   "url": "https://dechaosauxhommes.com/figures/hypermnestre/"
+  },
+  {
+   "id": "amymone",
+   "nom": "Amymone",
+   "grec": "Ἀμυμώνη",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "Danaïde aimée de Poséidon, qui fait jaillir pour elle une source.",
+   "url": "https://dechaosauxhommes.com/figures/amymone/"
+  },
+  {
+   "id": "danaides",
+   "nom": "Autres Danaïdes",
+   "grec": "Δαναΐδες",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "fp",
+   "description": "Quarante-neuf sœurs qui tuent leurs maris ; aux Enfers, elles remplissent un tonneau sans fond.",
+   "url": "https://dechaosauxhommes.com/figures/danaides/"
+  },
+  {
+   "id": "fils_egyptos",
+   "nom": "Fils d'Égyptos",
+   "grec": "",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "mp",
+   "description": "Les cinquante fils d'Égyptos, époux forcés des Danaïdes.",
+   "url": "https://dechaosauxhommes.com/figures/fils-egyptos/"
+  },
+  {
+   "id": "danaos",
+   "nom": "Danaos",
+   "grec": "Δαναός",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Roi d'Argos ; Homère appelle les Grecs « Danaens » d'après lui.",
+   "url": "https://dechaosauxhommes.com/figures/danaos/"
+  },
+  {
+   "id": "egyptos",
+   "nom": "Égyptos",
+   "grec": "Αἴγυπτος",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Roi éponyme de l'Égypte.",
+   "url": "https://dechaosauxhommes.com/figures/egyptos/"
+  },
+  {
+   "id": "cephee",
+   "nom": "Céphée",
+   "grec": "Κηφεύς",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Roi d'Éthiopie.",
+   "url": "https://dechaosauxhommes.com/figures/cephee/"
+  },
+  {
+   "id": "cassiopee",
+   "nom": "Cassiopée",
+   "grec": "Κασσιόπεια",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "Reine d'Éthiopie dont l'orgueil offense les Néréides.",
+   "url": "https://dechaosauxhommes.com/figures/cassiopee/"
+  },
+  {
+   "id": "andromede",
+   "nom": "Andromède",
+   "grec": "Ἀνδρομέδα",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "f",
+   "description": "Offerte au monstre marin, délivrée par Persée qui l'épouse.",
+   "url": "https://dechaosauxhommes.com/figures/andromede/"
+  },
+  {
+   "id": "nauplios",
+   "nom": "Nauplios",
+   "grec": "Ναύπλιος",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Navigateur, fondateur de Nauplie ; il venge son fils en égarant la flotte grecque.",
+   "url": "https://dechaosauxhommes.com/figures/nauplios/"
+  },
+  {
+   "id": "palamede",
+   "nom": "Palamède",
+   "grec": "Παλαμήδης",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Inventeur rusé qui démasque la folie feinte d'Ulysse ; lapidé sur une fausse accusation.",
+   "url": "https://dechaosauxhommes.com/figures/palamede/"
+  },
+  {
+   "id": "alcee",
+   "nom": "Alcée",
+   "grec": "Ἀλκαῖος",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Roi de Tirynthe, père d'Amphitryon. Héraclès, élevé comme son petit-fils, en tire le surnom d'Alcide.",
+   "url": "https://dechaosauxhommes.com/figures/alcee/"
+  },
+  {
+   "id": "electryon",
+   "nom": "Électryon",
+   "grec": "Ἠλεκτρύων",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Roi de Mycènes, père d'Alcmène.",
+   "url": "https://dechaosauxhommes.com/figures/electryon/"
+  },
+  {
+   "id": "sthenelos",
+   "nom": "Sthénélos",
+   "grec": "Σθένελος",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Roi de Mycènes.",
+   "url": "https://dechaosauxhommes.com/figures/sthenelos/"
+  },
+  {
+   "id": "anaxo",
+   "nom": "Anaxo",
+   "grec": "Ἀναξώ",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "Fille d'Alcée, épouse de son oncle Électryon.",
+   "url": "https://dechaosauxhommes.com/figures/anaxo/"
+  },
+  {
+   "id": "perses_p",
+   "nom": "Persès (fils de Persée)",
+   "grec": "Πέρσης",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Laissé en Éthiopie, il serait l'ancêtre des rois de Perse.",
+   "url": "https://dechaosauxhommes.com/figures/perses-p/"
+  },
+  {
+   "id": "amphitryon",
+   "nom": "Amphitryon",
+   "grec": "Ἀμφιτρύων",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Époux d'Alcmène ; Zeus prend son apparence pour la séduire.",
+   "url": "https://dechaosauxhommes.com/figures/amphitryon/"
+  },
+  {
+   "id": "eurysthee",
+   "nom": "Eurysthée",
+   "grec": "Εὐρυσθεύς",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Roi de Mycènes qui impose à Héraclès les douze travaux.",
+   "url": "https://dechaosauxhommes.com/figures/eurysthee/"
+  },
+  {
+   "id": "iphicles",
+   "nom": "Iphiclès",
+   "grec": "Ἰφικλῆς",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Demi-frère jumeau d'Héraclès, né la même nuit.",
+   "url": "https://dechaosauxhommes.com/figures/iphicles/"
+  },
+  {
+   "id": "iolaos",
+   "nom": "Iolaos",
+   "grec": "Ἰόλαος",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Neveu et compagnon d'Héraclès ; il brûle les cous de l'Hydre.",
+   "url": "https://dechaosauxhommes.com/figures/iolaos/"
+  },
+  {
+   "id": "hyllos",
+   "nom": "Hyllos",
+   "grec": "Ὕλλος",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Fils d'Héraclès, chef des Héraclides.",
+   "url": "https://dechaosauxhommes.com/figures/hyllos/"
+  },
+  {
+   "id": "alexiares",
+   "nom": "Alexiarès et Anicétos",
+   "grec": "",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "mp",
+   "description": "Fils d'Héraclès divinisé et d'Hébé.",
+   "url": "https://dechaosauxhommes.com/figures/alexiares/"
+  },
+  {
+   "id": "heraclides",
+   "nom": "Retour des Héraclides",
+   "grec": "Ἡρακλεῖδαι",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "mp",
+   "description": "Les descendants d'Héraclès conquièrent le Péloponnèse : rois doriens d'Argos, de Messénie et de Sparte.",
+   "url": "https://dechaosauxhommes.com/figures/heraclides/"
+  },
+  {
+   "id": "erichthonios",
+   "nom": "Érichthonios (d'Athènes)",
+   "grec": "Ἐριχθόνιος",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Né de la Terre, élevé par Athéna ; roi d'Athènes, inventeur du char à quatre chevaux.",
+   "url": "https://dechaosauxhommes.com/figures/erichthonios/"
+  },
+  {
+   "id": "pandion",
+   "nom": "Pandion Ier",
+   "grec": "Πανδίων",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Roi d'Athènes.",
+   "url": "https://dechaosauxhommes.com/figures/pandion/"
+  },
+  {
+   "id": "erechthee",
+   "nom": "Érechthée",
+   "grec": "Ἐρεχθεύς",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Roi d'Athènes qui sacrifie sa fille pour sauver la cité.",
+   "url": "https://dechaosauxhommes.com/figures/erechthee/"
+  },
+  {
+   "id": "procne",
+   "nom": "Procné et Philomèle",
+   "grec": "",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "fp",
+   "description": "Sœurs athéniennes au destin tragique, métamorphosées en oiseaux.",
+   "url": "https://dechaosauxhommes.com/figures/procne/"
+  },
+  {
+   "id": "creuse_a",
+   "nom": "Créuse (d'Athènes)",
+   "grec": "Κρέουσα",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "Princesse athénienne, mère d'Ion.",
+   "url": "https://dechaosauxhommes.com/figures/creuse-a/"
+  },
+  {
+   "id": "orithye",
+   "nom": "Orithye",
+   "grec": "Ὠρείθυια",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "Princesse enlevée par Borée sur les bords de l'Ilissos.",
+   "url": "https://dechaosauxhommes.com/figures/orithye/"
+  },
+  {
+   "id": "cecrops2",
+   "nom": "Cécrops II",
+   "grec": "Κέκροψ",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Roi d'Athènes.",
+   "url": "https://dechaosauxhommes.com/figures/cecrops2/"
+  },
+  {
+   "id": "pandion2",
+   "nom": "Pandion II",
+   "grec": "Πανδίων",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Roi d'Athènes chassé par ses cousins, père d'Égée.",
+   "url": "https://dechaosauxhommes.com/figures/pandion2/"
+  },
+  {
+   "id": "egee",
+   "nom": "Égée",
+   "grec": "Αἰγεύς",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Roi d'Athènes. Croyant son fils mort à la vue de la voile noire, il se précipite du haut de l'Acropole selon Apollodore, dans la mer qui porte son nom selon d'autres.",
+   "url": "https://dechaosauxhommes.com/figures/egee/"
+  },
+  {
+   "id": "aethra",
+   "nom": "Æthra",
+   "grec": "Αἴθρα",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "Princesse de Trézène, mère de Thésée.",
+   "url": "https://dechaosauxhommes.com/figures/aethra/"
+  },
+  {
+   "id": "thesee",
+   "nom": "Thésée",
+   "grec": "Θησεύς",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Vainqueur du Minotaure, roi d'Athènes qui unifie l'Attique.",
+   "url": "https://dechaosauxhommes.com/figures/thesee/"
+  },
+  {
+   "id": "medos",
+   "nom": "Médos",
+   "grec": "Μῆδος",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Fils d'Égée et de Médée, éponyme des Mèdes.",
+   "url": "https://dechaosauxhommes.com/figures/medos/"
+  },
+  {
+   "id": "calais",
+   "nom": "Calaïs et Zétès",
+   "grec": "Βορεάδαι",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "mp",
+   "description": "Argonautes qui chassent les Harpies.",
+   "url": "https://dechaosauxhommes.com/figures/calais/"
+  },
+  {
+   "id": "ariane",
+   "nom": "Ariane",
+   "grec": "Ἀριάδνη",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "f",
+   "description": "Elle donne à Thésée le fil du Labyrinthe ; abandonnée à Naxos, épousée par Dionysos.",
+   "url": "https://dechaosauxhommes.com/figures/ariane/"
+  },
+  {
+   "id": "phedre",
+   "nom": "Phèdre",
+   "grec": "Φαίδρα",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "Épouse de Thésée, éprise de son beau-fils Hippolyte.",
+   "url": "https://dechaosauxhommes.com/figures/phedre/"
+  },
+  {
+   "id": "androgee",
+   "nom": "Androgée",
+   "grec": "Ἀνδρόγεως",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Fils de Minos tué en Attique ; Athènes paie sa mort du tribut au Minotaure.",
+   "url": "https://dechaosauxhommes.com/figures/androgee/"
+  },
+  {
+   "id": "deucalion_c",
+   "nom": "Deucalion (de Crète)",
+   "grec": "Δευκαλίων",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Fils de Minos, roi de Crète.",
+   "url": "https://dechaosauxhommes.com/figures/deucalion-c/"
+  },
+  {
+   "id": "idomenee",
+   "nom": "Idoménée",
+   "grec": "Ἰδομενεύς",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Roi de Crète, l'un des chefs grecs devant Troie.",
+   "url": "https://dechaosauxhommes.com/figures/idomenee/"
+  },
+  {
+   "id": "minotaure",
+   "nom": "Minotaure",
+   "grec": "Μινώταυρος",
+   "categorie": "Monstres et créatures",
+   "age": "Hors âge",
+   "genre": "m",
+   "description": "Homme à tête de taureau enfermé dans le Labyrinthe de Dédale, tué par Thésée.",
+   "url": "https://dechaosauxhommes.com/figures/minotaure/"
+  },
+  {
+   "id": "taureau",
+   "nom": "Taureau de Crète",
+   "grec": "",
+   "categorie": "Monstres et créatures",
+   "age": "Hors âge",
+   "genre": "m",
+   "description": "Envoyé par Poséidon à Minos ; capturé par Héraclès (7e travail).",
+   "url": "https://dechaosauxhommes.com/figures/taureau/"
+  },
+  {
+   "id": "euryale_m",
+   "nom": "Euryalé (fille de Minos)",
+   "grec": "Εὐρυάλη",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "Mère du chasseur Orion.",
+   "url": "https://dechaosauxhommes.com/figures/euryale-m/"
+  },
+  {
+   "id": "orion",
+   "nom": "Orion",
+   "grec": "Ὠρίων",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Chasseur géant qui marche sur la mer ; devenu constellation.",
+   "url": "https://dechaosauxhommes.com/figures/orion/"
+  },
+  {
+   "id": "fils_ariane",
+   "nom": "Fils d'Ariane",
+   "grec": "",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "mp",
+   "description": "Vignerons et rois des îles, fils de Dionysos.",
+   "url": "https://dechaosauxhommes.com/figures/fils-ariane/"
+  },
+  {
+   "id": "acamas",
+   "nom": "Acamas et Démophon",
+   "grec": "",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "mp",
+   "description": "Ils sont dans le cheval de Troie et délivrent leur grand-mère Æthra.",
+   "url": "https://dechaosauxhommes.com/figures/acamas/"
+  },
+  {
+   "id": "hippolyte",
+   "nom": "Hippolyte",
+   "grec": "Ἱππόλυτος",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Fils chaste de Thésée, victime de la calomnie de Phèdre.",
+   "url": "https://dechaosauxhommes.com/figures/hippolyte/"
+  },
+  {
+   "id": "hippolyta",
+   "nom": "Hippolyté (Amazone)",
+   "grec": "Ἱππολύτη",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "f",
+   "description": "Reine des Amazones dont Héraclès prend la ceinture (9e travail).",
+   "url": "https://dechaosauxhommes.com/figures/hippolyta/"
+  },
+  {
+   "id": "penthesilee",
+   "nom": "Penthésilée",
+   "grec": "Πενθεσίλεια",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "f",
+   "description": "Reine des Amazones, tuée par Achille devant Troie.",
+   "url": "https://dechaosauxhommes.com/figures/penthesilee/"
+  },
+  {
+   "id": "otrera",
+   "nom": "Otréra",
+   "grec": "Ὀτρηρή",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "f",
+   "description": "Reine des Amazones, fondatrice du temple d'Artémis à Éphèse.",
+   "url": "https://dechaosauxhommes.com/figures/otrera/"
+  },
+  {
+   "id": "endeis",
+   "nom": "Endéis",
+   "grec": "Ἐνδηΐς",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "Mère de Pélée et de Télamon.",
+   "url": "https://dechaosauxhommes.com/figures/endeis/"
+  },
+  {
+   "id": "pelee",
+   "nom": "Pélée",
+   "grec": "Πηλεύς",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Argonaute, époux de la Néréide Thétis ; à leurs noces, Éris lance la pomme de discorde.",
+   "url": "https://dechaosauxhommes.com/figures/pelee/"
+  },
+  {
+   "id": "telamon",
+   "nom": "Télamon",
+   "grec": "Τελαμών",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Argonaute, compagnon d'Héraclès contre Troie.",
+   "url": "https://dechaosauxhommes.com/figures/telamon/"
+  },
+  {
+   "id": "phocos",
+   "nom": "Phocos",
+   "grec": "Φῶκος",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Tué par ses demi-frères Pélée et Télamon.",
+   "url": "https://dechaosauxhommes.com/figures/phocos/"
+  },
+  {
+   "id": "achille",
+   "nom": "Achille",
+   "grec": "Ἀχιλλεύς",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Le meilleur des Grecs devant Troie, invulnérable sauf au talon ; il tue Hector.",
+   "url": "https://dechaosauxhommes.com/figures/achille/"
+  },
+  {
+   "id": "deidamie",
+   "nom": "Déidamie",
+   "grec": "Δηιδάμεια",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "Princesse de Skyros, où Achille se cache déguisé en fille.",
+   "url": "https://dechaosauxhommes.com/figures/deidamie/"
+  },
+  {
+   "id": "neoptoleme",
+   "nom": "Néoptolème",
+   "grec": "Νεοπτόλεμος",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Aussi nommé Pyrrhus ; il tue Priam lors du sac de Troie.",
+   "url": "https://dechaosauxhommes.com/figures/neoptoleme/"
+  },
+  {
+   "id": "molossos",
+   "nom": "Molossos",
+   "grec": "Μολοσσός",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Ancêtre d'Olympias, la mère d'Alexandre le Grand.",
+   "url": "https://dechaosauxhommes.com/figures/molossos/"
+  },
+  {
+   "id": "ajax",
+   "nom": "Ajax (le Grand)",
+   "grec": "Αἴας",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Rempart des Grecs devant Troie ; il se tue après avoir perdu les armes d'Achille.",
+   "url": "https://dechaosauxhommes.com/figures/ajax/"
+  },
+  {
+   "id": "teucros_a",
+   "nom": "Teucros (l'archer)",
+   "grec": "Τεῦκρος",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Meilleur archer des Grecs, demi-frère d'Ajax.",
+   "url": "https://dechaosauxhommes.com/figures/teucros-a/"
+  },
+  {
+   "id": "hesione",
+   "nom": "Hésione",
+   "grec": "Ἡσιόνη",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "Princesse troyenne délivrée d'un monstre marin par Héraclès.",
+   "url": "https://dechaosauxhommes.com/figures/hesione/"
+  },
+  {
+   "id": "actor",
+   "nom": "Actor",
+   "grec": "Ἄκτωρ",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Roi d'Oponte, second époux d'Égine.",
+   "url": "https://dechaosauxhommes.com/figures/actor/"
+  },
+  {
+   "id": "menoetios_o",
+   "nom": "Ménœtios (d'Oponte)",
+   "grec": "Μενοίτιος",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Argonaute, père de Patrocle.",
+   "url": "https://dechaosauxhommes.com/figures/menoetios-o/"
+  },
+  {
+   "id": "patrocle",
+   "nom": "Patrocle",
+   "grec": "Πάτροκλος",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Compagnon d'Achille, tué par Hector sous les armes de son ami.",
+   "url": "https://dechaosauxhommes.com/figures/patrocle/"
+  },
+  {
+   "id": "xanthos",
+   "nom": "Xanthos et Balios",
+   "grec": "",
+   "categorie": "Monstres et créatures",
+   "age": "Hors âge",
+   "genre": "mp",
+   "description": "Xanthos annonce à Achille sa mort prochaine.",
+   "url": "https://dechaosauxhommes.com/figures/xanthos/"
+  },
+  {
+   "id": "teucros_r",
+   "nom": "Teucros (roi de Troade)",
+   "grec": "Τεῦκρος",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Premier roi de Troade ; les Troyens sont parfois appelés Teucriens.",
+   "url": "https://dechaosauxhommes.com/figures/teucros-r/"
+  },
+  {
+   "id": "batia",
+   "nom": "Batia",
+   "grec": "Βάτεια",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "Fille de Teucros, épouse de Dardanos.",
+   "url": "https://dechaosauxhommes.com/figures/batia/"
+  },
+  {
+   "id": "erichthonios_t",
+   "nom": "Érichthonios (de Dardanie)",
+   "grec": "Ἐριχθόνιος",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Le plus riche des hommes, maître de trois mille juments.",
+   "url": "https://dechaosauxhommes.com/figures/erichthonios-t/"
+  },
+  {
+   "id": "tros",
+   "nom": "Trôs",
+   "grec": "Τρώς",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Roi éponyme de Troie et des Troyens.",
+   "url": "https://dechaosauxhommes.com/figures/tros/"
+  },
+  {
+   "id": "ilos",
+   "nom": "Ilos",
+   "grec": "Ἶλος",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Fondateur d'Ilion, la cité de Troie.",
+   "url": "https://dechaosauxhommes.com/figures/ilos/"
+  },
+  {
+   "id": "assaracos",
+   "nom": "Assaracos",
+   "grec": "Ἀσσάρακος",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Roi de Dardanie.",
+   "url": "https://dechaosauxhommes.com/figures/assaracos/"
+  },
+  {
+   "id": "ganymede",
+   "nom": "Ganymède",
+   "grec": "Γανυμήδης",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Le plus beau des mortels, enlevé par l'aigle de Zeus pour servir d'échanson aux dieux.",
+   "url": "https://dechaosauxhommes.com/figures/ganymede/"
+  },
+  {
+   "id": "laomedon",
+   "nom": "Laomédon",
+   "grec": "Λαομέδων",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Roi de Troie qui refuse de payer Apollon et Poséidon pour ses remparts.",
+   "url": "https://dechaosauxhommes.com/figures/laomedon/"
+  },
+  {
+   "id": "priam",
+   "nom": "Priam",
+   "grec": "Πρίαμος",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Dernier roi de Troie, père de cinquante fils.",
+   "url": "https://dechaosauxhommes.com/figures/priam/"
+  },
+  {
+   "id": "hecube",
+   "nom": "Hécube",
+   "grec": "Ἑκάβη",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "Reine de Troie.",
+   "url": "https://dechaosauxhommes.com/figures/hecube/"
+  },
+  {
+   "id": "tithon",
+   "nom": "Tithon",
+   "grec": "Τιθωνός",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Prince troyen à qui Éos obtient l'immortalité, mais pas la jeunesse ; il devient cigale.",
+   "url": "https://dechaosauxhommes.com/figures/tithon/"
+  },
+  {
+   "id": "hector",
+   "nom": "Hector",
+   "grec": "Ἕκτωρ",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Le plus vaillant des Troyens, tué par Achille.",
+   "url": "https://dechaosauxhommes.com/figures/hector/"
+  },
+  {
+   "id": "paris",
+   "nom": "Pâris",
+   "grec": "Πάρις",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Juge du concours de beauté des déesses ; il enlève Hélène et tue Achille d'une flèche.",
+   "url": "https://dechaosauxhommes.com/figures/paris/"
+  },
+  {
+   "id": "cassandre",
+   "nom": "Cassandre",
+   "grec": "Κασσάνδρα",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "f",
+   "description": "Prophétesse que personne ne croit, par la malédiction d'Apollon.",
+   "url": "https://dechaosauxhommes.com/figures/cassandre/"
+  },
+  {
+   "id": "priamides",
+   "nom": "Autres enfants de Priam",
+   "grec": "",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "xp",
+   "description": "Une part de la cinquantaine de fils et des filles de Priam.",
+   "url": "https://dechaosauxhommes.com/figures/priamides/"
+  },
+  {
+   "id": "creuse_t",
+   "nom": "Créuse (de Troie)",
+   "grec": "Κρέουσα",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "Épouse d'Énée, perdue dans l'incendie de Troie.",
+   "url": "https://dechaosauxhommes.com/figures/creuse-t/"
+  },
+  {
+   "id": "andromaque",
+   "nom": "Andromaque",
+   "grec": "Ἀνδρομάχη",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "f",
+   "description": "Épouse d'Hector, captive de Néoptolème après la chute de Troie.",
+   "url": "https://dechaosauxhommes.com/figures/andromaque/"
+  },
+  {
+   "id": "astyanax",
+   "nom": "Astyanax",
+   "grec": "Ἀστυάναξ",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Fils d'Hector, précipité des remparts de Troie.",
+   "url": "https://dechaosauxhommes.com/figures/astyanax/"
+  },
+  {
+   "id": "capys",
+   "nom": "Capys",
+   "grec": "Κάπυς",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Roi de Dardanie.",
+   "url": "https://dechaosauxhommes.com/figures/capys/"
+  },
+  {
+   "id": "anchise",
+   "nom": "Anchise",
+   "grec": "Ἀγχίσης",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Berger troyen aimé d'Aphrodite ; Énée le porte sur ses épaules hors de Troie en flammes.",
+   "url": "https://dechaosauxhommes.com/figures/anchise/"
+  },
+  {
+   "id": "enee",
+   "nom": "Énée",
+   "grec": "Αἰνείας",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Héros troyen qui fuit Troie et fonde en Italie la lignée de Rome (l'Énéide).",
+   "url": "https://dechaosauxhommes.com/figures/enee/"
+  },
+  {
+   "id": "ascagne",
+   "nom": "Ascagne",
+   "grec": "",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Fondateur d'Albe-la-Longue ; la famille de César prétend descendre de lui.",
+   "url": "https://dechaosauxhommes.com/figures/ascagne/"
+  },
+  {
+   "id": "romulus",
+   "nom": "Romulus et Rémus",
+   "grec": "",
+   "categorie": "Humanité",
+   "age": "Hommes",
+   "genre": "mp",
+   "description": "Après la dynastie des rois d'Albe, les jumeaux fils de Mars fondent Rome (753 av. J.-C. selon la tradition).",
+   "url": "https://dechaosauxhommes.com/figures/romulus/"
+  },
+  {
+   "id": "arcesios",
+   "nom": "Arcésios",
+   "grec": "Ἀρκείσιος",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "m",
+   "description": "Roi de Céphallénie, grand-père d'Ulysse ; fils de Zeus selon Ovide.",
+   "url": "https://dechaosauxhommes.com/figures/arcesios/"
+  },
+  {
+   "id": "laerte",
+   "nom": "Laërte",
+   "grec": "Λαέρτης",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Argonaute, père d'Ulysse.",
+   "url": "https://dechaosauxhommes.com/figures/laerte/"
+  },
+  {
+   "id": "chione",
+   "nom": "Chioné",
+   "grec": "Χιόνη",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "Fille de Dédalion, aimée le même jour par Hermès et Apollon.",
+   "url": "https://dechaosauxhommes.com/figures/chione/"
+  },
+  {
+   "id": "autolycos",
+   "nom": "Autolycos",
+   "grec": "Αὐτόλυκος",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Prince des voleurs, grand-père maternel d'Ulysse.",
+   "url": "https://dechaosauxhommes.com/figures/autolycos/"
+  },
+  {
+   "id": "anticlee",
+   "nom": "Anticlée",
+   "grec": "Ἀντίκλεια",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "Mère d'Ulysse, morte de chagrin en l'attendant.",
+   "url": "https://dechaosauxhommes.com/figures/anticlee/"
+  },
+  {
+   "id": "ulysse",
+   "nom": "Ulysse",
+   "grec": "Ὀδυσσεύς",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Roi d'Ithaque, le héros aux mille ruses : inventeur du cheval de Troie, dix ans d'errance avant le retour.",
+   "url": "https://dechaosauxhommes.com/figures/ulysse/"
+  },
+  {
+   "id": "telemaque",
+   "nom": "Télémaque",
+   "grec": "Τηλέμαχος",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Fils d'Ulysse, parti à la recherche de son père.",
+   "url": "https://dechaosauxhommes.com/figures/telemaque/"
+  },
+  {
+   "id": "telegonos",
+   "nom": "Télégonos",
+   "grec": "Τηλέγονος",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Fils d'Ulysse et de Circé, qui tue son père sans le reconnaître.",
+   "url": "https://dechaosauxhommes.com/figures/telegonos/"
+  },
+  {
+   "id": "asclepios",
+   "nom": "Asclépios",
+   "grec": "Ἀσκληπιός",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Dieu de la médecine, élève de Chiron ; foudroyé pour avoir ressuscité les morts.",
+   "url": "https://dechaosauxhommes.com/figures/asclepios/"
+  },
+  {
+   "id": "coronis",
+   "nom": "Coronis",
+   "grec": "Κορωνίς",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "Princesse thessalienne infidèle à Apollon.",
+   "url": "https://dechaosauxhommes.com/figures/coronis/"
+  },
+  {
+   "id": "machaon",
+   "nom": "Machaon et Podalire",
+   "grec": "",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "mp",
+   "description": "Fils d'Asclépios, chirurgien et médecin de l'armée achéenne.",
+   "url": "https://dechaosauxhommes.com/figures/machaon/"
+  },
+  {
+   "id": "hygie",
+   "nom": "Hygie et Panacée",
+   "grec": "Ὑγίεια",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "fp",
+   "description": "Filles d'Asclépios ; Hygie a donné son nom à l'hygiène.",
+   "url": "https://dechaosauxhommes.com/figures/hygie/"
+  },
+  {
+   "id": "orphee",
+   "nom": "Orphée",
+   "grec": "Ὀρφεύς",
+   "categorie": "Héros et demi-dieux",
+   "age": "Héros",
+   "genre": "m",
+   "description": "Chantre dont la lyre charme les bêtes et les pierres ; il descend aux Enfers chercher Eurydice.",
+   "url": "https://dechaosauxhommes.com/figures/orphee/"
+  },
+  {
+   "id": "cyrene",
+   "nom": "Cyrène",
+   "grec": "Κυρήνη",
+   "categorie": "Nymphes, mer et fleuves",
+   "age": "Hors âge",
+   "genre": "f",
+   "description": "Nymphe chasseresse qui lutte à mains nues contre un lion ; aimée d'Apollon.",
+   "url": "https://dechaosauxhommes.com/figures/cyrene/"
+  },
+  {
+   "id": "aristee",
+   "nom": "Aristée",
+   "grec": "Ἀρισταῖος",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "m",
+   "description": "Dieu des abeilles, du miel et de l'olivier.",
+   "url": "https://dechaosauxhommes.com/figures/aristee/"
+  },
+  {
+   "id": "sirenes",
+   "nom": "Sirènes",
+   "grec": "Σειρῆνες",
+   "categorie": "Monstres et créatures",
+   "age": "Hors âge",
+   "genre": "fp",
+   "description": "Femmes-oiseaux dont le chant attire les marins vers les écueils.",
+   "url": "https://dechaosauxhommes.com/figures/sirenes/"
+  },
+  {
+   "id": "daphne",
+   "nom": "Daphné",
+   "grec": "Δάφνη",
+   "categorie": "Nymphes, mer et fleuves",
+   "age": "Hors âge",
+   "genre": "f",
+   "description": "Nymphe poursuivie par Apollon, changée en laurier.",
+   "url": "https://dechaosauxhommes.com/figures/daphne/"
+  },
+  {
+   "id": "pan",
+   "nom": "Pan",
+   "grec": "Πάν",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "m",
+   "description": "Dieu des bergers et des troupeaux, mi-homme mi-bouc ; son cri sème la « panique ».",
+   "url": "https://dechaosauxhommes.com/figures/pan/"
+  },
+  {
+   "id": "dryope",
+   "nom": "Dryope",
+   "grec": "Δρυόπη",
+   "categorie": "Nymphes, mer et fleuves",
+   "age": "Hors âge",
+   "genre": "f",
+   "description": "Nymphe d'Arcadie, mère de Pan selon l'Hymne homérique.",
+   "url": "https://dechaosauxhommes.com/figures/dryope/"
+  },
+  {
+   "id": "hermaphrodite",
+   "nom": "Hermaphrodite",
+   "grec": "Ἑρμαφρόδιτος",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "m",
+   "description": "Fondu avec la nymphe Salmacis en un seul corps.",
+   "url": "https://dechaosauxhommes.com/figures/hermaphrodite/"
+  },
+  {
+   "id": "phobos",
+   "nom": "Phobos et Déimos",
+   "grec": "",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "mp",
+   "description": "Compagnons d'Arès sur le champ de bataille.",
+   "url": "https://dechaosauxhommes.com/figures/phobos/"
+  },
+  {
+   "id": "eros2",
+   "nom": "Éros (Cupidon)",
+   "grec": "Ἔρως",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "m",
+   "description": "Le dieu ailé aux flèches d'amour, fils d'Aphrodite dans la tradition tardive.",
+   "url": "https://dechaosauxhommes.com/figures/eros2/"
+  },
+  {
+   "id": "anteros",
+   "nom": "Antéros",
+   "grec": "Ἀντέρως",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "m",
+   "description": "L'amour partagé, vengeur de l'amour dédaigné.",
+   "url": "https://dechaosauxhommes.com/figures/anteros/"
+  },
+  {
+   "id": "psyche",
+   "nom": "Psyché",
+   "grec": "Ψυχή",
+   "categorie": "Mortels",
+   "age": "Hommes",
+   "genre": "f",
+   "description": "Princesse mortelle aimée d'Éros, divinisée après ses épreuves.",
+   "url": "https://dechaosauxhommes.com/figures/psyche/"
+  },
+  {
+   "id": "hedone",
+   "nom": "Hédoné",
+   "grec": "Ἡδονή",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "f",
+   "description": "La Volupté.",
+   "url": "https://dechaosauxhommes.com/figures/hedone/"
+  },
+  {
+   "id": "morphee",
+   "nom": "Morphée",
+   "grec": "Μορφεύς",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "m",
+   "description": "Dieu des rêves, qui prend forme humaine dans les songes.",
+   "url": "https://dechaosauxhommes.com/figures/morphee/"
+  },
+  {
+   "id": "macaria",
+   "nom": "Macaria",
+   "grec": "Μακαρία",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "f",
+   "description": "La « Bienheureuse », la mort douce.",
+   "url": "https://dechaosauxhommes.com/figures/macaria/"
+  },
+  {
+   "id": "ploutos",
+   "nom": "Ploutos",
+   "grec": "Πλοῦτος",
+   "categorie": "Dieux et personnifications",
+   "age": "Olympiens",
+   "genre": "m",
+   "description": "Dieu de la richesse, aveuglé par Zeus pour qu'il distribue ses dons au hasard.",
+   "url": "https://dechaosauxhommes.com/figures/ploutos/"
+  },
+  {
+   "id": "arion",
+   "nom": "Arion",
+   "grec": "Ἀρείων",
+   "categorie": "Monstres et créatures",
+   "age": "Hors âge",
+   "genre": "m",
+   "description": "Cheval immortel doué de parole, monture d'Adraste.",
+   "url": "https://dechaosauxhommes.com/figures/arion/"
+  },
+  {
+   "id": "antee",
+   "nom": "Antée",
+   "grec": "Ἀνταῖος",
+   "categorie": "Monstres et créatures",
+   "age": "Hors âge",
+   "genre": "m",
+   "description": "Géant invincible tant qu'il touche sa mère la Terre ; Héraclès l'étouffe en le soulevant.",
+   "url": "https://dechaosauxhommes.com/figures/antee/"
+  },
+  {
+   "id": "charybde",
+   "nom": "Charybde",
+   "grec": "Χάρυβδις",
+   "categorie": "Monstres et créatures",
+   "age": "Hors âge",
+   "genre": "f",
+   "description": "Tourbillon qui engloutit la mer trois fois par jour.",
+   "url": "https://dechaosauxhommes.com/figures/charybde/"
+  },
+  {
+   "id": "polypheme",
+   "nom": "Polyphème",
+   "grec": "Πολύφημος",
+   "categorie": "Monstres et créatures",
+   "age": "Hors âge",
+   "genre": "m",
+   "description": "Cyclope berger aveuglé par Ulysse.",
+   "url": "https://dechaosauxhommes.com/figures/polypheme/"
+  }
+ ],
+ "unions": [
+  {
+   "parents": [
+    "chaos"
+   ],
+   "enfants": [
+    "erebe",
+    "nyx"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "gaia"
+   ],
+   "enfants": [
+    "ouranos",
+    "ourea",
+    "pontos"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "erebe",
+    "nyx"
+   ],
+   "enfants": [
+    "ether",
+    "hemera"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "nyx"
+   ],
+   "enfants": [
+    "moros",
+    "keres",
+    "thanatos",
+    "hypnos",
+    "oneiroi",
+    "momos",
+    "oizys",
+    "hesperides",
+    "moires",
+    "nemesis",
+    "apate",
+    "philotes",
+    "geras",
+    "eris"
+   ],
+   "type": "filiation",
+   "note": "Nyx les enfante seule, sans union."
+  },
+  {
+   "parents": [
+    "eris"
+   ],
+   "enfants": [
+    "ponos",
+    "lethe",
+    "limos",
+    "algea",
+    "fleaux",
+    "neikea",
+    "dysnomia",
+    "ate",
+    "horkos"
+   ],
+   "type": "filiation",
+   "note": "La Discorde les enfante seule."
+  },
+  {
+   "parents": [
+    "ouranos",
+    "gaia"
+   ],
+   "enfants": [
+    "ocean",
+    "coeos",
+    "crios",
+    "hyperion",
+    "japet",
+    "theia",
+    "rhea",
+    "themis",
+    "mnemosyne",
+    "phebe",
+    "tethys",
+    "cronos",
+    "cyclopes",
+    "hecatonchires"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "ouranos",
+    "gaia"
+   ],
+   "enfants": [
+    "erinyes",
+    "geants",
+    "meliades"
+   ],
+   "type": "special",
+   "note": "Nés des gouttes de sang d'Ouranos mutilé, tombées sur la Terre."
+  },
+  {
+   "parents": [
+    "ouranos"
+   ],
+   "enfants": [
+    "aphrodite"
+   ],
+   "type": "special",
+   "note": "Née de l'écume (aphros) autour du sexe d'Ouranos jeté à la mer."
+  },
+  {
+   "parents": [
+    "gaia",
+    "pontos"
+   ],
+   "enfants": [
+    "neree",
+    "thaumas",
+    "phorcys",
+    "ceto",
+    "eurybie"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "gaia",
+    "tartare"
+   ],
+   "enfants": [
+    "typhon"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "ocean",
+    "tethys"
+   ],
+   "enfants": [
+    "doris",
+    "electre_oc",
+    "clymene",
+    "styx",
+    "metis",
+    "eurynome",
+    "perseis",
+    "idyia",
+    "callirrhoe",
+    "pleione",
+    "dione",
+    "philyra",
+    "plouto",
+    "melia",
+    "oceanides",
+    "acheloos",
+    "inachos",
+    "asopos",
+    "scamandre",
+    "nil",
+    "penee",
+    "fleuves"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "hyperion",
+    "theia"
+   ],
+   "enfants": [
+    "helios",
+    "selene",
+    "eos"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "coeos",
+    "phebe"
+   ],
+   "enfants": [
+    "leto",
+    "asteria"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "crios",
+    "eurybie"
+   ],
+   "enfants": [
+    "astreos",
+    "pallas",
+    "perses"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "japet",
+    "clymene"
+   ],
+   "enfants": [
+    "atlas",
+    "menoetios",
+    "promethee",
+    "epimethee"
+   ],
+   "type": "filiation",
+   "note": "Chez Apollodore, la mère est l'Océanide Asia."
+  },
+  {
+   "parents": [
+    "cronos",
+    "rhea"
+   ],
+   "enfants": [
+    "hestia",
+    "demeter",
+    "hera",
+    "hades",
+    "poseidon",
+    "zeus"
+   ],
+   "type": "filiation",
+   "note": "Cronos les avale à la naissance, sauf Zeus, caché en Crète. Zeus le force à les recracher."
+  },
+  {
+   "parents": [
+    "cronos",
+    "philyra"
+   ],
+   "enfants": [
+    "chiron"
+   ],
+   "type": "filiation",
+   "note": "Cronos prend la forme d'un cheval pour échapper au regard de Rhéa."
+  },
+  {
+   "parents": [
+    "neree",
+    "doris"
+   ],
+   "enfants": [
+    "amphitrite",
+    "thetis",
+    "galatee",
+    "psamathe",
+    "nereides"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "thaumas",
+    "electre_oc"
+   ],
+   "enfants": [
+    "iris",
+    "harpies",
+    "podarge"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "phorcys",
+    "ceto"
+   ],
+   "enfants": [
+    "grees",
+    "gorgones",
+    "meduse",
+    "echidna",
+    "ladon",
+    "thoosa",
+    "scylla"
+   ],
+   "type": "filiation",
+   "note": "Scylla est fille de Crataïs chez Homère (Odyssée XII), de Crataïs et de Triénos ou Phorcys chez Apollodore (Épitomé 7, 20)."
+  },
+  {
+   "parents": [
+    "poseidon",
+    "meduse"
+   ],
+   "enfants": [
+    "pegase",
+    "chrysaor"
+   ],
+   "type": "filiation",
+   "note": "Ils jaillissent du cou de Méduse décapitée par Persée."
+  },
+  {
+   "parents": [
+    "chrysaor",
+    "callirrhoe"
+   ],
+   "enfants": [
+    "geryon"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "typhon",
+    "echidna"
+   ],
+   "enfants": [
+    "orthos",
+    "cerbere",
+    "hydre",
+    "chimere",
+    "aigle"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "orthos",
+    "chimere"
+   ],
+   "enfants": [
+    "sphinx",
+    "lion"
+   ],
+   "type": "filiation",
+   "note": "Hésiode dit seulement « elle » : Chimère ou Échidna."
+  },
+  {
+   "parents": [
+    "helios",
+    "perseis"
+   ],
+   "enfants": [
+    "circe",
+    "aietes",
+    "pasiphae"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "helios",
+    "clymene"
+   ],
+   "enfants": [
+    "phaeton",
+    "heliades"
+   ],
+   "type": "filiation",
+   "note": "Homère donne Néère pour mère à Phaéthuse et Lampétie (Odyssée XII)."
+  },
+  {
+   "parents": [
+    "aietes",
+    "idyia"
+   ],
+   "enfants": [
+    "medee",
+    "absyrtos"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "eos",
+    "astreos"
+   ],
+   "enfants": [
+    "boree",
+    "zephyr",
+    "notos",
+    "eosphoros",
+    "astres"
+   ],
+   "type": "filiation",
+   "note": "Hésiode nomme trois vents : Zéphyr, Borée et Notos (Théogonie 378–382)."
+  },
+  {
+   "parents": [
+    "eos",
+    "tithon"
+   ],
+   "enfants": [
+    "memnon",
+    "emathion"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "asteria",
+    "perses"
+   ],
+   "enfants": [
+    "hecate"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "pallas",
+    "styx"
+   ],
+   "enfants": [
+    "zelos",
+    "nike",
+    "kratos",
+    "bia"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "atlas",
+    "pleione"
+   ],
+   "enfants": [
+    "maia",
+    "electre_pl",
+    "taygete",
+    "merope",
+    "pleiades"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "atlas"
+   ],
+   "enfants": [
+    "hyades",
+    "calypso"
+   ],
+   "type": "filiation",
+   "note": "Mère : Pléioné ou Æthra pour les Hyades. Calypso est ailleurs dite Océanide."
+  },
+  {
+   "parents": [
+    "promethee"
+   ],
+   "enfants": [
+    "deucalion"
+   ],
+   "type": "filiation",
+   "note": "Mère : Pronoia, Clymène ou Hésioné selon les sources."
+  },
+  {
+   "parents": [
+    "hephaistos"
+   ],
+   "enfants": [
+    "pandore"
+   ],
+   "type": "creation",
+   "note": "Façonnée dans l'argile sur ordre de Zeus, parée par Athéna, Aphrodite et Hermès."
+  },
+  {
+   "parents": [
+    "epimethee",
+    "pandore"
+   ],
+   "enfants": [
+    "pyrrha"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "promethee"
+   ],
+   "enfants": [
+    "premiers"
+   ],
+   "type": "creation",
+   "note": "Modelés avec de l'eau et de la terre (Apollodore, Ovide)."
+  },
+  {
+   "parents": [
+    "deucalion",
+    "pyrrha"
+   ],
+   "enfants": [
+    "hellen",
+    "amphictyon"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "deucalion",
+    "pyrrha"
+   ],
+   "enfants": [
+    "humanite"
+   ],
+   "type": "creation",
+   "note": "Les pierres, « os de la Terre », jetées par-dessus leur épaule."
+  },
+  {
+   "parents": [
+    "zeus",
+    "metis"
+   ],
+   "enfants": [
+    "athena"
+   ],
+   "type": "special",
+   "note": "Zeus avale Métis enceinte ; Athéna sort tout armée de sa tête, fendue par la hache d'Héphaïstos."
+  },
+  {
+   "parents": [
+    "zeus",
+    "themis"
+   ],
+   "enfants": [
+    "horai"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "zeus",
+    "eurynome"
+   ],
+   "enfants": [
+    "charites"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "zeus",
+    "demeter"
+   ],
+   "enfants": [
+    "persephone"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "zeus",
+    "mnemosyne"
+   ],
+   "enfants": [
+    "calliope",
+    "clio",
+    "erato",
+    "euterpe",
+    "melpomene",
+    "polymnie",
+    "terpsichore",
+    "thalie",
+    "uranie"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "zeus",
+    "leto"
+   ],
+   "enfants": [
+    "apollon",
+    "artemis"
+   ],
+   "type": "filiation",
+   "note": "Jumeaux nés à Délos."
+  },
+  {
+   "parents": [
+    "zeus",
+    "hera"
+   ],
+   "enfants": [
+    "ares",
+    "hebe",
+    "ilithyie"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "hera"
+   ],
+   "enfants": [
+    "hephaistos"
+   ],
+   "type": "special",
+   "note": "Hésiode : Héra l'enfante seule, par dépit. Homère : fils de Zeus et d'Héra."
+  },
+  {
+   "parents": [
+    "zeus",
+    "maia"
+   ],
+   "enfants": [
+    "hermes"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "zeus",
+    "dione"
+   ],
+   "enfants": [
+    "aphrodite"
+   ],
+   "type": "variant",
+   "note": "Version d'Homère (Iliade)."
+  },
+  {
+   "parents": [
+    "zeus",
+    "semele"
+   ],
+   "enfants": [
+    "dionysos"
+   ],
+   "type": "special",
+   "note": "Sémélé foudroyée, Zeus achève la gestation dans sa cuisse."
+  },
+  {
+   "parents": [
+    "zeus",
+    "alcmene"
+   ],
+   "enfants": [
+    "heracles"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "amphitryon",
+    "alcmene"
+   ],
+   "enfants": [
+    "iphicles"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "zeus",
+    "danae"
+   ],
+   "enfants": [
+    "persee"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "zeus",
+    "leda"
+   ],
+   "enfants": [
+    "helene",
+    "pollux"
+   ],
+   "type": "special",
+   "note": "Nés d'œufs, Zeus ayant pris la forme d'un cygne."
+  },
+  {
+   "parents": [
+    "tyndare",
+    "leda"
+   ],
+   "enfants": [
+    "castor",
+    "clytemnestre"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "zeus",
+    "europe"
+   ],
+   "enfants": [
+    "minos",
+    "rhadamanthe",
+    "sarpedon"
+   ],
+   "type": "filiation",
+   "note": "Chez Homère, Sarpédon est fils de Zeus et de Laodamie, fille de Bellérophon (Iliade VI)."
+  },
+  {
+   "parents": [
+    "zeus",
+    "io"
+   ],
+   "enfants": [
+    "epaphos"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "zeus",
+    "electre_pl"
+   ],
+   "enfants": [
+    "dardanos",
+    "iasion"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "zeus",
+    "taygete"
+   ],
+   "enfants": [
+    "lacedemon"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "zeus",
+    "egine"
+   ],
+   "enfants": [
+    "eaque"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "zeus",
+    "antiope"
+   ],
+   "enfants": [
+    "amphion",
+    "zethos"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "zeus",
+    "callisto"
+   ],
+   "enfants": [
+    "arcas"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "zeus",
+    "plouto"
+   ],
+   "enfants": [
+    "tantale"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "poseidon",
+    "amphitrite"
+   ],
+   "enfants": [
+    "triton"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "poseidon",
+    "thoosa"
+   ],
+   "enfants": [
+    "polypheme"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "poseidon",
+    "gaia"
+   ],
+   "enfants": [
+    "antee",
+    "charybde"
+   ],
+   "type": "filiation",
+   "note": "Apollodore dit Antée fils de Poséidon, « fils de la Terre » selon certains (II, 5, 11)."
+  },
+  {
+   "parents": [
+    "poseidon",
+    "demeter"
+   ],
+   "enfants": [
+    "arion"
+   ],
+   "type": "filiation",
+   "note": "Unis sous la forme de chevaux."
+  },
+  {
+   "parents": [
+    "poseidon"
+   ],
+   "enfants": [
+    "taureau"
+   ],
+   "type": "creation",
+   "note": "Surgi des flots à la prière de Minos."
+  },
+  {
+   "parents": [
+    "poseidon",
+    "libye"
+   ],
+   "enfants": [
+    "agenor",
+    "belos"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "poseidon",
+    "tyro"
+   ],
+   "enfants": [
+    "pelias",
+    "nelee"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "poseidon",
+    "euryale_m"
+   ],
+   "enfants": [
+    "orion"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "poseidon",
+    "amymone"
+   ],
+   "enfants": [
+    "nauplios"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "poseidon",
+    "aethra"
+   ],
+   "enfants": [
+    "thesee"
+   ],
+   "type": "variant",
+   "note": "Æthra s'unit la même nuit à Égée et à Poséidon."
+  },
+  {
+   "parents": [
+    "hades"
+   ],
+   "enfants": [
+    "macaria"
+   ],
+   "type": "filiation",
+   "note": "Seule source : la Souda, lexique byzantin du Xe siècle, qui la dit fille d'Hadès sans nommer sa mère."
+  },
+  {
+   "parents": [
+    "ares",
+    "aphrodite"
+   ],
+   "enfants": [
+    "phobos",
+    "harmonie",
+    "eros2",
+    "anteros"
+   ],
+   "type": "filiation",
+   "note": "Éros fils d'Aphrodite est une tradition tardive ; Hésiode en fait un dieu primordial."
+  },
+  {
+   "parents": [
+    "ares",
+    "otrera"
+   ],
+   "enfants": [
+    "hippolyta",
+    "penthesilee"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "ares"
+   ],
+   "enfants": [
+    "oenomaos"
+   ],
+   "type": "filiation",
+   "note": "Mère : Harpinna, fille d'Asopos, ou la Pléiade Stéropé, qu'Apollodore donne pour son épouse (III, 10, 1). Pausanias le dit fils d'Alxion (V, 1, 6)."
+  },
+  {
+   "parents": [
+    "eros2",
+    "psyche"
+   ],
+   "enfants": [
+    "hedone"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "hypnos"
+   ],
+   "enfants": [
+    "morphee"
+   ],
+   "type": "filiation",
+   "note": "Selon Ovide, Morphée est l'un des mille fils du Sommeil."
+  },
+  {
+   "parents": [
+    "apollon",
+    "coronis"
+   ],
+   "enfants": [
+    "asclepios"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "apollon",
+    "calliope"
+   ],
+   "enfants": [
+    "orphee"
+   ],
+   "type": "filiation",
+   "note": "Ou fils du roi thrace Œagre."
+  },
+  {
+   "parents": [
+    "apollon",
+    "cyrene"
+   ],
+   "enfants": [
+    "aristee"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "acheloos",
+    "melpomene"
+   ],
+   "enfants": [
+    "sirenes"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "penee"
+   ],
+   "enfants": [
+    "daphne"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "inachos",
+    "melia"
+   ],
+   "enfants": [
+    "io"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "asopos"
+   ],
+   "enfants": [
+    "egine"
+   ],
+   "type": "filiation",
+   "note": "Mère : Métope, fille du fleuve Ladon."
+  },
+  {
+   "parents": [
+    "scamandre"
+   ],
+   "enfants": [
+    "teucros_r"
+   ],
+   "type": "filiation",
+   "note": "Mère : la nymphe Idæa."
+  },
+  {
+   "parents": [
+    "nil"
+   ],
+   "enfants": [
+    "memphis",
+    "anchinoe"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "epaphos",
+    "memphis"
+   ],
+   "enfants": [
+    "libye"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "belos",
+    "anchinoe"
+   ],
+   "enfants": [
+    "danaos",
+    "egyptos",
+    "cephee"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "agenor"
+   ],
+   "enfants": [
+    "cadmos",
+    "europe",
+    "phenix"
+   ],
+   "type": "filiation",
+   "note": "Mère : Téléphassa."
+  },
+  {
+   "parents": [
+    "hermes",
+    "chione"
+   ],
+   "enfants": [
+    "autolycos"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "hermes",
+    "dryope"
+   ],
+   "enfants": [
+    "pan"
+   ],
+   "type": "filiation",
+   "note": "La filiation de Pan varie beaucoup : Zeus et Hybris (Apollodore I, 4, 1), Hermès et Pénélope (Épitomé 7, 38)."
+  },
+  {
+   "parents": [
+    "hermes",
+    "aphrodite"
+   ],
+   "enfants": [
+    "hermaphrodite"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "hephaistos",
+    "gaia"
+   ],
+   "enfants": [
+    "erichthonios"
+   ],
+   "type": "special",
+   "note": "Né de la semence d'Héphaïstos tombée sur la Terre quand il poursuivait Athéna. Apollodore cite aussi Atthis, fille de Cranaos, pour mère (III, 14, 6)."
+  },
+  {
+   "parents": [
+    "demeter",
+    "iasion"
+   ],
+   "enfants": [
+    "ploutos"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "dionysos",
+    "ariane"
+   ],
+   "enfants": [
+    "fils_ariane"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "heracles",
+    "dejanire"
+   ],
+   "enfants": [
+    "hyllos"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "heracles",
+    "hebe"
+   ],
+   "enfants": [
+    "alexiares"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "hyllos"
+   ],
+   "enfants": [
+    "heraclides"
+   ],
+   "type": "lignee",
+   "note": "Trois générations plus tard, par Cléodée et Aristomachos."
+  },
+  {
+   "parents": [
+    "cadmos",
+    "harmonie"
+   ],
+   "enfants": [
+    "semele",
+    "ino",
+    "agave",
+    "autonoe",
+    "polydoros"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "echion",
+    "agave"
+   ],
+   "enfants": [
+    "penthee"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "aristee",
+    "autonoe"
+   ],
+   "enfants": [
+    "acteon"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "athamas",
+    "nephele"
+   ],
+   "enfants": [
+    "phrixos",
+    "helle"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "athamas",
+    "ino"
+   ],
+   "enfants": [
+    "melicerte"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "polydoros"
+   ],
+   "enfants": [
+    "labdacos"
+   ],
+   "type": "filiation",
+   "note": "Mère : Nyctéis."
+  },
+  {
+   "parents": [
+    "labdacos"
+   ],
+   "enfants": [
+    "laios"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "menecee"
+   ],
+   "enfants": [
+    "jocaste",
+    "creon"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "laios",
+    "jocaste"
+   ],
+   "enfants": [
+    "oedipe"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "oedipe",
+    "jocaste"
+   ],
+   "enfants": [
+    "eteocle",
+    "polynice",
+    "antigone",
+    "ismene"
+   ],
+   "type": "filiation",
+   "note": "Selon certains, leur mère est Euryganie, fille d'Hyperphas (Apollodore III, 5, 8)."
+  },
+  {
+   "parents": [
+    "polynice"
+   ],
+   "enfants": [
+    "thersandre"
+   ],
+   "type": "filiation",
+   "note": "Mère : Argie, fille du roi d'Argos Adraste."
+  },
+  {
+   "parents": [
+    "amphion",
+    "niobe"
+   ],
+   "enfants": [
+    "chloris",
+    "niobides"
+   ],
+   "type": "filiation",
+   "note": "Homère fait de Chloris la fille d'un autre Amphion, fils d'Iasos, roi d'Orchomène (Odyssée XI)."
+  },
+  {
+   "parents": [
+    "tantale"
+   ],
+   "enfants": [
+    "pelops",
+    "niobe"
+   ],
+   "type": "filiation",
+   "note": "Mère : Dioné, fille d'Atlas, ou Euryanassa."
+  },
+  {
+   "parents": [
+    "oenomaos"
+   ],
+   "enfants": [
+    "hippodamie"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "pelops",
+    "hippodamie"
+   ],
+   "enfants": [
+    "atree",
+    "thyeste",
+    "pitthee",
+    "nicippe"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "minos",
+    "pasiphae"
+   ],
+   "enfants": [
+    "ariane",
+    "phedre",
+    "androgee",
+    "catree",
+    "deucalion_c"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "pasiphae",
+    "taureau"
+   ],
+   "enfants": [
+    "minotaure"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "minos"
+   ],
+   "enfants": [
+    "euryale_m"
+   ],
+   "type": "filiation",
+   "note": "Selon Hygin."
+  },
+  {
+   "parents": [
+    "deucalion_c"
+   ],
+   "enfants": [
+    "idomenee"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "catree"
+   ],
+   "enfants": [
+    "aerope"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "atree",
+    "aerope"
+   ],
+   "enfants": [
+    "agamemnon",
+    "menelas"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "thyeste"
+   ],
+   "enfants": [
+    "pelopia"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "thyeste",
+    "pelopia"
+   ],
+   "enfants": [
+    "egisthe"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "agamemnon",
+    "clytemnestre"
+   ],
+   "enfants": [
+    "iphigenie",
+    "electre_a",
+    "oreste",
+    "chrysothemis"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "menelas",
+    "helene"
+   ],
+   "enfants": [
+    "hermione"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "oreste",
+    "hermione"
+   ],
+   "enfants": [
+    "tisamene"
+   ],
+   "type": "filiation",
+   "note": "Ou d'Érigone selon certains (Apollodore, Épitomé 6, 28)."
+  },
+  {
+   "parents": [
+    "pitthee"
+   ],
+   "enfants": [
+    "aethra"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "egee",
+    "aethra"
+   ],
+   "enfants": [
+    "thesee"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "egee",
+    "medee"
+   ],
+   "enfants": [
+    "medos"
+   ],
+   "type": "filiation",
+   "note": "Hésiode nomme Médéios un fils de Jason et de Médée, élevé par Chiron (Théogonie 993–1002)."
+  },
+  {
+   "parents": [
+    "thesee",
+    "phedre"
+   ],
+   "enfants": [
+    "acamas"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "thesee",
+    "hippolyta"
+   ],
+   "enfants": [
+    "hippolyte"
+   ],
+   "type": "filiation",
+   "note": "Mère : Hippolyté ou sa sœur Antiope selon les versions."
+  },
+  {
+   "parents": [
+    "erichthonios"
+   ],
+   "enfants": [
+    "pandion"
+   ],
+   "type": "filiation",
+   "note": "Mère : la naïade Praxithéa."
+  },
+  {
+   "parents": [
+    "pandion"
+   ],
+   "enfants": [
+    "erechthee",
+    "procne"
+   ],
+   "type": "filiation",
+   "note": "Mère : Zeuxippé. Homère dit Érechthée né de la terre et élevé par Athéna (Iliade II)."
+  },
+  {
+   "parents": [
+    "erechthee"
+   ],
+   "enfants": [
+    "cecrops2",
+    "creuse_a",
+    "orithye"
+   ],
+   "type": "filiation",
+   "note": "Mère : Praxithéa."
+  },
+  {
+   "parents": [
+    "boree",
+    "orithye"
+   ],
+   "enfants": [
+    "calais"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "xouthos",
+    "creuse_a"
+   ],
+   "enfants": [
+    "ion",
+    "achaios"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "cecrops2"
+   ],
+   "enfants": [
+    "pandion2"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "pandion2"
+   ],
+   "enfants": [
+    "egee"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "hellen"
+   ],
+   "enfants": [
+    "doros",
+    "xouthos",
+    "eole"
+   ],
+   "type": "filiation",
+   "note": "Mère : la nymphe Orséis."
+  },
+  {
+   "parents": [
+    "eole"
+   ],
+   "enfants": [
+    "sisyphe",
+    "athamas",
+    "crethee",
+    "salmonee",
+    "eolides"
+   ],
+   "type": "filiation",
+   "note": "Mère : Énarété."
+  },
+  {
+   "parents": [
+    "sisyphe",
+    "merope"
+   ],
+   "enfants": [
+    "glaucos"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "glaucos"
+   ],
+   "enfants": [
+    "bellerophon"
+   ],
+   "type": "filiation",
+   "note": "Mère : Eurymédé (Apollodore I, 9, 3) ou Eurynomé. Selon d'autres, Bellérophon est fils de Poséidon."
+  },
+  {
+   "parents": [
+    "bellerophon"
+   ],
+   "enfants": [
+    "hippolochos"
+   ],
+   "type": "filiation",
+   "note": "Mère : Philonoé, fille du roi de Lycie."
+  },
+  {
+   "parents": [
+    "hippolochos"
+   ],
+   "enfants": [
+    "glaucos2"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "salmonee"
+   ],
+   "enfants": [
+    "tyro"
+   ],
+   "type": "filiation",
+   "note": "Mère : Alcidicé."
+  },
+  {
+   "parents": [
+    "crethee",
+    "tyro"
+   ],
+   "enfants": [
+    "eson",
+    "pheres"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "eson"
+   ],
+   "enfants": [
+    "jason"
+   ],
+   "type": "filiation",
+   "note": "Mère : Polymédé."
+  },
+  {
+   "parents": [
+    "pheres"
+   ],
+   "enfants": [
+    "admete"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "pelias"
+   ],
+   "enfants": [
+    "alceste"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "nelee",
+    "chloris"
+   ],
+   "enfants": [
+    "nestor"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "nestor"
+   ],
+   "enfants": [
+    "antiloque"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "danaos"
+   ],
+   "enfants": [
+    "hypermnestre",
+    "amymone",
+    "danaides"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "egyptos"
+   ],
+   "enfants": [
+    "lyncee",
+    "fils_egyptos"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "lyncee",
+    "hypermnestre"
+   ],
+   "enfants": [
+    "abas"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "abas"
+   ],
+   "enfants": [
+    "acrisios",
+    "proetos"
+   ],
+   "type": "filiation",
+   "note": "Mère : Aglaé."
+  },
+  {
+   "parents": [
+    "lacedemon",
+    "sparta"
+   ],
+   "enfants": [
+    "eurydice_a"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "acrisios",
+    "eurydice_a"
+   ],
+   "enfants": [
+    "danae"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "cephee",
+    "cassiopee"
+   ],
+   "enfants": [
+    "andromede"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "persee",
+    "andromede"
+   ],
+   "enfants": [
+    "perses_p",
+    "alcee",
+    "sthenelos",
+    "electryon",
+    "gorgophone"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "alcee"
+   ],
+   "enfants": [
+    "amphitryon",
+    "anaxo"
+   ],
+   "type": "filiation",
+   "note": "Mère : Astydamie."
+  },
+  {
+   "parents": [
+    "electryon",
+    "anaxo"
+   ],
+   "enfants": [
+    "alcmene"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "sthenelos",
+    "nicippe"
+   ],
+   "enfants": [
+    "eurysthee"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "iphicles"
+   ],
+   "enfants": [
+    "iolaos"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "nauplios"
+   ],
+   "enfants": [
+    "palamede"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "gorgophone",
+    "oebalos"
+   ],
+   "enfants": [
+    "tyndare",
+    "icarios"
+   ],
+   "type": "filiation",
+   "note": "Version de Pausanias (III, 1, 4). Apollodore les dit fils de Périérès et de Gorgophoné (III, 10, 3), ou d'Œbalos et de la naïade Batia (III, 10, 4)."
+  },
+  {
+   "parents": [
+    "icarios"
+   ],
+   "enfants": [
+    "penelope"
+   ],
+   "type": "filiation",
+   "note": "Mère : la naïade Péribée."
+  },
+  {
+   "parents": [
+    "thestios"
+   ],
+   "enfants": [
+    "leda",
+    "althee"
+   ],
+   "type": "filiation",
+   "note": "Mère : Eurythémis."
+  },
+  {
+   "parents": [
+    "ares"
+   ],
+   "enfants": [
+    "thestios"
+   ],
+   "type": "filiation",
+   "note": "Mère : Démonicé (Apollodore I, 7, 7). Fils d'Agénor selon Asios, cité par Pausanias (III, 13, 8)."
+  },
+  {
+   "parents": [
+    "oenee",
+    "althee"
+   ],
+   "enfants": [
+    "meleagre",
+    "dejanire"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "oenee"
+   ],
+   "enfants": [
+    "tydee"
+   ],
+   "type": "filiation",
+   "note": "Mère : Péribée, seconde épouse d'Œnée, ou Gorgé selon Pisandre (Apollodore I, 8, 5)."
+  },
+  {
+   "parents": [
+    "tydee"
+   ],
+   "enfants": [
+    "diomede"
+   ],
+   "type": "filiation",
+   "note": "Mère : Déipyle, fille d'Adraste."
+  },
+  {
+   "parents": [
+    "chiron"
+   ],
+   "enfants": [
+    "endeis"
+   ],
+   "type": "filiation",
+   "note": "Ou fille du brigand Sciron."
+  },
+  {
+   "parents": [
+    "eaque",
+    "endeis"
+   ],
+   "enfants": [
+    "pelee",
+    "telamon"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "eaque",
+    "psamathe"
+   ],
+   "enfants": [
+    "phocos"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "pelee",
+    "thetis"
+   ],
+   "enfants": [
+    "achille"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "achille",
+    "deidamie"
+   ],
+   "enfants": [
+    "neoptoleme"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "neoptoleme",
+    "andromaque"
+   ],
+   "enfants": [
+    "molossos"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "telamon"
+   ],
+   "enfants": [
+    "ajax"
+   ],
+   "type": "filiation",
+   "note": "Mère : Péribée."
+  },
+  {
+   "parents": [
+    "telamon",
+    "hesione"
+   ],
+   "enfants": [
+    "teucros_a"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "actor",
+    "egine"
+   ],
+   "enfants": [
+    "menoetios_o"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "menoetios_o"
+   ],
+   "enfants": [
+    "patrocle"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "zephyr",
+    "podarge"
+   ],
+   "enfants": [
+    "xanthos"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "teucros_r"
+   ],
+   "enfants": [
+    "batia"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "dardanos",
+    "batia"
+   ],
+   "enfants": [
+    "erichthonios_t"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "erichthonios_t"
+   ],
+   "enfants": [
+    "tros"
+   ],
+   "type": "filiation",
+   "note": "Mère : Astyoché, fille du fleuve Simoïs."
+  },
+  {
+   "parents": [
+    "tros"
+   ],
+   "enfants": [
+    "ilos",
+    "assaracos",
+    "ganymede"
+   ],
+   "type": "filiation",
+   "note": "Mère : Callirrhoé, fille du Scamandre."
+  },
+  {
+   "parents": [
+    "ilos"
+   ],
+   "enfants": [
+    "laomedon"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "laomedon"
+   ],
+   "enfants": [
+    "priam",
+    "tithon",
+    "hesione"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "priam",
+    "hecube"
+   ],
+   "enfants": [
+    "hector",
+    "paris",
+    "cassandre",
+    "priamides",
+    "creuse_t"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "hector",
+    "andromaque"
+   ],
+   "enfants": [
+    "astyanax"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "assaracos"
+   ],
+   "enfants": [
+    "capys"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "capys"
+   ],
+   "enfants": [
+    "anchise"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "anchise",
+    "aphrodite"
+   ],
+   "enfants": [
+    "enee"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "enee",
+    "creuse_t"
+   ],
+   "enfants": [
+    "ascagne"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "ascagne"
+   ],
+   "enfants": [
+    "romulus"
+   ],
+   "type": "lignee",
+   "note": "Par la dynastie des rois d'Albe-la-Longue ; Mars (Arès) est le père des jumeaux."
+  },
+  {
+   "parents": [
+    "arcesios"
+   ],
+   "enfants": [
+    "laerte"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "autolycos"
+   ],
+   "enfants": [
+    "anticlee"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "laerte",
+    "anticlee"
+   ],
+   "enfants": [
+    "ulysse"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "ulysse",
+    "penelope"
+   ],
+   "enfants": [
+    "telemaque"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "ulysse",
+    "circe"
+   ],
+   "enfants": [
+    "telegonos"
+   ],
+   "type": "filiation",
+   "note": ""
+  },
+  {
+   "parents": [
+    "asclepios"
+   ],
+   "enfants": [
+    "machaon",
+    "hygie"
+   ],
+   "type": "filiation",
+   "note": "Mère : Épione."
+  },
+  {
+   "parents": [
+    "zeus"
+   ],
+   "enfants": [
+    "ate"
+   ],
+   "type": "variant",
+   "note": "« Fille aînée de Zeus » chez Homère (Iliade XIX)."
+  },
+  {
+   "parents": [
+    "zeus"
+   ],
+   "enfants": [
+    "scamandre"
+   ],
+   "type": "variant",
+   "note": "Homère dit le Xanthe engendré par Zeus (Iliade XXI)."
+  },
+  {
+   "parents": [
+    "ouranos",
+    "gaia"
+   ],
+   "enfants": [
+    "dione"
+   ],
+   "type": "variant",
+   "note": "Apollodore la compte parmi les Titanides (I, 1, 3)."
+  },
+  {
+   "parents": [
+    "gaia",
+    "tartare"
+   ],
+   "enfants": [
+    "echidna"
+   ],
+   "type": "variant",
+   "note": "Version d'Apollodore (II, 1, 2)."
+  },
+  {
+   "parents": [
+    "typhon",
+    "echidna"
+   ],
+   "enfants": [
+    "ladon"
+   ],
+   "type": "variant",
+   "note": "Version d'Apollodore (II, 5, 11)."
+  },
+  {
+   "parents": [
+    "typhon",
+    "echidna"
+   ],
+   "enfants": [
+    "sphinx"
+   ],
+   "type": "variant",
+   "note": "Version d'Apollodore (III, 5, 8)."
+  },
+  {
+   "parents": [
+    "typhon"
+   ],
+   "enfants": [
+    "lion"
+   ],
+   "type": "variant",
+   "note": "Apollodore le dit engendré par Typhon (II, 5, 1)."
+  },
+  {
+   "parents": [
+    "zeus",
+    "themis"
+   ],
+   "enfants": [
+    "moires"
+   ],
+   "type": "variant",
+   "note": "Version d'Hésiode (Théogonie 901–906) et d'Apollodore (I, 3, 1)."
+  },
+  {
+   "parents": [
+    "zeus",
+    "leda"
+   ],
+   "enfants": [
+    "castor"
+   ],
+   "type": "variant",
+   "note": "Apollodore dit aussi Castor et Pollux tous deux fils de Zeus (I, 8, 2)."
+  },
+  {
+   "parents": [
+    "tyndare",
+    "leda"
+   ],
+   "enfants": [
+    "pollux"
+   ],
+   "type": "variant",
+   "note": "Chez Homère, Castor et Pollux sont tous deux fils de Tyndare (Odyssée XI)."
+  },
+  {
+   "parents": [
+    "ares",
+    "althee"
+   ],
+   "enfants": [
+    "meleagre"
+   ],
+   "type": "variant",
+   "note": "« On le disait engendré par Arès » (Apollodore I, 8, 2)."
+  },
+  {
+   "parents": [
+    "dionysos",
+    "althee"
+   ],
+   "enfants": [
+    "dejanire"
+   ],
+   "type": "variant",
+   "note": "« On la disait née de Dionysos » (Apollodore I, 8, 1)."
+  },
+  {
+   "parents": [
+    "zeus",
+    "pyrrha"
+   ],
+   "enfants": [
+    "hellen"
+   ],
+   "type": "variant",
+   "note": "Selon certains, fils de Zeus (Apollodore I, 7, 2)."
+  },
+  {
+   "parents": [
+    "ocean",
+    "tethys"
+   ],
+   "enfants": [
+    "calypso"
+   ],
+   "type": "variant",
+   "note": "Hésiode nomme une Calypso parmi les Océanides (Théogonie 346–370)."
+  },
+  {
+   "parents": [
+    "ocean"
+   ],
+   "enfants": [
+    "amphitrite"
+   ],
+   "type": "variant",
+   "note": "« Fille d'Océan » chez Apollodore (I, 4, 5)."
+  }
+ ]
+}
