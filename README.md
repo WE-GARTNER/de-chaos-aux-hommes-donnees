@@ -35,6 +35,8 @@ Données sous licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/de
 
 DOI (toutes versions) : [10.5281/zenodo.24935859](https://doi.org/10.5281/zenodo.24935859).
 
+Aussi sur data.gouv.fr (Licence Ouverte 2.0) : https://www.data.gouv.fr/datasets/6b16b57b26cef4a0744c4308/
+
 Le fichier `CITATION.cff` donne la même référence dans un format lisible par les outils.
 
 ## Signaler une erreur
