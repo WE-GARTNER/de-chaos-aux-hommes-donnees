@@ -33,6 +33,8 @@ Données sous licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/de
 
 > Ludovic Baumgartner, « De Chaos aux hommes : la généalogie de la mythologie grecque », version 1.0.0, 2026, WE GARTNER, https://dechaosauxhommes.com/donnees/.
 
+DOI (toutes versions) : [10.5281/zenodo.24935859](https://doi.org/10.5281/zenodo.24935859).
+
 Le fichier `CITATION.cff` donne la même référence dans un format lisible par les outils.
 
 ## Signaler une erreur
